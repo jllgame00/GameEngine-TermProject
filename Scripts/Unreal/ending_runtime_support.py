@@ -66,7 +66,9 @@ def fresh_title(world,flow,pc,pawn):
  assert not flow.get_editor_property('TurntableRef').get_editor_property('HasRecord')
  assert flow.get_editor_property('TurntableRef').is_actor_tick_enabled()
  assert flow.get_editor_property('PrologueStage')==0 and flow.get_editor_property('PrologueWidgetRef')is None and flow.get_editor_property('EndingWidgetRef')is None
- assert pc.get_editor_property('show_mouse_cursor')and pc.get_view_target()==pawn
+ shot=flow.get_editor_property('ShopPresentationCamera')
+ assert shot and pc.get_editor_property('show_mouse_cursor') and pc.get_view_target()==shot
+ assert pawn.get_editor_property('hidden'),'Player mesh visible in Title'
  assert not unreal.GameplayStatics.get_all_actors_of_class(world,unreal.load_class(None,CUSTOMER));no_audio(world,flow)
  panel=flow.get_editor_property('TitleWidgetRef');assert panel and panel.is_in_viewport()
  assert str(panel.get_editor_property('RecordTitle').get_text())==DATA['title']and str(panel.get_editor_property('RecordID').get_text())==DATA['new_game']
@@ -90,6 +92,12 @@ def finish_ending(editor,flow,component,report,out,captures=True):
  world=flow.get_world();panel=flow.get_editor_property('EndingWidgetRef');assert panel
  selected=str(flow.get_editor_property('CurrentStoreBGMRecordID'));sound=flow.get_editor_property('StoreBGMSound')
  from history_validation_support import payload
+ from narrative_validation_support import struct_value
+ record_title=None
+ if selected!='None':
+  found,record=flow.get_editor_property('RecordCatalogue').call_method('ResolvePlayableRecord',args=(selected,))
+  assert found,selected
+  record_title=str(struct_value(record,'Title'))
  history=[payload(e)for e in flow.get_editor_property('RecommendationHistory')]
  pc=unreal.GameplayStatics.get_player_controller(world,0);pawn=unreal.GameplayStatics.get_player_pawn(world,0)
  assert flow.get_editor_property('ActiveCustomer')is None and flow.get_editor_property('ActiveVisit')is None
@@ -104,15 +112,26 @@ def finish_ending(editor,flow,component,report,out,captures=True):
   assert str(panel.get_editor_property('ScoreStatus').get_text())==page['body']
   assert str(panel.get_editor_property('RecordID').get_text())==page['action']
   assert panel.get_editor_property('Continue').has_keyboard_focus()
-  assert pc.get_view_target()==pawn and pc.get_editor_property('show_mouse_cursor')
+  caption=panel.get_editor_property('Heading')
+  if index==0 and record_title:
+   assert caption.get_visibility()==unreal.SlateVisibility.HIT_TEST_INVISIBLE
+   assert str(caption.get_text())==f'마지막으로 재생한 음반\n〈{record_title}〉'
+  else:
+   assert caption.get_visibility()==unreal.SlateVisibility.COLLAPSED
+  shot=flow.get_editor_property('RecordPresentationCamera' if index==0 else 'ShopPresentationCamera')
+  assert shot and pc.get_view_target()==shot and pc.get_editor_property('show_mouse_cursor')
+  assert pawn.get_editor_property('hidden'),'Player mesh visible in Ending'
   assert [payload(e)for e in flow.get_editor_property('RecommendationHistory')]==history
   assert len(unreal.WidgetLibrary.get_all_widgets_of_class(world,unreal.load_class(None,EC),True))==1
   if sound:
    ref=flow.get_editor_property('StoreBGMRef');assert ref and ref.is_playing()and ref.get_editor_property('sound')==sound
    assert str(flow.get_editor_property('CurrentStoreBGMRecordID'))==selected
    assert len([a for a in unreal.ObjectIterator(unreal.AudioComponent)if a.get_world()==world and a.is_playing()])==1
-  pages.append(dict(index=index,phase=page['phase'],title=page['title'],audio=selected))
+  pages.append(dict(index=index,phase=page['phase'],title=page['title'],audio=selected,camera=shot.get_actor_label(),
+                    last_record_title=record_title if index==0 else None))
   if captures:
+   settled=time.monotonic()+.16
+   while time.monotonic()<settled:yield
    path=out.with_name(out.stem+'-ending-'+str(index)+'.png');unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(path)+'" -nosuffix');yield from frames(4);pages[-1]['capture']=str(path)
   # A forged origin cannot consume the one available action.
   flow.call_method('AdvanceEnding',args=(None,));assert flow.get_editor_property('EndingStep')==index

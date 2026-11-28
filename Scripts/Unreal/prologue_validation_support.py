@@ -6,29 +6,36 @@ UI = '/Game/RecordShop/UI/Prologue/WBP_Prologue'
 def exercise_opening(world, flow, pc, pawn, advance, capture=None):
     observations = []
     assert not flow.get_editor_property('TutorialComplete')
-    assert flow.get_editor_property('PrologueStage') == 0
-    for stage, expected in [(0, '가게의 첫날'), (1, '7일간'), (2, '손님의 이야기를 듣고')]:
+    assert flow.get_editor_property('PrologueStage') == 1
+    pages = (
+        (1, 'ShelfPresentationCamera', '부모님이 일주일 동안 가게를 비우신다. 그동안 내가 이 작은 레코드숍을 맡는다.', '메모 읽기'),
+        (2, 'RecordPresentationCamera', '아직 가게 일이 익숙하지 않겠지만,\n손님의 이야기를 듣고 어울리는 음악을 골라주면 된단다.\n오늘이 첫날이야.', '가게 둘러보기'),
+    )
+    for stage, camera, expected, action in pages:
         panel = flow.get_editor_property('PrologueWidgetRef')
         assert panel and panel.is_in_viewport()
         assert flow.get_editor_property('PrologueStage') == stage, ('expected',stage,'actual',flow.get_editor_property('PrologueStage'))
         assert flow.get_editor_property('ActiveCustomer') is None
         assert pc.get_editor_property('show_mouse_cursor')
-        assert pc.get_view_target() == pawn, 'Opening stole the camera'
-        assert panel.get_editor_property('Continue').has_keyboard_focus(), 'Opening has no production button focus'
+        shot = flow.get_editor_property(camera)
+        assert shot and pc.get_view_target() == shot, ('Wrong opening shot', stage)
+        assert pawn.get_editor_property('hidden'), 'Player mesh visible in the opening shot'
+        button = panel.get_editor_property('Continue')
+        deadline = time.monotonic() + 3
+        while unreal.SystemLibrary.is_timer_active(flow, 'FocusPrologue') or not button.has_keyboard_focus():
+            assert time.monotonic() < deadline, 'Opening did not restore button focus'
+            yield
         body = str(panel.get_editor_property('ScoreStatus').get_text())
-        assert expected in body, body
-        if stage == 1:
-            assert '부모님' in body and '일주일' in body and '레코드숍' in body
-        if stage == 2:
-            assert '오늘이 첫날' in body and '어울리는 음악' in body
-        observations.append({'stage': stage, 'body': body, 'customer_spawned': False, 'production_focus': True})
+        assert body == expected, body
+        assert str(panel.get_editor_property('RecordID').get_text()) == action
+        observations.append({'stage': stage, 'body': body, 'customer_spawned': False, 'production_focus': True, 'camera': shot.get_actor_label()})
         if capture: yield from capture('prologue-' + str(stage))
         assert panel.get_editor_property('Continue').has_keyboard_focus(), 'Opening lost production focus after presentation'
         yield from advance(panel)
     assert flow.get_editor_property('PrologueStage') == 3
     assert flow.get_editor_property('PrologueWidgetRef') is None
     assert not pc.get_editor_property('show_mouse_cursor')
-    assert pc.get_view_target() == pawn
+    assert pc.get_view_target() == pawn and not pawn.get_editor_property('hidden')
     hint = flow.get_editor_property('TutorialHintRef')
     assert hint and hint.get_visibility() == unreal.SlateVisibility.HIT_TEST_INVISIBLE
     assert hint.get_editor_property('Continue').get_visibility() == unreal.SlateVisibility.COLLAPSED
