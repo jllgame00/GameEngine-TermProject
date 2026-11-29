@@ -254,6 +254,9 @@ def run():
   if index==1:assert digest(seen)==REFERENCE['a1_display_lines_sha256']
   assert not manager.get_editor_property('DialogueList') and manager.get_editor_property('ActiveDialogueSource') is None and manager.get_editor_property('PendingDialogueSource') is None
   assert pc.get_view_target()==pawn and not pc.get_editor_property('show_mouse_cursor')
+  if index==0:
+   from prologue_validation_support import verify_tutorial_selection_hint
+   R['tutorial_selection_hint']=yield from verify_tutorial_selection_hint(world,flow,pc,pawn,interaction,shelf)
   yield from interact(shelf,SU)
   choice=(2 if index==1 else index%3+1)if HISTORY_TEST else index%3+1
   if expected[0]=='B':choice=3 if expected[1]==1 else 4
