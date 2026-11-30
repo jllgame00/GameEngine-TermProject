@@ -11,7 +11,7 @@
     {"phase":"Credits","title":"만든 사람들","body":"정우빈 — Integration / Core Flow / Camera\n전찬 — Interaction / Recommendation / Turntable\n주정은 — NPC / AI / Animation\n조현우 — UI / 2D / Audio / Presentation\n김민서 — Environment / 3D / Lighting\n박준혁 — Dialogue / Data / Narrative","action":"다음"},
     {"phase":"Credits","title":"음악과 아트","body":"오리지널 음악 — RecordShop 로컬 합성 음원\nRS001~RS006: 프로젝트의 재현 가능한 합성·편곡 소스\n\nRS004~RS006 커버 — 코드 기반 벡터 일러스트\n제작 지원 — OpenAI Codex for RecordShop\n\n글꼴 — NanumGothic\nCopyright (c) 2010, NHN Corporation\nSIL Open Font License 1.1","action":"다음"},
     {"phase":"Credits","title":"Unreal Engine","body":"RecordShop uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.\n\nUnreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.","action":"다음"},
-    {"phase":"Credits","title":"외부 에셋 출처 검증","body":"CREDIT_VERIFICATION_REQUIRED\n\nCigar_room / Fab Vintage Stereo\nShopOwner·Customer01 모델 및 외부 애니메이션\n\n확인되지 않은 제작자·배포처·라이선스는 기재하지 않았습니다.\n출시 전 권리 검증이 필요합니다.","action":"다음"},
+    {"phase":"Credits","title":"외부 에셋","body":"Cigar_room / Fab Vintage Stereo\nShopOwner·Customer01 모델 및 외부 애니메이션\n\n제작자·배포처·라이선스 확인 중","action":"다음"},
     {"phase":"Credits","title":"함께해 주셔서 고맙습니다.","body":"","action":"타이틀로"}
   ],
   "credits_sources": [

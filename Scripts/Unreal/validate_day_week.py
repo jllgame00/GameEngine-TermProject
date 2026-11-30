@@ -101,7 +101,7 @@ if DAY7_ONLY:
  fixture=unreal.load_asset(FLOW);g=fn(fixture,'BeginDay7Fixture');end=g.find_graph_entry_pin()
  end=own(g,end,'/Script/UMG.Widget','RemoveFromParent',self=get(g,'PrologueWidgetRef'))
  for key,value in [('PrologueWidgetRef','None'),('TutorialComplete','true'),('PrologueStage',5),('CurrentDay',6),('DayPhase','DayEnding')]:end=assign(g,end,key,value)
- end=restore(g,end);own(g,end,FC,'BeginDay',DayNumber=7);assert L.compile_blueprint(fixture)
+ end=restore(g,end);end=own(g,end,FC,'SetFrontEndShot');own(g,end,FC,'BeginDay',DayNumber=7);assert L.compile_blueprint(fixture)
  R['scope']='isolated unsaved Day7 entry; natural I/J navigation/UI/playback/result/exit and final hook'
 level=unreal.get_editor_subsystem(unreal.LevelEditorSubsystem);editor=unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
 assert level.load_level('/Game/RecordShop/Maps/Greybox/L_RecordShop_Greybox')
@@ -163,6 +163,20 @@ def run():
    flow.call_method('SpawnQueuedCustomer');flow.call_method('SpawnTutorialCustomer');flow.call_method('HandleCustomerExited');flow.call_method('EndCurrentDay');flow.call_method('FinishDayTransition')
   assert before==(flow.get_editor_property('CurrentDay'),flow.get_editor_property('CurrentCustomerIndex'),flow.get_editor_property('ActiveCustomer'))
   manager=flow.get_editor_property('DialogueManagerRef')
+  shot=flow.get_editor_property('DialogueCamera')
+  camera=unreal.GameplayStatics.get_player_camera_manager(world,0)
+  distance=(camera.get_camera_location()-shot.get_actor_location()).length()
+  orientation=unreal.MathLibrary.normalized_delta_rotator(camera.get_camera_rotation(),shot.get_actor_rotation())
+  assert pc.get_view_target()==shot and distance<.5 and max(abs(orientation.pitch),abs(orientation.yaw),abs(orientation.roll))<.11
+  assert pawn.get_editor_property('hidden') and manager.get_editor_property('CurrentLineIndex')==1
+  first_frame=None
+  if index in (0,1):
+   first_frame=OUT.with_name(OUT.stem+'-'+expected[0]+'-first-dialogue.png')
+   unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(first_frame)+'" -nosuffix')
+  elif expected[0]=='J':
+   first_frame=OUT.with_name(OUT.stem+'-J1-line1.png')
+  R.setdefault('first_dialogue_frames',[]).append({'customer':expected[0],'visit':expected[1],
+   'camera_error_cm':distance,'pawn_hidden':True,'capture':str(first_frame) if first_frame else None})
   if index==0:assert str(struct_value(customer.get_editor_property('CustomerProfile'),'CustomerID'))=='TUTORIAL' and str(manager.get_editor_property('ActiveSequenceID'))=='TUTORIAL_Training'
   if index==1:assert list(map(str,manager.get_editor_property('DialogueList')))==['C01_Quiet_%02d'%i for i in range(1,6)] and str(manager.get_editor_property('ActiveSequenceID'))=='A_Visit1'
   R.setdefault('dialogue_sequences',[]).append({'customer':expected[0],'visit':expected[1],'sequence':str(manager.get_editor_property('ActiveSequenceID')),'rows':list(map(str,manager.get_editor_property('DialogueList')))})
@@ -240,6 +254,9 @@ def run():
   if index==1:assert digest(seen)==REFERENCE['a1_display_lines_sha256']
   assert not manager.get_editor_property('DialogueList') and manager.get_editor_property('ActiveDialogueSource') is None and manager.get_editor_property('PendingDialogueSource') is None
   assert pc.get_view_target()==pawn and not pc.get_editor_property('show_mouse_cursor')
+  if index==0:
+   from prologue_validation_support import verify_tutorial_selection_hint
+   R['tutorial_selection_hint']=yield from verify_tutorial_selection_hint(world,flow,pc,pawn,interaction,shelf)
   yield from interact(shelf,SU)
   choice=(2 if index==1 else index%3+1)if HISTORY_TEST else index%3+1
   if expected[0]=='B':choice=3 if expected[1]==1 else 4
@@ -328,7 +345,11 @@ def run():
   # Restore fixture-only approach location so the player cannot block the exit route.
   pawn.set_actor_transform(home,False,True);pc.set_control_rotation(home_control)
   yield from wait(lambda:flow.get_editor_property('ActiveCustomer') is None,15)
-  assert pc.get_view_target()==pawn and pc.get_editor_property('show_mouse_cursor')==(index==16)
+  if index==16 and flow.get_editor_property('EndingWidgetRef'):
+   assert pc.get_view_target()==flow.get_editor_property('RecordPresentationCamera') and pawn.get_editor_property('hidden')
+  else:
+   assert pc.get_view_target()==pawn and not pawn.get_editor_property('hidden')
+  assert pc.get_editor_property('show_mouse_cursor')==(index==16)
   assert not any(widgets(p) for p in (DU,SU,TU,RU))
   for _ in range(3):flow.call_method('HandleCustomerExited')
   R['cycles'].append({'id':expected[0],'visit':expected[1],'day':expected[2],'listening_to_result_seconds':elapsed,'choice':choice,'slot':slot,'candidates':ids,'audio':selected_audio.get_path_name(),'score':score,'store_bgm_played':True,'store_bgm_id':selected_id,'store_bgm_component':result_bgm_path,'no_overlap':True,'continue_no_restart':True,'recovered':True});R['events']=observed();save()
@@ -345,6 +366,15 @@ def run():
  assert str(flow.get_editor_property('PresentationPhase'))=='EndingDialogue'
  assert flow.get_editor_property('StoreBGMRef')and flow.get_editor_property('StoreBGMRef').is_playing()
  assert str(flow.get_editor_property('CurrentStoreBGMRecordID'))==previous_bgm_id
+ assert pc.get_view_target()==flow.get_editor_property('RecordPresentationCamera') and pawn.get_editor_property('hidden')
+ record_mesh=tt.get_editor_property('Record')
+ assert tt.get_editor_property('HasRecord') and tt.get_editor_property('SelectedRPM')>0 and record_mesh.is_visible()
+ yaw_before=record_mesh.get_editor_property('relative_rotation').yaw
+ until=time.monotonic()+.15
+ while time.monotonic()<until:yield
+ yaw_after=record_mesh.get_editor_property('relative_rotation').yaw
+ assert abs((yaw_after-yaw_before+180)%360-180)>1.0,'Final LP mesh did not rotate'
+ R['ending_record_motion']={'visible':True,'rpm':tt.get_editor_property('SelectedRPM'),'yaw_before':yaw_before,'yaw_after':yaw_after}
  before=pawn.get_actor_location();until=time.monotonic()+.35
  while time.monotonic()<until:
   sub.inject_input_vector_for_action(unreal.load_asset('/Game/Input/Actions/IA_Move'),unreal.Vector(0,-.25,0),[],[]);yield
