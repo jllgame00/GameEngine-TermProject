@@ -196,7 +196,8 @@ def build():
         box('Door_Handle_Out_' + nm, x - 1.5, x + 1.5, -622, -618, 95, 145, BRASS, 'Door', coll=False)
         box('Door_Handle_In_' + nm, x - 1.5, x + 1.5, -602, -598, 95, 145, BRASS, 'Door', coll=False)
     # hanging OPEN sign on the door (faces street)
-    box('Door_SignBoard', -30, 30, -616, -614, 170, 196, M['slate'], 'Door', coll=False)
+    # Keep the board on one glass leaf so the center stiles cannot cover its text.
+    box('Door_SignBoard', 10, 70, -616, -614, 170, 196, M['slate'], 'Door', coll=False)
     # sign text (OPEN / CLOSED) lives in the lighting presets so it flips with the time of day
     # upper facade + shop sign
     box('Upper_Facade', -470, 470, -632, -600, 320, 760, M['brick'], 'Upper')
@@ -235,11 +236,12 @@ def build():
         w = random.choice((500, 650, 800, 900)); h = random.choice((700, 950, 1200, 1450))
         mat = random.choice((M['brick'], M['beige'], M['slate'], M['grey']))
         box('Opp_Bldg%d' % b, x, x + w - 10, -2500, -2000, 0, h, mat, 'Opposite', coll=False)
-        box('Opp_Bldg%d_Shop' % b, x + 60, x + w - 70, -2004, -2000, 30, 250, M['litwin'] if random.random() < 0.5 else M['darkwin'], 'Opposite', coll=False)
+        # The street faces +Y. Embed the back and leave the visible face 2 cm proud.
+        box('Opp_Bldg%d_Shop' % b, x + 60, x + w - 70, -2002, -1998, 30, 250, M['litwin'] if random.random() < 0.5 else M['darkwin'], 'Opposite', coll=False)
         for fz in range(340, h - 120, 260):
             for wx in range(x + 70, x + w - 120, 170):
                 lit = random.random() < 0.35
-                box('Opp_Bldg%d_W_%d_%d' % (b, wx, fz), wx, wx + 90, -2004, -2000, fz, fz + 150, M['litwin'] if lit else M['darkwin'], 'Opposite', coll=False)
+                box('Opp_Bldg%d_W_%d_%d' % (b, wx, fz), wx, wx + 90, -2002, -1998, fz, fz + 150, M['litwin'] if lit else M['darkwin'], 'Opposite', coll=False)
         x += w; b += 1
     # street lamps on near sidewalk
     for i, lx in enumerate((-700, 700)):

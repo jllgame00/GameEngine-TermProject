@@ -29,6 +29,25 @@ def frames(n=4):
  for _ in range(n):yield
 
 def widgets(path):return list(unreal.WidgetLibrary.get_all_widgets_of_class(world,cls(path),True))
+
+def verify_modal_input(panel):
+ assert flow.get_editor_property('GameplayModalWidget')==panel
+ assert pc.is_move_input_ignored()==bool(panel)
+ assert pc.is_look_input_ignored()==bool(panel)
+
+def observe_result_input():
+ move=unreal.load_asset('/Game/Input/Actions/IA_Move')
+ look=unreal.load_asset('/Game/Input/Actions/IA_Look')
+ origin=pawn.get_actor_location();rotation=pc.get_control_rotation();until=time.monotonic()+.25
+ while time.monotonic()<until:
+  sub.inject_input_vector_for_action(move,unreal.Vector(0,-1,0),[],[])
+  sub.inject_input_vector_for_action(look,unreal.Vector(.12,0,0),[],[])
+  yield
+ travel=pawn.get_actor_location()-origin
+ aim=unreal.MathLibrary.normalized_delta_rotator(pc.get_control_rotation(),rotation)
+ assert abs(travel.x)<.5 and abs(travel.y)<.5 and max(abs(aim.yaw),abs(aim.pitch))<.025
+ R['result_input_probe']={'horizontal_travel_cm':(travel.x**2+travel.y**2)**.5,'aim_delta_deg':max(abs(aim.yaw),abs(aim.pitch))}
+
 def wait(predicate,seconds=20):
  deadline=time.monotonic()+seconds
  while not predicate():
@@ -41,7 +60,7 @@ def click(widget,name):
  key=unreal.Key();key.import_text('Enter');assert interaction.press_and_release_key(key),name
  yield from frames(3)
 
-def interact(actor,path):
+def interact(actor,path,expect_open=True):
  movement=pawn.get_component_by_class(unreal.CharacterMovementComponent);movement.stop_movement_immediately();movement.set_movement_mode(unreal.MovementMode.MOVE_FLYING)
  origin,extent=actor.get_actor_bounds(False);component=pawn.get_editor_property('BPC_Interaction');found=False
  candidates=[(0,unreal.Vector(-1,0,0)),(180,unreal.Vector(1,0,0)),(90,unreal.Vector(0,-1,0)),(-90,unreal.Vector(0,1,0))]
@@ -56,7 +75,7 @@ def interact(actor,path):
  yield from frames()
  sub.inject_input_vector_for_action(unreal.load_asset('/Game/RecordShop/Input/IA_Interact'),unreal.Vector(1,0,0),[],[])
  yield from frames()
- assert len(widgets(path))==1,path
+ assert len(widgets(path))==int(expect_open),path
  if path==TU:movement.set_movement_mode(unreal.MovementMode.MOVE_WALKING)
 
 # Unsaved observer records the actual production dispatchers, including duplicates.
@@ -101,7 +120,7 @@ if DAY7_ONLY:
  fixture=unreal.load_asset(FLOW);g=fn(fixture,'BeginDay7Fixture');end=g.find_graph_entry_pin()
  end=own(g,end,'/Script/UMG.Widget','RemoveFromParent',self=get(g,'PrologueWidgetRef'))
  for key,value in [('PrologueWidgetRef','None'),('TutorialComplete','true'),('PrologueStage',5),('CurrentDay',6),('DayPhase','DayEnding')]:end=assign(g,end,key,value)
- end=restore(g,end);own(g,end,FC,'BeginDay',DayNumber=7);assert L.compile_blueprint(fixture)
+ end=restore(g,end);end=own(g,end,FC,'SetFrontEndShot');own(g,end,FC,'BeginDay',DayNumber=7);assert L.compile_blueprint(fixture)
  R['scope']='isolated unsaved Day7 entry; natural I/J navigation/UI/playback/result/exit and final hook'
 level=unreal.get_editor_subsystem(unreal.LevelEditorSubsystem);editor=unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
 assert level.load_level('/Game/RecordShop/Maps/Greybox/L_RecordShop_Greybox')
@@ -125,6 +144,8 @@ def run():
  home=pawn.get_actor_transform();home_control=pc.get_control_rotation();previous_day=0;previous_bgm_id=None
  for index in (range(15,17)if DAY7_ONLY else range(17)):
   yield from wait(lambda:len(widgets(DU))==1,35)
+  verify_modal_input(widgets(DU)[0])
+  assert not tt.get_editor_property('HasRecord') and str(struct_value(tt.get_editor_property('CurrentRecord'),'RecordID'))=='None'
   customer=flow.get_editor_property('ActiveCustomer');assert customer
   assert len(unreal.GameplayStatics.get_all_actors_of_class(world,cls(CUSTOMER)))==1,'Duplicate customer'
   current_day=flow.get_editor_property('CurrentDay');visit=flow.get_editor_property('ActiveVisit')
@@ -163,6 +184,20 @@ def run():
    flow.call_method('SpawnQueuedCustomer');flow.call_method('SpawnTutorialCustomer');flow.call_method('HandleCustomerExited');flow.call_method('EndCurrentDay');flow.call_method('FinishDayTransition')
   assert before==(flow.get_editor_property('CurrentDay'),flow.get_editor_property('CurrentCustomerIndex'),flow.get_editor_property('ActiveCustomer'))
   manager=flow.get_editor_property('DialogueManagerRef')
+  shot=flow.get_editor_property('DialogueCamera')
+  camera=unreal.GameplayStatics.get_player_camera_manager(world,0)
+  distance=(camera.get_camera_location()-shot.get_actor_location()).length()
+  orientation=unreal.MathLibrary.normalized_delta_rotator(camera.get_camera_rotation(),shot.get_actor_rotation())
+  assert pc.get_view_target()==shot and distance<.5 and max(abs(orientation.pitch),abs(orientation.yaw),abs(orientation.roll))<.11
+  assert pawn.get_editor_property('hidden') and manager.get_editor_property('CurrentLineIndex')==1
+  first_frame=None
+  if index in (0,1):
+   first_frame=OUT.with_name(OUT.stem+'-'+expected[0]+'-first-dialogue.png')
+   unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(first_frame)+'" -nosuffix')
+  elif expected[0]=='J':
+   first_frame=OUT.with_name(OUT.stem+'-J1-line1.png')
+  R.setdefault('first_dialogue_frames',[]).append({'customer':expected[0],'visit':expected[1],
+   'camera_error_cm':distance,'pawn_hidden':True,'capture':str(first_frame) if first_frame else None})
   if index==0:assert str(struct_value(customer.get_editor_property('CustomerProfile'),'CustomerID'))=='TUTORIAL' and str(manager.get_editor_property('ActiveSequenceID'))=='TUTORIAL_Training'
   if index==1:assert list(map(str,manager.get_editor_property('DialogueList')))==['C01_Quiet_%02d'%i for i in range(1,6)] and str(manager.get_editor_property('ActiveSequenceID'))=='A_Visit1'
   R.setdefault('dialogue_sequences',[]).append({'customer':expected[0],'visit':expected[1],'sequence':str(manager.get_editor_property('ActiveSequenceID')),'rows':list(map(str,manager.get_editor_property('DialogueList')))})
@@ -240,6 +275,20 @@ def run():
   if index==1:assert digest(seen)==REFERENCE['a1_display_lines_sha256']
   assert not manager.get_editor_property('DialogueList') and manager.get_editor_property('ActiveDialogueSource') is None and manager.get_editor_property('PendingDialogueSource') is None
   assert pc.get_view_target()==pawn and not pc.get_editor_property('show_mouse_cursor')
+  verify_modal_input(None)
+  if index==0:
+   from prologue_validation_support import verify_tutorial_selection_hint
+   R['tutorial_selection_hint']=yield from verify_tutorial_selection_hint(world,flow,pc,pawn,interaction,shelf)
+   verify_modal_input(None)
+   yield from interact(tt,TU,expect_open=False)
+   verify_modal_input(None)
+   hint=flow.get_editor_property('MissingRecordHintRef')
+   assert hint and hint.is_in_viewport() and str(hint.get_editor_property('ScoreStatus').get_text())=='먼저 LP를 고르세요.'
+   R['empty_turntable_rejected']=True
+   if '-nullrhi' not in unreal.SystemLibrary.get_command_line().lower():
+    capture=OUT.with_name(OUT.stem+'-unselected-turntable.png')
+    unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(capture)+'" -nosuffix')
+    R['empty_turntable_capture']=str(capture);yield from frames(4)
   yield from interact(shelf,SU)
   choice=(2 if index==1 else index%3+1)if HISTORY_TEST else index%3+1
   if expected[0]=='B':choice=3 if expected[1]==1 else 4
@@ -248,6 +297,8 @@ def run():
   elif expected[0]in SINGLE_PROFILES:choice={'E':2,'F':3}[expected[0]]
   elif expected[0]in IJ_PROFILES:choice={'BEST':{'I':4,'J':1},'GOOD':{'I':3,'J':2},'POOR':{'I':1,'J':3}}[os.environ.get('MVP_DAY7_GRADE','BEST')][expected[0]]
   ids=candidates(expected[0],expected[1]);selection=widgets(SU)[0]
+  verify_modal_input(selection)
+  assert flow.get_editor_property('MissingRecordHintRef') is None
   assert list(map(str,flow.call_method('GetActiveCandidateRecordIDs')))==ids
   assert list(map(str,selection.get_editor_property('ResolvedCandidateIDs')))==ids
   card_evidence=[]
@@ -276,6 +327,7 @@ def run():
   old_bgm=flow.get_editor_property('StoreBGMRef');old_bgm_path=old_bgm.get_path_name()if old_bgm else None
   old_bgm=None
   yield from click(selection,'BTN_LP0'+str(slot))
+  verify_modal_input(None)
   assert not flow.get_editor_property('StoreBGMRequested')
   from customer_b_validation_support import expected_score
   score=expected_score(expected[0],expected[1],choice)
@@ -284,6 +336,7 @@ def run():
   assert struct_value(tt.get_editor_property('CurrentRecord'),'Audio')==selected_audio
   if HISTORY_TEST:memory.selected(flow)
   yield from interact(tt,TU);panel=widgets(TU)[0]
+  verify_modal_input(panel)
   for button in ('BTN_OpenLid','BTN_PlaceRecord','BTN_SelectRPM','BTN_RPM33','BTN_MoveTonearm','BTN_Play'):
    yield from wait(lambda:panel.get_editor_property(button).get_is_enabled(),8)
    yield from click(panel,button)
@@ -307,6 +360,8 @@ def run():
    for _ in range(3):flow.call_method('HandleTurntableCompleted');flow.call_method('CommitRecommendationHistory')
    assert [payload(x)for x in flow.get_editor_property('RecommendationHistory')]==before_history
   result=widgets(RU)[0];assert result.get_editor_property('Continue').has_keyboard_focus()
+  verify_modal_input(result)
+  if index==0:yield from observe_result_input()
   if expected[0]in IJ_PROFILES:
    feedback=str(result.get_editor_property('ScoreStatus').get_text());assert feedback==ij_feedback(expected[0],score)
    capture=OUT.with_name(OUT.stem+'-'+expected[0]+'1-result.png')
@@ -321,6 +376,7 @@ def run():
    unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(capture)+'" -nosuffix');R.setdefault('b_ui_captures'if expected[0]=='B'else 'efgh_ui_captures'if expected[0]in SINGLE_PROFILES else 'cd_ui_captures',[]).append(str(capture));yield from frames(4)
   # Virtual Slate user activation; production owning-user focus is asserted above.
   yield from click(result,'Continue')
+  verify_modal_input(None)
   store=flow.get_editor_property('StoreBGMRef');assert store and store.is_playing()
   if store.get_path_name()!=result_bgm_path:assert observer.get_editor_property('NaturalBGMFinishes')>result_finish_count,'Continue restarted BGM without natural completion'
   assert store.get_editor_property('sound')==selected_audio
@@ -328,11 +384,16 @@ def run():
   # Restore fixture-only approach location so the player cannot block the exit route.
   pawn.set_actor_transform(home,False,True);pc.set_control_rotation(home_control)
   yield from wait(lambda:flow.get_editor_property('ActiveCustomer') is None,15)
-  assert pc.get_view_target()==pawn and pc.get_editor_property('show_mouse_cursor')==(index==16)
+  if index==16 and flow.get_editor_property('EndingWidgetRef'):
+   assert pc.get_view_target()==flow.get_editor_property('RecordPresentationCamera') and pawn.get_editor_property('hidden')
+  else:
+   assert pc.get_view_target()==pawn and not pawn.get_editor_property('hidden')
+  assert pc.get_editor_property('show_mouse_cursor')==(index==16)
   assert not any(widgets(p) for p in (DU,SU,TU,RU))
   for _ in range(3):flow.call_method('HandleCustomerExited')
   R['cycles'].append({'id':expected[0],'visit':expected[1],'day':expected[2],'listening_to_result_seconds':elapsed,'choice':choice,'slot':slot,'candidates':ids,'audio':selected_audio.get_path_name(),'score':score,'store_bgm_played':True,'store_bgm_id':selected_id,'store_bgm_component':result_bgm_path,'no_overlap':True,'continue_no_restart':True,'recovered':True});R['events']=observed();save()
  if not DAY7_ONLY:assert set(DATA['records']).issubset({'RS00'+str(c['choice'])for c in R['cycles']})
+ R['modal_input_cycles_checked']=len(R['cycles'])
  yield from wait(lambda:flow.get_editor_property('FinalStoryEventTriggered'),8)
  events=observed();assert events['StartedDays']==events['EndedDays']==([7]if DAY7_ONLY else list(range(1,8))),events
  assert list(zip(events['FinishedIDs'],events['FinishedVisits']))==[(x[0],x[1]) for x in (EXPECTED[-2:]if DAY7_ONLY else EXPECTED)],events
@@ -345,6 +406,15 @@ def run():
  assert str(flow.get_editor_property('PresentationPhase'))=='EndingDialogue'
  assert flow.get_editor_property('StoreBGMRef')and flow.get_editor_property('StoreBGMRef').is_playing()
  assert str(flow.get_editor_property('CurrentStoreBGMRecordID'))==previous_bgm_id
+ assert pc.get_view_target()==flow.get_editor_property('RecordPresentationCamera') and pawn.get_editor_property('hidden')
+ record_mesh=tt.get_editor_property('Record')
+ assert tt.get_editor_property('HasRecord') and tt.get_editor_property('SelectedRPM')>0 and record_mesh.is_visible()
+ yaw_before=record_mesh.get_editor_property('relative_rotation').yaw
+ until=time.monotonic()+.15
+ while time.monotonic()<until:yield
+ yaw_after=record_mesh.get_editor_property('relative_rotation').yaw
+ assert abs((yaw_after-yaw_before+180)%360-180)>1.0,'Final LP mesh did not rotate'
+ R['ending_record_motion']={'visible':True,'rpm':tt.get_editor_property('SelectedRPM'),'yaw_before':yaw_before,'yaw_after':yaw_after}
  before=pawn.get_actor_location();until=time.monotonic()+.35
  while time.monotonic()<until:
   sub.inject_input_vector_for_action(unreal.load_asset('/Game/Input/Actions/IA_Move'),unreal.Vector(0,-.25,0),[],[]);yield

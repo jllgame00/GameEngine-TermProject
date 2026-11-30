@@ -62,7 +62,10 @@ def check_card(panel,cat,ids):
   record=panel.get_editor_property('CardRecord'+str(index));assert str(struct_value(record,'RecordID'))==identity
   row=panel.get_editor_property('BTN_LP0'+str(index)).get_content();image=row.get_child_at(0);label=row.get_child_at(1)
   assert isinstance(image,unreal.Image)and isinstance(label,unreal.TextBlock)
-  assert str(struct_value(record,'Title'))in str(label.get_text())and str(struct_value(record,'Artist'))in str(label.get_text())
+  lines=str(label.get_text()).splitlines()
+  assert len(lines)==2 and lines[0]==f"{struct_value(record,'Title')} / {struct_value(record,'Artist')}"
+  tags=[part.strip()for part in lines[1].split('·')]
+  assert len(tags)==3 and all(tags), (identity, lines)
   cover=struct_value(record,'Cover');assert image.get_editor_property('brush').get_editor_property('resource_object')==cover
   assert image.get_visibility()==(unreal.SlateVisibility.HIT_TEST_INVISIBLE if cover else unreal.SlateVisibility.COLLAPSED)
   assert panel.get_editor_property('BTN_LP0'+str(index)).get_is_enabled()

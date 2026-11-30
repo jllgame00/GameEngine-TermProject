@@ -66,7 +66,9 @@ def fresh_title(world,flow,pc,pawn):
  assert not flow.get_editor_property('TurntableRef').get_editor_property('HasRecord')
  assert flow.get_editor_property('TurntableRef').is_actor_tick_enabled()
  assert flow.get_editor_property('PrologueStage')==0 and flow.get_editor_property('PrologueWidgetRef')is None and flow.get_editor_property('EndingWidgetRef')is None
- assert pc.get_editor_property('show_mouse_cursor')and pc.get_view_target()==pawn
+ shot=flow.get_editor_property('ShopPresentationCamera')
+ assert shot and pc.get_editor_property('show_mouse_cursor') and pc.get_view_target()==shot
+ assert pawn.get_editor_property('hidden'),'Player mesh visible in Title'
  assert not unreal.GameplayStatics.get_all_actors_of_class(world,unreal.load_class(None,CUSTOMER));no_audio(world,flow)
  panel=flow.get_editor_property('TitleWidgetRef');assert panel and panel.is_in_viewport()
  assert str(panel.get_editor_property('RecordTitle').get_text())==DATA['title']and str(panel.get_editor_property('RecordID').get_text())==DATA['new_game']
@@ -85,13 +87,20 @@ def new_game(editor,flow):
  assert not new_flow.get_editor_property('TurntableRef').get_editor_property('HasRecord');no_audio(fresh[0],new_flow)
  assert new_flow.get_editor_property('TurntableRef').is_actor_tick_enabled()
  yield from frames(12);return fresh
-def finish_ending(editor,flow,component,report,out,captures=True):
+def finish_ending(editor,flow,component,report,out,captures=True,skip_credits=False,navigate_skip=None):
  yield from wait(lambda:str(flow.get_editor_property('PresentationPhase'))=='EndingDialogue')
  world=flow.get_world();panel=flow.get_editor_property('EndingWidgetRef');assert panel
  selected=str(flow.get_editor_property('CurrentStoreBGMRecordID'));sound=flow.get_editor_property('StoreBGMSound')
  from history_validation_support import payload
+ from narrative_validation_support import struct_value
+ record_title=None
+ if selected!='None':
+  found,record=flow.get_editor_property('RecordCatalogue').call_method('ResolvePlayableRecord',args=(selected,))
+  assert found,selected
+  record_title=str(struct_value(record,'Title'))
  history=[payload(e)for e in flow.get_editor_property('RecommendationHistory')]
  pc=unreal.GameplayStatics.get_player_controller(world,0);pawn=unreal.GameplayStatics.get_player_pawn(world,0)
+ camera=unreal.GameplayStatics.get_player_camera_manager(world,0)
  assert flow.get_editor_property('ActiveCustomer')is None and flow.get_editor_property('ActiveVisit')is None
  assert not unreal.GameplayStatics.get_all_actors_of_class(world,unreal.load_class(None,CUSTOMER))
  for _ in range(3):flow.call_method('BeginEnding',args=('FinalStoryEvent',));flow.call_method('FinishDayTransition');flow.call_method('SpawnQueuedCustomer')
@@ -100,28 +109,65 @@ def finish_ending(editor,flow,component,report,out,captures=True):
  for index,page in enumerate(DATA['pages']):
   yield from wait(lambda:flow.get_editor_property('FrontEndInputReady'))
   assert flow.get_editor_property('EndingStep')==index and str(flow.get_editor_property('PresentationPhase'))==page['phase']
-  assert str(panel.get_editor_property('RecordTitle').get_text())==page['title']
+  displayed_title=page['title']
+  if index==0 and record_title:
+   displayed_title=f'〈{record_title}〉' if len(record_title)<=14 else record_title
+  assert str(panel.get_editor_property('RecordTitle').get_text())==displayed_title
   assert str(panel.get_editor_property('ScoreStatus').get_text())==page['body']
   assert str(panel.get_editor_property('RecordID').get_text())==page['action']
   assert panel.get_editor_property('Continue').has_keyboard_focus()
-  assert pc.get_view_target()==pawn and pc.get_editor_property('show_mouse_cursor')
+  caption=panel.get_editor_property('Heading')
+  if index==0 and record_title:
+   assert caption.get_visibility()==unreal.SlateVisibility.HIT_TEST_INVISIBLE
+   assert str(caption.get_text())=='마지막으로 재생한 음반'
+  else:
+   assert caption.get_visibility()==unreal.SlateVisibility.COLLAPSED
+  skip=panel.get_editor_property('SkipCredits')
+  assert skip.get_visibility()==(unreal.SlateVisibility.VISIBLE if index==3 else unreal.SlateVisibility.COLLAPSED)
+  assert skip.get_is_enabled()==(index==3)
+  shot=flow.get_editor_property('RecordPresentationCamera' if index<3 else 'ShopPresentationCamera')
+  assert shot and pc.get_view_target()==shot and pc.get_editor_property('show_mouse_cursor'), (index,pc.get_view_target())
+  camera_error=(camera.get_camera_location()-shot.get_actor_location()).length()
+  angle=unreal.MathLibrary.normalized_delta_rotator(camera.get_camera_rotation(),shot.get_actor_rotation())
+  assert camera_error<.5 and max(abs(angle.pitch),abs(angle.yaw),abs(angle.roll))<.11, (index,camera_error,angle)
+  assert pawn.get_editor_property('hidden'),'Player mesh visible in Ending'
   assert [payload(e)for e in flow.get_editor_property('RecommendationHistory')]==history
   assert len(unreal.WidgetLibrary.get_all_widgets_of_class(world,unreal.load_class(None,EC),True))==1
   if sound:
    ref=flow.get_editor_property('StoreBGMRef');assert ref and ref.is_playing()and ref.get_editor_property('sound')==sound
    assert str(flow.get_editor_property('CurrentStoreBGMRecordID'))==selected
    assert len([a for a in unreal.ObjectIterator(unreal.AudioComponent)if a.get_world()==world and a.is_playing()])==1
-  pages.append(dict(index=index,phase=page['phase'],title=page['title'],audio=selected))
+  pages.append(dict(index=index,phase=page['phase'],title=page['title'],audio=selected,camera=shot.get_actor_label(),camera_error_cm=camera_error,
+                    last_record_title=record_title if index==0 else None))
   if captures:
+   settled=time.monotonic()+.16
+   while time.monotonic()<settled:yield
    path=out.with_name(out.stem+'-ending-'+str(index)+'.png');unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(path)+'" -nosuffix');yield from frames(4);pages[-1]['capture']=str(path)
   # A forged origin cannot consume the one available action.
   flow.call_method('AdvanceEnding',args=(None,));assert flow.get_editor_property('EndingStep')==index
+  flow.call_method('SkipEndingCredits',args=(None,));assert flow.get_editor_property('FrontEndInputReady')
+  if index!=3:
+   flow.call_method('SkipEndingCredits',args=(panel,));assert flow.get_editor_property('FrontEndInputReady')
+  if index==3 and skip_credits:
+   if navigate_skip:
+    yield from navigate_skip(skip)
+   else:
+    component.set_focus(panel.get_editor_property('Continue'))
+    key=unreal.Key();key.import_text('Tab');assert component.press_and_release_key(key)
+    yield from frames(2)
+    assert skip.has_any_user_focus(),'Completion could not tab to Title'
+    key.import_text('Enter');assert component.press_and_release_key(key)
+   assert not flow.get_editor_property('FrontEndInputReady')
+   flow.call_method('AdvanceEnding',args=(panel,));flow.call_method('SkipEndingCredits',args=(panel,))
+   assert flow.get_editor_property('EndingStep')==3 and str(flow.get_editor_property('PresentationPhase')) in ('Leaving','Traveling')
+   break
   def duplicate():
    if index<len(DATA['pages'])-1:
     after=flow.get_editor_property('EndingStep');assert after==index+1
     flow.call_method('AdvanceEnding',args=(panel,));assert flow.get_editor_property('EndingStep')==after,'Repeated callback skipped a page'
+    flow.call_method('SkipEndingCredits',args=(panel,));assert str(flow.get_editor_property('PresentationPhase')) not in ('Leaving','Traveling')
   yield from click(panel,component,duplicate)
- report.setdefault('ending_runs',[]).append(dict(pages=pages,record=selected,single_widget=True,duplicate_safe=True,history_count=len(history),history_unchanged=True))
+ report.setdefault('ending_runs',[]).append(dict(pages=pages,record=selected,skipped_credits=skip_credits,single_widget=True,duplicate_safe=True,history_count=len(history),history_unchanged=True))
  if alive(flow):
   assert str(flow.get_editor_property('PresentationPhase'))in ('Leaving','Traveling')
   for _ in range(3):flow.call_method('ReturnToTitle');flow.call_method('BeginEnding',args=('FinalStoryEvent',));flow.call_method('FinishDayTransition')
