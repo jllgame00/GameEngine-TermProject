@@ -50,27 +50,39 @@ try:
  assert [row['IsEndNode'] for row in rows]==[False,False,False,False,True]
  import sys
  sys.path.insert(0,str(Path(unreal.Paths.project_dir())/'Scripts/Unreal'))
- from narrative_validation_support import assert_reference_integrity,canonical_record
- from record_expansion_support import RECORD_IDS
- R['narrative_reference_integrity']=assert_reference_integrity()
+ from narrative_validation_support import (assert_reference_integrity,canonical_record,
+                                           LEGACY_RECOMMENDATION_WAVES,official_record_ids)
+ R['narrative_reference_integrity']=assert_reference_integrity(official_covers=True)
  bp=unreal.load_asset('/Game/RecordShop/UI/RecordSelection/WBP_RecordSelect')
  assert not any(n.get_class().get_name()=='K2Node_MakeStruct' for n in unreal.BlueprintGraphEditor.get_graph_editor_by_name(bp,'EventGraph').list_all_nodes())
  catalogue=unreal.load_asset('/Game/RecordShop/Data/Records/DA_RecordCatalogue');table=catalogue.get_editor_property('Table')
- assert list(map(str,unreal.DataTableFunctionLibrary.get_data_table_row_names(table)))==RECORD_IDS
+ ids=official_record_ids(catalogue)
+ assert list(map(str,unreal.DataTableFunctionLibrary.get_data_table_row_names(table)))==ids
+ source_durations={}
+ if len(ids)==12:
+  audit=Path(unreal.Paths.project_dir())/'Saved/Phase4C/music-audit.json'
+  source_durations={item['record_id']:item['source']['duration_seconds']
+                    for item in json.loads(audit.read_text(encoding='utf-8-sig'))['tracks']}
+  assert list(source_durations)==ids
  records=[]
- for identity in ('RS001','RS002','RS003'):
+ for identity in (ids if source_durations else ids[:3]):
   ok,data=catalogue.call_method('ResolvePlayableRecord',args=(identity,));assert ok,identity
   record=canonical_record(data)
   record['expected_score']=sum((record['Mood']==fields['Mood'],record['Genre']==fields['MusicPreference'],record['Theme']==fields['Personality']))
   records.append(record)
- assert {record['RecordID']:record['expected_score'] for record in records}=={'RS001':3,'RS002':2,'RS003':0}
+ assert {record['RecordID']:record['expected_score'] for record in records[:3]}=={'RS001':3,'RS002':2,'RS003':0}
  for record in records:
-  expected={'RS001':'RS001_Best','RS002':'RS002_Good','RS003':'RS003_Poor'}[record['RecordID']]
-  assert expected in record['Audio'], record
-  sound=unreal.load_asset('/Game/RecordShop/Audio/Music/'+expected)
-  assert sound and 24 <= sound.get_editor_property('duration') <= 40
+  rid=record['RecordID']
+  expected=f'SW_{rid}_Suno' if source_durations else LEGACY_RECOMMENDATION_WAVES[rid]
+  path='/Game/RecordShop/Audio/Music/'+expected
+  assert record['Audio']==f'{path}.{expected}',record
+  sound=unreal.load_asset(path)
+  assert sound,record
+  duration=sound.get_editor_property('duration')
+  if source_durations:assert abs(duration-source_durations[rid])<.02,record
+  else:assert 24 <= duration <= 40,record
   assert sound.get_editor_property('num_channels')==2 and not sound.get_editor_property('looping')
-  assert '/Game/RecordShop/Audio/Music/'+expected in R['packages']
+  assert path in R['packages'] and record['Cover'].split('.')[0] in R['packages'],record
  R['authored_content']={'profile':fields,'dialogue':rows,'catalogue':records,'rule':'Existing CalculateLPScore: Mood / Genre / Theme map to Mood / MusicPreference / Personality; one point each. Energy is descriptive.'}
  # Fonts must be cooked project dependencies, rather than the editor-only Korean fallback.
  font_path='/Game/RecordShop/UI/Fonts/NanumGothic_Font'

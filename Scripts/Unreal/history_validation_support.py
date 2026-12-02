@@ -1,6 +1,7 @@
 """Assertions for live history production tests; never writes history/day authority."""
 import unreal
 from customer_b_validation_support import expected_score,expected_result
+from phase3_recommendation import expected_visit_score
 FIELDS=('CustomerID','VisitNumber','Day','RecordID','RecommendationScore','RecommendationResult','Sequence')
 def payload(entry):
  if entry is None:return None
@@ -35,7 +36,9 @@ class MemoryChecks:
  def result(self,flow,expected,index,choice):
   identity,number,day,_=expected
   if index:
-   self.entries.append(dict(CustomerID=identity,VisitNumber=number,Day=day,RecordID='RS00'+str(choice),RecommendationScore=expected_score(identity,number,choice),RecommendationResult=expected_result(expected_score(identity,number,choice)),Sequence=len(self.entries)+1))
+   record_id=f'RS{choice:03}'
+   score=expected_visit_score(expected_score(identity,number,choice),identity,number,record_id)
+   self.entries.append(dict(CustomerID=identity,VisitNumber=number,Day=day,RecordID=record_id,RecommendationScore=score,RecommendationResult=expected_result(score),Sequence=len(self.entries)+1))
   assert len(flow.get_editor_property('RecommendationHistory'))==len(self.entries)
   expected_entries=[x for x in self.entries if x['CustomerID']==identity]
   for entry in expected_entries:

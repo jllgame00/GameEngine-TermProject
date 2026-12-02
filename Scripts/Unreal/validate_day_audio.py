@@ -9,7 +9,10 @@ assert level.load_level('/Game/RecordShop/Maps/Greybox/L_RecordShop_Greybox')
 import sys
 sys.path.insert(0,str(Path(unreal.Paths.project_dir())/'Scripts/Unreal'))
 from day_graph_helpers import *
-bp=unreal.load_asset('/Game/RecordShop/Core/Flow/BP_GameFlowManager');g=fn(bp,'PrepareAudioFixtureResult');end=assign(g,g.find_graph_entry_pin(),'ResultStartedForCustomer','true');own(g,end,'/Game/RecordShop/Core/Flow/BP_GameFlowManager.BP_GameFlowManager_C','SetGameFlowState',NewState='NewEnumerator5');assert L.compile_blueprint(bp)
+path='/Game/RecordShop/Core/Flow/BP_GameFlowManager';fc=path+'.BP_GameFlowManager_C'
+bp=unreal.load_asset(path)
+g=fn(bp,'PrepareAudioFixtureSelection');own(g,g.find_graph_entry_pin(),fc,'SetGameFlowState',NewState='NewEnumerator2')
+g=fn(bp,'PrepareAudioFixtureResult');end=assign(g,g.find_graph_entry_pin(),'ResultStartedForCustomer','true');own(g,end,fc,'SetGameFlowState',NewState='NewEnumerator5');assert L.compile_blueprint(bp)
 unreal.EditorPythonScripting.set_keep_python_script_alive(True);level.editor_request_begin_play();started=time.monotonic();phase={'gen':None,'end':None,'busy':False}
 def run():
  while not editor.get_game_world():yield
@@ -18,6 +21,7 @@ def run():
  panel=flow.get_editor_property('PrologueWidgetRef');assert panel
  assert flow.get_editor_property('StoreBGMRef')is None
  ok,record=flow.get_editor_property('RecordCatalogue').call_method('ResolvePlayableRecord',args=('RS001',));assert ok
+ flow.call_method('PrepareAudioFixtureSelection')
  flow.call_method('HandleRecordSelected',args=(record,));flow.call_method('PrepareAudioFixtureResult')
  flow.call_method('StartStoreBGM');audio=flow.get_editor_property('StoreBGMRef');assert audio and audio.is_playing()
  original=audio.get_path_name();source=audio.get_editor_property('sound').get_path_name();duration=audio.get_editor_property('sound').get_editor_property('duration')

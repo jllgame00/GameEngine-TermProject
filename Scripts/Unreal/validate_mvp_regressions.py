@@ -835,14 +835,32 @@ def run():
   return {'cases':records,'maximum_assignment_repaired':True,'limitation':'AvailableLPs remains unused by the existing scaffold; MaxScore is not used for presentation. Three explicit profile comparisons produce 0-3.'}
  check('raw_score_output_all_eight_combinations',score_contract)
  def selection_guards():
+  from narrative_validation_support import struct_value
+  from record_expansion_support import RECORD_IDS,SCORES
   observed=[]
-  for i in range(3):
+  for slot in (1,2,4,5,6,3):  # Finish on RS003 for the existing POOR Result path.
+   identity=RECORD_IDS[slot-1]
    interact(shelves[0]);interact(shelves[0]);interact(shelves[1]);interact(tt)
    assert len(widgets(SU))==1 and not widgets(TU)
-   click(widgets(SU)[0],f'BTN_LP0{i+1}');assert not widgets(SU);assert not pc.get_editor_property('show_mouse_cursor');assert tt.get_editor_property('HasRecord')
-   record=tt.get_editor_property('CurrentRecord').export_text();assert f'RS00{i+1}' in record
-   assert flow.get_editor_property('RawScoreAvailable') and flow.get_editor_property('RawRecommendationScore')==[3,2,0][i]
-   observed.append(record)
+   panel=widgets(SU)[0]
+   assert list(map(str,panel.get_editor_property('ResolvedCandidateIDs')))==RECORD_IDS
+   score_events_before=observer.get_editor_property('Scores')
+   before=tt.get_editor_property('CurrentRecord').export_text()
+   click(panel,f'BTN_LP0{slot}')
+   assert widgets(SU)==[panel] and pc.get_editor_property('show_mouse_cursor')
+   assert panel.get_editor_property('BrowsedIndex')==slot
+   assert str(struct_value(panel.get_editor_property('BrowsedRecord'),'RecordID'))==identity
+   assert tt.get_editor_property('CurrentRecord').export_text()==before
+   assert observer.get_editor_property('Scores')==score_events_before
+   click(panel,'RecommendButton')
+   assert not widgets(SU) and not pc.get_editor_property('show_mouse_cursor') and tt.get_editor_property('HasRecord')
+   record=tt.get_editor_property('CurrentRecord');assert str(struct_value(record,'RecordID'))==identity
+   assert flow.get_editor_property('RawScoreAvailable') and flow.get_editor_property('RawRecommendationScore')==SCORES['A'][slot-1]
+   assert observer.get_editor_property('Scores')==score_events_before+1
+   assert panel.get_editor_property('RecommendationCommitted')
+   panel.call_method('ConfirmRecommendation')
+   assert observer.get_editor_property('Scores')==score_events_before+1
+   observed.append({'slot':slot,'record':identity,'duplicate_rejected':True})
   return observed
  check('selection_ownership_all_records_and_modals',selection_guards)
  def optional_score():

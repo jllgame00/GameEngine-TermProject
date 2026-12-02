@@ -13,8 +13,10 @@ class EndingSource(unittest.TestCase):
   self.assertEqual(len(p),9)
  def test_unknown_credits_do_not_invent_rights(self):
   data=json.loads((ROOT/'Scripts/Unreal/ending_content.json').read_text(encoding='utf8'))
-  unknown=[x for x in data['credits_sources']if x['status']=='CREDIT_VERIFICATION_REQUIRED'];self.assertEqual(len(unknown),3)
-  for entry in unknown:self.assertNotIn('license',entry);self.assertNotIn('author',entry)
+  team=[x for x in data['credits_sources']if x['status']=='TEAM_ATTESTED_PROJECT_USE'];self.assertEqual(len(team),3)
+  for entry in team:self.assertNotIn('license',entry);self.assertNotIn('author',entry)
+  self.assertIn('Adobe Mixamo',data['pages'][7]['body'])
+  self.assertNotIn('확인 중',data['pages'][7]['body'])
   self.assertIn('정우빈 — Integration / Core Flow / Camera',data['pages'][4]['body'])
  def test_exact_hash_migration(self):
   from ending_validation_support import reference,migrated_hash

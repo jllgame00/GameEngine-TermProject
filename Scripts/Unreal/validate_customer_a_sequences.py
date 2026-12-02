@@ -4,8 +4,11 @@ from pathlib import Path
 ROOT=Path(unreal.Paths.project_dir());sys.path.insert(0,str(ROOT/'Scripts/Unreal'))
 from narrative_graph_helpers import *
 from narrative_validation_support import assert_reference_integrity,struct_value
-from record_expansion_support import candidates
+from record_expansion_support import RECORD_IDS
+from customer_identity_support import integrated_rows
 from customer_a_validation_support import expected_a_rows
+from phase3_narrative_support import expected_feedback,expected_lines
+from phase3_recommendation import expected_visit_score
 FC='/Game/RecordShop/Core/Flow/BP_GameFlowManager.BP_GameFlowManager_C';MC='/Game/DialogueManager.DialogueManager_C'
 VC='/Game/RecordShop/Data/Schedule/BP_CustomerVisitDefinition.BP_CustomerVisitDefinition_C';EC='/Game/RecordShop/Data/History/BP_RecommendationHistoryEntry.BP_RecommendationHistoryEntry_C'
 CC='/Game/RecordShop/Characters/Customers/Common/BP_Customer.BP_Customer_C';C01='/Game/RecordShop/Characters/Customers/Customer01/Blueprints/BP_Customer01.BP_Customer01_C'
@@ -64,9 +67,9 @@ def run():
    entries.append(entry)
   dm.call_method('CancelDialogueSequence');observer.call_method('SetFixture',args=(flow,visit,entries,profile));flow.call_method('ApplyVisitContext')
   flow.call_method('PrepareRevisitMemory')
-  ef=first if mode=='normal'else None;expected=expected_a_rows(number,ef,second if mode=='normal'else None)
+  ef=first if mode=='normal'else None;expected=integrated_rows(expected_a_rows(number,ef,second if mode=='normal'else None),'A',number)
   assert list(map(str,dm.get_editor_property('PendingDialogueRows')))==expected,(number,first,second,mode,list(map(str,dm.get_editor_property('PendingDialogueRows'))),expected)
-  assert list(map(str,flow.call_method('GetActiveCandidateRecordIDs')))==candidates('A',number)
+  assert list(map(str,flow.call_method('GetActiveCandidateRecordIDs')))==RECORD_IDS
   runtime=flow.get_editor_property('ActiveCustomer').get_editor_property('CustomerProfile')
   assert [str(struct_value(runtime,k))for k in ('CustomerID','Mood','MusicPreference','Personality')]==['A','Quiet','Jazz','Traditional']
   before_finish=observer.get_editor_property('Finishes');dm.call_method('StartDialogue')
@@ -78,7 +81,7 @@ def run():
    if mode=='normal'and first=='BEST'and (number==2 or second=='BEST')and i in (0,len(expected)-2,len(expected)-1):
     capture=OUT.with_name(OUT.stem+'-A'+str(number)+'-line'+str(i+1)+'.png');unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(capture)+'" -nosuffix');R.setdefault('screenshots',[]).append(str(capture));yield from frames(3)
    dm.call_method('ShowNextLine')
-  assert list(map(str,observer.get_editor_property('Lines')))==[TEXTS[row]for row in expected]
+  assert list(map(str,observer.get_editor_property('Lines')))==[expected_lines('A',number,TEXTS)[row] for row in expected]
   assert len(set(map(str,observer.get_editor_property('Speakers'))))==1
   assert observer.get_editor_property('Finishes')==before_finish+1
   dm.call_method('ShowNextLine');assert observer.get_editor_property('Finishes')==before_finish+1
@@ -86,10 +89,21 @@ def run():
   assert list(flow.get_editor_property('RecommendationHistory'))==entries,'Dialogue mutated History'
   R['cases'].append(dict(visit=number,v1=first,v2=second,mode=mode,rows=expected,lines=len(expected),intro=str(flow.get_editor_property('NarrativeMemoryIntroKey')),pass_=True));save()
  assert unreal.get_default_object(unreal.load_class(None,C01)).get_editor_property('CustomerProfile').export_text()==original
- for rid,score in [('RS001',3),('RS002',2),('RS003',0)]:
+ library=unreal.get_default_object(unreal.load_class(None,'/Script/UMG.WidgetBlueprintLibrary'))
+ result_class=unreal.load_class(None,'/Game/RecordShop/UI/Result/WBP_Result_IntegrationFallback.WBP_Result_IntegrationFallback_C')
+ panel=library.call_method('Create',args=(world,result_class,unreal.GameplayStatics.get_player_controller(world,0)))
+ for number in (2,3):
+  visit=unreal.load_asset('/Game/RecordShop/Data/Schedule/DA_Visit_A_'+str(number))
+  observer.call_method('SetFixture',args=(flow,visit,[],profile));flow.call_method('ApplyVisitContext')
+  for score in (0,1,2,3):
+   panel.call_method('SetRawScoreDisplay',args=(True,score))
+   feedback=str(panel.get_editor_property('ScoreStatus').get_text())
+   assert feedback==expected_feedback('A',number,score),(number,score,feedback)
+   R.setdefault('result_feedback',[]).append(dict(visit=number,score=score,text=feedback))
+ for rid,base_score in [('RS001',3),('RS002',2),('RS003',0),('RS006',1)]:
   found,record=flow.get_editor_property('RecordCatalogue').call_method('ResolveRecord',args=(rid,));assert found
-  flow.call_method('SetGameFlowState',args=(selection_state,));flow.call_method('ResetRawScore');flow.call_method('HandleRecordSelected',args=(record,));assert flow.get_editor_property('RawRecommendationScore')==score
- R['reference_integrity']=assert_reference_integrity();R.update(complete=True,**{'pass':True});save()
+  flow.call_method('SetGameFlowState',args=(selection_state,));flow.call_method('ResetRawScore');flow.call_method('HandleRecordSelected',args=(record,));assert flow.get_editor_property('RawRecommendationScore')==expected_visit_score(base_score,'A',3,rid)
+ R['reference_integrity']=assert_reference_integrity(official_covers=True);R.update(complete=True,**{'pass':True});save()
 def tick(delta):
  if phase['busy']:return
  phase['busy']=True

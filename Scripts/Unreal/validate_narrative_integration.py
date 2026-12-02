@@ -3,7 +3,8 @@ import unreal,json,os,sys,time,traceback
 from pathlib import Path
 ROOT=Path(unreal.Paths.project_dir());sys.path.insert(0,str(ROOT/'Scripts/Unreal'))
 from narrative_graph_helpers import *
-from narrative_validation_support import assert_reference_integrity,canonical_record,struct_value,returned_flag
+from narrative_validation_support import assert_reference_integrity,struct_value,returned_flag
+from record_expansion_support import RECORD_IDS
 FLOW='/Game/RecordShop/Core/Flow/BP_GameFlowManager';FC=FLOW+'.BP_GameFlowManager_C'
 VC='/Game/RecordShop/Data/Schedule/BP_CustomerVisitDefinition.BP_CustomerVisitDefinition_C';NC='/Game/RecordShop/Data/Narrative/BP_VisitNarrativeDefinition.BP_VisitNarrativeDefinition_C'
 KC='/Game/RecordShop/Data/Records/BP_RecordCatalogue.BP_RecordCatalogue_C';EC='/Game/RecordShop/Data/History/BP_RecommendationHistoryEntry.BP_RecommendationHistoryEntry_C'
@@ -42,7 +43,7 @@ def run():
  while not editor.get_game_world():yield
  world=editor.get_game_world();flow=unreal.GameplayStatics.get_all_actors_of_class(world,unreal.load_class(None,FC))[0];pc=unreal.GameplayStatics.get_player_controller(world,0)
  flow.set_editor_property('EnableDaySchedule',False)
- R['reference_integrity']=assert_reference_integrity()
+ R['reference_integrity']=assert_reference_integrity(official_covers=True)
  for _ in range(3):flow.call_method('AdvancePrologue');yield from frames()
  deadline=time.monotonic()+40
  while not flow.get_editor_property('DialogueWidgetRef'):
@@ -97,24 +98,58 @@ def run():
  assert not cat.call_method('ResolveRecord',args=('INVALID',))[0]
  if flow.get_editor_property('RecommendationHistory'):
   entry=flow.call_method('GetLatestRecommendation',args=('B',));assert cat.call_method('ResolveRecord',args=(str(entry.get_editor_property('RecordID')),))[0]
- ids=list(map(str,flow.call_method('GetActiveCandidateRecordIDs')));assert ids==['RS003','RS001','RS002']
- widget=unreal.get_default_object(unreal.load_class(None,'/Script/UMG.WidgetBlueprintLibrary')).call_method('Create',args=(world,unreal.load_class(None,UC),pc))
- assert returned_flag(widget.call_method('ConfigureRecordCandidates',args=(fixture_cat,ids)))
+ assert list(map(str,flow.call_method('GetActiveCandidateRecordIDs')))==RECORD_IDS
+ assert list(map(str,definition.get_editor_property('CandidateRecordIDs')))==['RS003','RS001','RS002']
+ create_widget=unreal.get_default_object(unreal.load_class(None,'/Script/UMG.WidgetBlueprintLibrary'))
+ def make_widget():
+  return create_widget.call_method('Create',args=(world,unreal.load_class(None,UC),pc))
+ def click(panel,name):
+  panel.get_editor_property(name).get_editor_property('on_clicked').broadcast()
+ widget=make_widget()
+ assert returned_flag(widget.call_method('ConfigureRecordCandidates',args=(cat,RECORD_IDS)))
  widget.add_to_viewport(20);yield from frames()
- capture=OUT.with_name(OUT.stem+'-three-candidates.png');unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(capture)+'" -nosuffix');R['three_candidate_capture']=str(capture);yield from frames(4)
- assert list(map(str,widget.get_editor_property('ResolvedCandidateIDs')))==ids and widget.is_in_viewport()
- for index,identity in enumerate(ids,1):
+ if '-nullrhi' not in unreal.SystemLibrary.get_command_line().lower():
+  capture=OUT.with_name(OUT.stem+'-six-sleeves.png')
+  unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(capture)+'" -nosuffix')
+  R['six_sleeve_capture']=str(capture);yield from frames(4)
+ assert list(map(str,widget.get_editor_property('ResolvedCandidateIDs')))==RECORD_IDS and widget.is_in_viewport()
+ for index,identity in enumerate(RECORD_IDS,1):
   assert str(struct_value(widget.get_editor_property('CardRecord'+str(index)),'RecordID'))==identity
   assert widget.get_editor_property('BTN_LP0'+str(index)).get_is_enabled()
- observer.call_method(str(widgetbind.get_node_title()),args=(widget,));before=observer.get_editor_property('SelectionEvents');widget.get_editor_property('BTN_LP01').get_editor_property('on_clicked').broadcast();yield from frames()
+ observer.call_method(str(widgetbind.get_node_title()),args=(widget,))
+ before=observer.get_editor_property('SelectionEvents')
+ click(widget,'BTN_LP03');yield from frames()
+ assert observer.get_editor_property('SelectionEvents')==before and widget.is_in_viewport()
+ assert widget.get_editor_property('BrowsedIndex')==3
+ assert str(struct_value(widget.get_editor_property('BrowsedRecord'),'RecordID'))=='RS003'
+ click(widget,'RecommendButton');yield from frames()
  assert observer.get_editor_property('SelectionEvents')==before+1 and str(observer.get_editor_property('SelectedID'))=='RS003'
- for invalid in [['RS001','INVALID','RS003'],['RS001','RS001','RS003'],['RS001','RS002'],['RS004','RS002','RS003']]:
-  widget=unreal.get_default_object(unreal.load_class(None,'/Script/UMG.WidgetBlueprintLibrary')).call_method('Create',args=(world,unreal.load_class(None,UC),pc));assert not returned_flag(widget.call_method('ConfigureRecordCandidates',args=(fixture_cat,invalid)))
-  assert not widget.get_editor_property('ResolvedCandidateIDs') and all(not widget.get_editor_property('BTN_LP0'+str(i)).get_is_enabled() for i in range(1,4))
-  observer.call_method(str(widgetbind.get_node_title()),args=(widget,));before=observer.get_editor_property('SelectionEvents');widget.get_editor_property('BTN_LP01').get_editor_property('on_clicked').broadcast();assert observer.get_editor_property('SelectionEvents')==before
- assert len(unreal.DataTableFunctionLibrary.get_data_table_row_names(production_table))==6
- R['six_row_schema_three_candidate_ui_and_invalid_ids']=True
- R['reference_integrity_final']=assert_reference_integrity();R.update(complete=True,**{'pass':True});save()
+ assert not widget.is_in_viewport() and widget.get_editor_property('RecommendationCommitted')
+ widget.call_method('ConfirmRecommendation')
+ assert observer.get_editor_property('SelectionEvents')==before+1
+ invalid_cases=[
+  (cat,[*RECORD_IDS[:-1],'INVALID']),
+  (cat,[*RECORD_IDS[:-1],RECORD_IDS[0]]),
+  (cat,RECORD_IDS[:-1]),
+  (cat,[*RECORD_IDS,'INVALID']),
+  (fixture_cat,RECORD_IDS),
+ ]
+ for catalogue,invalid in invalid_cases:
+  widget=make_widget()
+  assert not returned_flag(widget.call_method('ConfigureRecordCandidates',args=(catalogue,invalid)))
+  widget.add_to_viewport(20);yield from frames()
+  assert not widget.get_editor_property('CandidateSetReady') and not widget.get_editor_property('ResolvedCandidateIDs')
+  assert widget.get_editor_property('BrowsedIndex')==0
+  assert all(not widget.get_editor_property('BTN_LP0'+str(i)).get_is_enabled() for i in range(1,7))
+  assert all(not widget.get_editor_property(name).get_is_enabled() for name in ('RecommendButton','PreviewButton'))
+  observer.call_method(str(widgetbind.get_node_title()),args=(widget,));before=observer.get_editor_property('SelectionEvents')
+  click(widget,'BTN_LP01');click(widget,'RecommendButton')
+  assert observer.get_editor_property('SelectionEvents')==before
+  widget.remove_from_parent()
+ assert len(unreal.DataTableFunctionLibrary.get_data_table_row_names(production_table))==len(RECORD_IDS)
+ R['six_row_schema_six_sleeve_ui_and_invalid_ids']=True
+ R['invalid_shelf_configurations']=len(invalid_cases)
+ R['reference_integrity_final']=assert_reference_integrity(official_covers=True);R.update(complete=True,**{'pass':True});save()
 def tick(delta):
  if phase['busy']:return
  phase['busy']=True

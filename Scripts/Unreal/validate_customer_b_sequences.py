@@ -4,10 +4,12 @@ from pathlib import Path
 ROOT=Path(unreal.Paths.project_dir());sys.path.insert(0,str(ROOT/'Scripts/Unreal'))
 from narrative_graph_helpers import *
 from narrative_validation_support import assert_reference_integrity,struct_value
-from record_expansion_support import candidates
-from customer_b_validation_support import expected_b_rows,expected_score,expected_result
+from record_expansion_support import RECORD_IDS
+from customer_identity_support import integrated_rows
+from customer_b_validation_support import expected_b_rows,expected_score
+from phase3_narrative_support import expected_feedback,expected_lines
+from phase3_recommendation import expected_visit_score
 FEEDBACK_REFERENCE=json.loads((ROOT/'Scripts/Unreal/result_feedback_reference.json').read_text(encoding='utf-8'))['legacy_feedback']
-NEUTRAL_FEEDBACK=json.loads((ROOT/'Scripts/Unreal/preference_result_feedback.json').read_text(encoding='utf-8-sig'))
 FC='/Game/RecordShop/Core/Flow/BP_GameFlowManager.BP_GameFlowManager_C';MC='/Game/DialogueManager.DialogueManager_C'
 VC='/Game/RecordShop/Data/Schedule/BP_CustomerVisitDefinition.BP_CustomerVisitDefinition_C';EC='/Game/RecordShop/Data/History/BP_RecommendationHistoryEntry.BP_RecommendationHistoryEntry_C'
 CC='/Game/RecordShop/Characters/Customers/Common/BP_Customer.BP_Customer_C';C01='/Game/RecordShop/Characters/Customers/Customer01/Blueprints/BP_Customer01.BP_Customer01_C'
@@ -67,9 +69,9 @@ def run():
   dm.call_method('CancelDialogueSequence');observer.call_method('SetFixture',args=(flow,visit,entries,profile));flow.call_method('ApplyVisitContext')
   flow.call_method('PrepareRevisitMemory')
   context=flow.call_method('GetActiveVisitMemory');assert (str(context[0]),int(context[1]),int(context[2]))==('B',number,{1:2,2:4,3:6}[number])
-  ef=first if mode=='normal'else None;expected=expected_b_rows(number,ef,second if mode=='normal'else None)
+  ef=first if mode=='normal'else None;expected=integrated_rows(expected_b_rows(number,ef,second if mode=='normal'else None),'B',number)
   assert list(map(str,dm.get_editor_property('PendingDialogueRows')))==expected,(number,first,second,mode,list(map(str,dm.get_editor_property('PendingDialogueRows'))),expected)
-  assert list(map(str,flow.call_method('GetActiveCandidateRecordIDs')))==candidates('B',number)
+  assert list(map(str,flow.call_method('GetActiveCandidateRecordIDs')))==RECORD_IDS
   runtime=flow.get_editor_property('ActiveCustomer').get_editor_property('CustomerProfile')
   assert [str(struct_value(runtime,k))for k in ('CustomerID','Mood','MusicPreference','Personality')]==['B','Restless'if number==1 else 'Quiet','Electronic','Adventurous']
   before_finish=observer.get_editor_property('Finishes');dm.call_method('StartDialogue')
@@ -79,7 +81,7 @@ def run():
   for i in range(len(expected)):
    yield from frames()
    dm.call_method('ShowNextLine')
-  assert list(map(str,observer.get_editor_property('Lines')))==[TEXTS[row]for row in expected]
+  assert list(map(str,observer.get_editor_property('Lines')))==[expected_lines('B',number,TEXTS)[row] for row in expected]
   assert len(set(map(str,observer.get_editor_property('Speakers'))))==1
   assert observer.get_editor_property('Finishes')==before_finish+1
   dm.call_method('ShowNextLine');assert observer.get_editor_property('Finishes')==before_finish+1
@@ -87,23 +89,24 @@ def run():
   assert list(flow.get_editor_property('RecommendationHistory'))==entries,'Dialogue mutated History'
   R['cases'].append(dict(visit=number,v1=first,v2=second,mode=mode,rows=expected,lines=len(expected),intro=str(flow.get_editor_property('NarrativeMemoryIntroKey')),pass_=True));save()
  assert unreal.get_default_object(unreal.load_class(None,C01)).get_editor_property('CustomerProfile').export_text()==original
- # Real active-profile calculation/handoff for each B visit and all three LPs.
+ # Real active-profile calculation, including the B3 piano alternative.
  for number in (1,2,3):
   visit=unreal.load_asset('/Game/RecordShop/Data/Schedule/DA_Visit_B_'+str(number))
   observer.call_method('SetFixture',args=(flow,visit,[],profile));flow.call_method('ApplyVisitContext');flow.call_method('PrepareRevisitMemory')
-  for choice in (1,2,3):
+  for choice in ((1,2,3,6) if number==3 else (1,2,3)):
    rid='RS00'+str(choice);found,record=flow.get_editor_property('RecordCatalogue').call_method('ResolveRecord',args=(rid,));assert found
    flow.call_method('SetGameFlowState',args=(selection_state,));flow.call_method('ResetRawScore');flow.call_method('HandleRecordSelected',args=(record,))
-   assert flow.get_editor_property('RawRecommendationScore')==expected_score('B',number,choice)
+   score=expected_visit_score(expected_score('B',number,choice),'B',number,rid)
+   assert flow.get_editor_property('RawRecommendationScore')==score
    panel=unreal.get_default_object(unreal.load_class(None,'/Script/UMG.WidgetBlueprintLibrary')).call_method('Create',args=(world,unreal.load_class(None,'/Game/RecordShop/UI/Result/WBP_Result_IntegrationFallback.WBP_Result_IntegrationFallback_C'),unreal.GameplayStatics.get_player_controller(world,0)))
-   panel.call_method('SetRawScoreDisplay',args=(True,expected_score('B',number,choice)))
+   panel.call_method('SetRawScoreDisplay',args=(True,score))
    feedback=str(panel.get_editor_property('ScoreStatus').get_text())
-   assert feedback==NEUTRAL_FEEDBACK[expected_result(expected_score('B',number,choice))],('B Result category text mismatch',number,choice,feedback)
+   assert feedback==expected_feedback('B',number,score),('B Result category text mismatch',number,choice,feedback)
    panel.call_method('SetRawScoreDisplay',args=(False,3))
    assert str(panel.get_editor_property('ScoreStatus').get_text())==FEEDBACK_REFERENCE['UNAVAILABLE']
   for synthetic_score in (0,1,2,3):
    panel.call_method('SetRawScoreDisplay',args=(True,synthetic_score))
-   assert str(panel.get_editor_property('ScoreStatus').get_text())==NEUTRAL_FEEDBACK[expected_result(synthetic_score)]
+   assert str(panel.get_editor_property('ScoreStatus').get_text())==expected_feedback('B',number,synthetic_score)
   assert dm.call_method('CalculateLPScore',args=('Quiet','Electronic','Adventurous'))==(2 if number==1 else 3)
   for rid in ('RS004','RS005','RS006'):assert flow.get_editor_property('RecordCatalogue').call_method('ResolvePlayableRecord',args=(rid,))[0]
  # Restore base runtime profile to model fresh A/legacy actors: no B override leaks.
@@ -119,8 +122,8 @@ def run():
    panel.call_method('SetRawScoreDisplay',args=(True,score))
    assert str(panel.get_editor_property('ScoreStatus').get_text())==FEEDBACK_REFERENCE[category],('Legacy feedback changed',identity,category)
  R['profile_score_vectors']={'B1':[0,0,3],'B2':[1,1,2],'B3':[1,1,2]}
- R['following_customer_isolation']=True;R['preference_neutral_result_and_legacy_feedback']=True
- R['reference_integrity']=assert_reference_integrity();R.update(complete=True,**{'pass':True});save()
+ R['following_customer_isolation']=True;R['visit_and_legacy_feedback']=True
+ R['reference_integrity']=assert_reference_integrity(official_covers=True);R.update(complete=True,**{'pass':True});save()
 def tick(delta):
  if phase['busy']:return
  phase['busy']=True

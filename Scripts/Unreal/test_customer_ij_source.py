@@ -12,7 +12,7 @@ class SourceContract(unittest.TestCase):
    if False:yield
    raise AssertionError('late final History check')
   result={'pass':True,'complete':False};writes=[]
-  scope={'phase':{'gen':late_failure(),'end':None,'busy':False},'R':result,'time':time,'started':time.monotonic(),'traceback':traceback,'save':lambda:writes.append(dict(result)),'level':SimpleNamespace(editor_request_end_play=lambda:None)}
+  scope={'phase':{'gen':late_failure(),'end':None,'busy':False},'R':result,'time':time,'started':time.monotonic(),'traceback':traceback,'save':lambda:writes.append(dict(result)),'level':SimpleNamespace(editor_request_end_play=lambda:None),'SOUNDTRACK_TEST':False}
   exec(compile(ast.Module(body=[handler],type_ignores=[]),str(source),'exec'),scope);scope['tick'](0.1)
   self.assertFalse(result['pass']);self.assertTrue(result['complete']);self.assertIn('late final History check',result['fatal']);self.assertEqual(writes[-1],result)
  def test_content_lock_matches_document(self):

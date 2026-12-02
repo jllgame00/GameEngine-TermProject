@@ -14,6 +14,7 @@ n=setv(g,'PrologueWidgetRef','None');link(yes,n.find_execute_pin());link(no,n.fi
 day=unreal.load_asset('/Game/RecordShop/Data/Schedule/DA_Day07')
 for key,value in [('PresentationPhase','Playing'),('CurrentDay',7),('CurrentCustomerIndex',2),('QueueCycleInProgress','false'),('DayPhase','CustomerCycle'),('DayCustomersComplete','false'),('FinalStoryEventTriggered','false'),('ActiveCustomer','None'),('ActiveVisit','None'),('TutorialComplete','true'),('PrologueStage',5)]:end=assign(g,end,key,value)
 n=setv(g,'CustomerQueue');link(queue,pin(n,'CustomerQueue'));link(end,n.find_execute_pin())
+own(g,n.find_then_pin(),FC,'SetGameFlowState',NewState='NewEnumerator2')
 g=fn(bp,'AcceptEndingAudioFixture');end=assign(g,g.find_graph_entry_pin(),'ResultStartedForCustomer','true');own(g,end,FC,'SetGameFlowState',NewState='NewEnumerator5')
 g=fn(bp,'StopEndingAudioFixture');end=assign(g,g.find_graph_entry_pin(),'StoreBGMRequested','false');invoke(g,end,'/Script/Engine.AudioComponent.Stop',self=get(g,'StoreBGMRef'))
 assert L.compile_blueprint(bp)
@@ -34,7 +35,10 @@ def run():
   world,flow,pc,pawn=current;flow.call_method('PrepareEndingQueueFixture',args=(list(day.get_editor_property('Visits')),))
   if identity!='NONE':
    ok,record=flow.get_editor_property('RecordCatalogue').call_method('ResolvePlayableRecord',args=(identity,));assert ok
-   flow.call_method('HandleRecordSelected',args=(record,));flow.call_method('AcceptEndingAudioFixture');flow.call_method('StartStoreBGM')
+   flow.call_method('HandleRecordSelected',args=(record,))
+   table=flow.get_editor_property('TurntableRef')
+   assert str(struct_value(table.get_editor_property('CurrentRecord'),'RecordID'))==identity
+   flow.call_method('AcceptEndingAudioFixture');flow.call_method('StartStoreBGM')
    assert str(flow.get_editor_property('CurrentStoreBGMRecordID'))==identity
    ref=flow.get_editor_property('StoreBGMRef');assert ref and ref.is_playing()and ref.get_editor_property('sound')==struct_value(record,'Audio');initial=ref.get_path_name();ref=None
   else:initial=None

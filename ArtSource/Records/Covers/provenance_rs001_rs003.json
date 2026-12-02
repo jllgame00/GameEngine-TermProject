@@ -1,0 +1,67 @@
+{
+  "method": "Original RecordShop code-authored vectors. No external art, fonts or generated bitmaps.",
+  "generator": "generate_legacy_covers.py",
+  "renderer": "generate_covers.py",
+  "music_source": "ArtSource/Audio/Music/compose_music.py",
+  "versions": {
+    "matplotlib": "3.10.3",
+    "numpy": "2.2.5",
+    "pillow": "11.2.1"
+  },
+  "records": [
+    {
+      "record_id": "RS001",
+      "title": "비 갠 오후",
+      "artist": "창가의 세 사람",
+      "listening_impression_ko": "피아노 화음 사이로 브러시와 베이스가 느긋하게 흐릅니다.",
+      "outputs": {
+        "svg": {
+          "file": "T_RS001_Cover.svg",
+          "bytes": 479946,
+          "sha256": "354711dfcaf3b8598ed91f155de3ed86cd6bb1a70b113558510b2858b8fe07f1"
+        },
+        "png": {
+          "file": "T_RS001_Cover.png",
+          "bytes": 78837,
+          "sha256": "72dc505bf539fa13286f2d468510159dff54d2b03cbccd24449368c5f5815bf2"
+        }
+      }
+    },
+    {
+      "record_id": "RS002",
+      "title": "새벽의 찻집",
+      "artist": "유월의 등불",
+      "listening_impression_ko": "전기 피아노와 베이스가 가볍게 박자를 주고받습니다.",
+      "outputs": {
+        "svg": {
+          "file": "T_RS002_Cover.svg",
+          "bytes": 478633,
+          "sha256": "df3c75c5f6519a71b56266e48a6fdd2c0543196cc4c8ed21820e7fa9a2aa1c30"
+        },
+        "png": {
+          "file": "T_RS002_Cover.png",
+          "bytes": 165816,
+          "sha256": "957ea04696114741a57cacb4d8e5efb4e8250c648933a4d306fd49847d4d3108"
+        }
+      }
+    },
+    {
+      "record_id": "RS003",
+      "title": "네온 질주",
+      "artist": "신호등 오락실",
+      "listening_impression_ko": "짧게 끊기는 전자음과 드럼이 빠르게 몰아칩니다.",
+      "outputs": {
+        "svg": {
+          "file": "T_RS003_Cover.svg",
+          "bytes": 470720,
+          "sha256": "688ab245941299784854eaa09b0e99a7b915cbcc9238a1aafe789fba30bca49d"
+        },
+        "png": {
+          "file": "T_RS003_Cover.png",
+          "bytes": 142127,
+          "sha256": "bcf41842b7fdfe56c74f34861e0f1b3cf0eddd24c8a95494ac1bb75df9537e38"
+        }
+      }
+    }
+  ]
+}
