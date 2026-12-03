@@ -1,0 +1,304 @@
+{
+  "engine": "UE 5.8.2-56702186, D3D12 SM6, offscreen PIE, 1920x1080",
+  "lighting": "The production Flow manager selected exactly one streamed Morning, Rain, Sunset or Closing lighting level. Each optical and light switch settled before capture.",
+  "fixed_camera_procedure": "The read-only PIE fixture hid presentation widgets, positioned only the live presentation camera, and validated actual camera manager position, rotation, FOV and sole visible lighting level for every native Shot. The six interior and two exterior positions are listed in cm.",
+  "live_gameplay_procedure": "Normal tutorial and A1 cycle with production player, real AI controllers, phase transitions, input and cameras. Movie samples record UE game seconds and the player camera immediately before requesting the corresponding native viewport capture; a readback can land on the following tick. Encoded streams repeat real frames at original timing and omit audio.",
+  "scene_packages": {
+    "Content/RecordShop/Maps/Greybox/L_RecordShop_Greybox.umap": {
+      "before_sha256": "25f98e5c49970e65fc52be0b1c51ce0bde44fe52c711b1c0615e81fbf85de024",
+      "after_sha256": "ba30e967a016d5dc03b7530103bbb814ef93a66bcdd3947393bd97546cf4f2d0"
+    },
+    "Content/RecordShop/Maps/Greybox/L_RecordShop_Greybox_Exterior.umap": {
+      "before_sha256": "607ac330be4b236b22309a7c780e9696e05219020094625dd111e77c8ee68144",
+      "after_sha256": "6e459f7df3b4ef9cc6f6c8d202a557ad01a902d25c2e36724c0dc3a9cab90834"
+    },
+    "Content/RecordShop/Maps/Greybox/L_RecordShop_Light_Closing.umap": {
+      "before_sha256": "2beee0f0a9224d5351fcc2346b72bef0e8d28a69c466658b699697f29b02a885",
+      "after_sha256": "7e2a98fc94a370c516e045ff27d29dbdaec31e8e5c0462e98ad436b7306f4af3"
+    },
+    "Content/RecordShop/Maps/Greybox/L_RecordShop_Light_Morning.umap": {
+      "before_sha256": "f7e185a3f348a04663d6086453ab239b7292d4c5f335ae329fea301e5654bdda",
+      "after_sha256": "7e188cb0fd7e9d0dfb97f8bf6d5b56b0a7e514e0cf08b0bf0c4e2d637c792dee"
+    },
+    "Content/RecordShop/Maps/Greybox/L_RecordShop_Light_Rain.umap": {
+      "before_sha256": "35e1096eeaf535f2baf7c69382fad2a2ee7d480a99c1dbff7a16673b25f9158e",
+      "after_sha256": "d59dd7ecdbe9959adb02e41c093c0c01ce19c9fa8c6c893b830bf34181e37664"
+    },
+    "Content/RecordShop/Maps/Greybox/L_RecordShop_Light_Sunset.umap": {
+      "before_sha256": "a224a576077cea63e63c521f7a58701250ed26185913731fd433640b46989a6e",
+      "after_sha256": "132d9aeb78316fe00e9d4f07695613b8bc0615382d5e834939ee439189d28485"
+    }
+  },
+  "identical_ui_packages": {
+    "Content/RecordShop/UI/Dialogue/WBP_Dialogue.uasset": "adea20618ba5c19e92c0fc6e253e638a03dbbedf509569065953007d51e3574c",
+    "Content/RecordShop/UI/Ending/WBP_Ending.uasset": "c883a118bf898049c6092606e8dd579455e239686e733c3129aec83cf0b64dd6",
+    "Content/RecordShop/UI/HUD/WBP_DayTransition.uasset": "80224029442ab5c631ddae630f7f80276571a461879c674fdf65f0c58bfb303e",
+    "Content/RecordShop/UI/HUD/WBP_ExploreHUD.uasset": "8acf449099e6a0dc5969bf6f270f90eeda2b2081c839c87ceef297e3e9cf93ac",
+    "Content/RecordShop/UI/Listening/WBP_Listening.uasset": "78d08379d2f15a82a7a3694fc06f3bbc7418e68b4fabe4900a7ea57692a44b52",
+    "Content/RecordShop/UI/Prologue/WBP_Prologue.uasset": "404b93da916a1d2d6855754391f33022848dfeffa78d6e3032c055f8ff55ca9b",
+    "Content/RecordShop/UI/RecordSelection/WBP_RecordSelect.uasset": "901f734733a6844037ec81b7381dd91fd45ef0afa85e4e4ab174a7a8d362dceb",
+    "Content/RecordShop/UI/Result/WBP_Result_IntegrationFallback.uasset": "c8582795a8a5e9e09c39ecc9075c8ac0ae02516b1cb0a12dd99e74e980e35c7b",
+    "Content/RecordShop/UI/Title/WBP_Title.uasset": "a9b4c0d491b748c0f9ce0ba99b9a0958145152a4931d040662453ab49a5f5266",
+    "Content/RecordShop/UI/Turntable/WBP_Turntable.uasset": "4ccd102fffaffdeb9380ed77c301288b14c93c3f8af4c5b8f45089cf2dca51a4"
+  },
+  "game_module_sha256": "6073472295dd77140dfff56bba2972d9ec4764df149bb8c93d15321c7fea8618",
+  "frozen_optics": {
+    "inside-to-entrance": {
+      "eye": [
+        162,
+        170,
+        162
+      ],
+      "target": [
+        -10,
+        -608,
+        138
+      ],
+      "fov": 73
+    },
+    "entrance-inward": {
+      "eye": [
+        -20,
+        -519,
+        163
+      ],
+      "target": [
+        13,
+        255,
+        144
+      ],
+      "fov": 78
+    },
+    "center-diagonal": {
+      "eye": [
+        304,
+        -396,
+        177
+      ],
+      "target": [
+        -121,
+        174,
+        138
+      ],
+      "fov": 78
+    },
+    "counter-turntable": {
+      "eye": [
+        -221,
+        87,
+        178
+      ],
+      "target": [
+        90,
+        394,
+        117
+      ],
+      "fov": 67
+    },
+    "dialogue-camera": {
+      "eye": [
+        176,
+        365,
+        158
+      ],
+      "target": [
+        73,
+        212,
+        138
+      ],
+      "fov": 63
+    },
+    "explore-camera": {
+      "eye": [
+        -140,
+        558.0000187819,
+        139.2886078563
+      ],
+      "target": [
+        -140,
+        58.0000187819,
+        69.0181903551
+      ],
+      "fov": 90
+    },
+    "street-frontage": {
+      "eye": [
+        190,
+        -1125,
+        180
+      ],
+      "target": [
+        -10,
+        -599,
+        151
+      ],
+      "fov": 72
+    },
+    "street-wide": {
+      "eye": [
+        196,
+        -1655,
+        199
+      ],
+      "target": [
+        -15,
+        -599,
+        212
+      ],
+      "fov": 74
+    }
+  },
+  "supplemental_optics": {
+    "reading-nook": {
+      "eye": [
+        108,
+        -83,
+        146
+      ],
+      "target": [
+        400,
+        -305,
+        79
+      ],
+      "fov": 60
+    }
+  },
+  "project_manifests": {
+    "before": {
+      "path": "Saved/Phase8C/VisualWork/baseline-project.json",
+      "sha256": "65387d64000388c1d5027a44cc4753c41bf9cabfac441a96470acfe718071c92"
+    },
+    "after": {
+      "path": "Saved/Phase8C/VisualWork/CombinedReviewProject-content.json",
+      "sha256": "5cd0343ab039648978432adc247b488e9f6146a860a0b116e3085d2631f1804a"
+    }
+  },
+  "runs": {
+    "before-architecture-1080": {
+      "command": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-architecture-1080/command.json",
+        "sha256": "42126591758cc8ee9c14abd3f63ee0a4447407c4b09326941baf2c7c3a623383"
+      },
+      "result": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-architecture-1080/result.json",
+        "sha256": "2f8eb223e14d7aaa543182feda1da26dbe96793c56587febba4a74e12fddeb14"
+      },
+      "process": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-architecture-1080/process.json",
+        "sha256": "a7df40d2b62297d40c9b9efc9d62229dc9d7f95bf573d2b0539f39ec5eb0e577"
+      }
+    },
+    "before-wide-1080": {
+      "command": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-wide-1080/command.json",
+        "sha256": "b4c86ff8624c5c06f9b63d20bf16f92d5ee4017310d67afc32f92a0307199d1f"
+      },
+      "result": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-wide-1080/result.json",
+        "sha256": "53432aeb7df6b3aac6407f3b0840f6aa7a1ac5e8e53e7d348145d41ff6db4049"
+      },
+      "process": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-wide-1080/process.json",
+        "sha256": "a7df40d2b62297d40c9b9efc9d62229dc9d7f95bf573d2b0539f39ec5eb0e577"
+      }
+    },
+    "final-architecture-1080": {
+      "command": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/command.json",
+        "sha256": "29202ee6fa9df7c0c6fb9a068840b53a4710a42498f170b24e9efc99a63155dd"
+      },
+      "result": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/result.json",
+        "sha256": "81db9e9e04a41fc11f79a75a6968b1697605a6fbfa2c7df161d133d70df2f3ab"
+      },
+      "process": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/process.json",
+        "sha256": "a7df40d2b62297d40c9b9efc9d62229dc9d7f95bf573d2b0539f39ec5eb0e577"
+      }
+    },
+    "before-route-film-1080": {
+      "command": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/command.json",
+        "sha256": "639fec42d988bfa7b8e0ad78d6e6d8378e832aafc8e37e0a6a732ffe8876ae53"
+      },
+      "result": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/result.json",
+        "sha256": "565cf16ea20df3fd38f3f62d85bce559b17478521d02d14d8911d60c9c4c1105"
+      },
+      "process": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/process.json",
+        "sha256": "a7df40d2b62297d40c9b9efc9d62229dc9d7f95bf573d2b0539f39ec5eb0e577"
+      }
+    },
+    "final-route-1080": {
+      "command": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-route-1080/command.json",
+        "sha256": "853b9a917165c2a878fc7e382c51e8b0bd78bb8e68607d8360f735a868f85c00"
+      },
+      "result": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-route-1080/result.json",
+        "sha256": "28127fccf5cd6bca4efb67b1d4c64bc8ff192de9aea3339a6f9d2ab981d43070"
+      },
+      "process": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-route-1080/process.json",
+        "sha256": "a7df40d2b62297d40c9b9efc9d62229dc9d7f95bf573d2b0539f39ec5eb0e577"
+      }
+    },
+    "before-performance-1080": {
+      "command": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-performance-1080/command.json",
+        "sha256": "ce4fd4b44509c0ce766de404166c5b97d7c53bdcd5fe09bd6f7ebb45a08b1aca"
+      },
+      "result": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-performance-1080/result.json",
+        "sha256": "b26747a8cc6fd85bbdffe94f78e24483d18daf42452e08058edac583b15d3c52"
+      },
+      "process": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-performance-1080/process.json",
+        "sha256": "a7df40d2b62297d40c9b9efc9d62229dc9d7f95bf573d2b0539f39ec5eb0e577"
+      }
+    },
+    "final-performance-1080": {
+      "command": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-performance-1080/command.json",
+        "sha256": "057450486ae95057ccb4db633648edd673a8d6ad3bc413cbb135955796b82e3f"
+      },
+      "result": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-performance-1080/result.json",
+        "sha256": "8a764e4da7c5cfb9cb2bc3503691340e167276881d74f8280006d94f581ed37f"
+      },
+      "process": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-performance-1080/process.json",
+        "sha256": "a7df40d2b62297d40c9b9efc9d62229dc9d7f95bf573d2b0539f39ec5eb0e577"
+      }
+    },
+    "before-reading-nook-1080": {
+      "command": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-reading-nook-1080/command.json",
+        "sha256": "139fea9dd16a605ece782d1f255bee1be1f9e839e55c1864f6b0a2b01c499c4e"
+      },
+      "result": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-reading-nook-1080/result.json",
+        "sha256": "2dc4aa87280f5d3e6510955f4626a6b773a83f62d113567a75725ed0582f10cc"
+      },
+      "process": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-reading-nook-1080/process.json",
+        "sha256": "a7df40d2b62297d40c9b9efc9d62229dc9d7f95bf573d2b0539f39ec5eb0e577"
+      }
+    },
+    "final-reading-nook-1080": {
+      "command": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-reading-nook-1080/command.json",
+        "sha256": "2a2700389f728563989ad32e0806248799fb084a9b15607bc99b1f354cfce0a4"
+      },
+      "result": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-reading-nook-1080/result.json",
+        "sha256": "0009006311cdebce6a19636f9a96baf2838a055e5ab46a2555324ac895a1e5e5"
+      },
+      "process": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-reading-nook-1080/process.json",
+        "sha256": "a7df40d2b62297d40c9b9efc9d62229dc9d7f95bf573d2b0539f39ec5eb0e577"
+      }
+    }
+  }
+}

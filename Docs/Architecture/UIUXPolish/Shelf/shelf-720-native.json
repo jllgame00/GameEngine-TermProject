@@ -1,0 +1,466 @@
+{
+  "viewport_px": [
+    1280,
+    720
+  ],
+  "widget_package": "Content/RecordShop/UI/RecordSelection/WBP_RecordSelect.uasset",
+  "uasset_sha256": "901f734733a6844037ec81b7381dd91fd45ef0afa85e4e4ab174a7a8d362dceb",
+  "native_process_exit_code": 0,
+  "native_pass": true,
+  "native_complete": true,
+  "existing_widget_names_preserved": 124,
+  "compiled": true,
+  "preserved_graph": {
+    "pins": 2352,
+    "sha256": "8e06dfd112677f1393de5b93508c14e3850dd1bb27a2cd3870eafb4003cdfd48"
+  },
+  "keyboard_and_playback": {
+    "tab": {
+      "native_handled": true,
+      "targets": [
+        "BTN_LP02"
+      ],
+      "record_unchanged": true
+    },
+    "pass_count": 12,
+    "filter_ids": [
+      "RS003",
+      "RS004",
+      "RS009"
+    ],
+    "preview_audio": "AudioComponent_0",
+    "confirmed": "RS012",
+    "explicit_confirm_dismissed": true,
+    "keyboard_focus_does_not_browse": true,
+    "filter_restores_focus_to_first": true,
+    "enter_preview_confirm": true,
+    "escape_closes_without_confirm": true
+  },
+  "measurements": {
+    "method": "Opaque glyph RGB relative luminance against a flat background. Source covers template-matched to native screenshot RGB. Rectangles are x, y, width, height in pixels.",
+    "first_phase8b_iteration_active_tab_ratio": 2.92,
+    "final_active_tabs": {
+      "01-memo-selection": {
+        "rect": [
+          94,
+          133,
+          127,
+          28
+        ],
+        "dominant_glyph_rgb": [
+          244,
+          232,
+          210
+        ],
+        "background_rgb": [
+          51,
+          75,
+          69
+        ],
+        "contrast": 7.76,
+        "underline_rects": [
+          [
+            147,
+            154,
+            22,
+            2
+          ]
+        ]
+      },
+      "02-genre-and-details": {
+        "rect": [
+          357,
+          133,
+          127,
+          28
+        ],
+        "dominant_glyph_rgb": [
+          244,
+          232,
+          210
+        ],
+        "background_rgb": [
+          51,
+          75,
+          69
+        ],
+        "contrast": 7.76,
+        "underline_rects": [
+          [
+            410,
+            154,
+            21,
+            2
+          ]
+        ]
+      }
+    },
+    "final_sleeves": {
+      "RS001": {
+        "rect": [
+          127,
+          173,
+          147,
+          148
+        ],
+        "original_cover_rgb_correlation": 0.993
+      },
+      "RS002": {
+        "rect": [
+          343,
+          173,
+          148,
+          148
+        ],
+        "original_cover_rgb_correlation": 0.9977
+      },
+      "RS003": {
+        "rect": [
+          560,
+          173,
+          147,
+          148
+        ],
+        "original_cover_rgb_correlation": 0.9948
+      },
+      "RS004": {
+        "rect": [
+          127,
+          380,
+          147,
+          147
+        ],
+        "original_cover_rgb_correlation": 0.9976
+      },
+      "RS005": {
+        "rect": [
+          343,
+          380,
+          148,
+          147
+        ],
+        "original_cover_rgb_correlation": 0.9953
+      },
+      "RS006": {
+        "rect": [
+          560,
+          380,
+          147,
+          147
+        ],
+        "original_cover_rgb_correlation": 0.9952
+      },
+      "RS007": {
+        "rect": [
+          127,
+          262,
+          147,
+          147
+        ],
+        "original_cover_rgb_correlation": 0.9971
+      },
+      "RS008": {
+        "rect": [
+          343,
+          262,
+          148,
+          147
+        ],
+        "original_cover_rgb_correlation": 0.9975
+      },
+      "RS009": {
+        "rect": [
+          560,
+          262,
+          147,
+          147
+        ],
+        "original_cover_rgb_correlation": 0.9968
+      },
+      "RS010": {
+        "rect": [
+          127,
+          468,
+          147,
+          148
+        ],
+        "original_cover_rgb_correlation": 0.9976
+      },
+      "RS011": {
+        "rect": [
+          343,
+          468,
+          148,
+          148
+        ],
+        "original_cover_rgb_correlation": 0.9985
+      },
+      "RS012": {
+        "rect": [
+          560,
+          468,
+          147,
+          148
+        ],
+        "original_cover_rgb_correlation": 0.9981
+      }
+    },
+    "detail_cover_samples": {
+      "RS001": {
+        "rect": [
+          805,
+          144,
+          343,
+          342
+        ],
+        "original_cover_rgb_correlation": 0.9989
+      },
+      "RS004": {
+        "rect": [
+          805,
+          144,
+          343,
+          342
+        ],
+        "original_cover_rgb_correlation": 0.9993
+      },
+      "RS012": {
+        "rect": [
+          805,
+          144,
+          343,
+          342
+        ],
+        "original_cover_rgb_correlation": 0.9995
+      }
+    }
+  },
+  "raw_png_sha256": {
+    "01-memo-selection.png": "822f4f8bcbf428c3bc5e83dac6cb74d2d7c6fcb2ce89b0f45be9a46556e4d53d",
+    "02-genre-and-details.png": "51ee9b7733161337436db792acaa7917085aceaccb7c92fcb9b01fb304bf40d1",
+    "02a-keyboard-focus-before-browse.png": "9a55e90fedc82f31faabb119a33eb5b13dae96eb60f2c3f56b22e92dc0556440",
+    "03-preview.png": "c101e50feb56c677cb65d799279e919bcb55764746561c5f8a5056100cdcd893",
+    "04-confirm-ready.png": "db91389664fd37795e3a841f872c39c3e491dccf648e94b7ea2843257c6bb954"
+  },
+  "raw_native_run_workspace": "Saved/Phase8B/ShelfEvidence/settled720",
+  "durable_native_selection_png": "shelf-720-selection.png",
+  "durable_review_crops": "shelf-720-review.jpg",
+  "all_record_keyboard_run": {
+    "native_process_exit_code": 0,
+    "full_results_workspace": "Saved/Phase8B/ShelfEvidence/settled-keys720/result.json",
+    "tab_method": "WidgetInteractionComponent press_and_release_key(Tab) 11 times, starting at BTN_LP01. focused_slots is has_any_user_focus across the editor keyboard and virtual interaction user; target_slot is the advancing interaction user target.",
+    "tab_sweep": [
+      {
+        "target_slot": 2,
+        "focused_slots": [
+          1,
+          2
+        ],
+        "browsed": "RS001"
+      },
+      {
+        "target_slot": 3,
+        "focused_slots": [
+          1,
+          3
+        ],
+        "browsed": "RS001"
+      },
+      {
+        "target_slot": 4,
+        "focused_slots": [
+          1,
+          4
+        ],
+        "browsed": "RS001"
+      },
+      {
+        "target_slot": 5,
+        "focused_slots": [
+          1,
+          5
+        ],
+        "browsed": "RS001"
+      },
+      {
+        "target_slot": 6,
+        "focused_slots": [
+          1,
+          6
+        ],
+        "browsed": "RS001"
+      },
+      {
+        "target_slot": 7,
+        "focused_slots": [
+          1,
+          7
+        ],
+        "browsed": "RS001"
+      },
+      {
+        "target_slot": 8,
+        "focused_slots": [
+          1,
+          8
+        ],
+        "browsed": "RS001"
+      },
+      {
+        "target_slot": 9,
+        "focused_slots": [
+          1,
+          9
+        ],
+        "browsed": "RS001"
+      },
+      {
+        "target_slot": 10,
+        "focused_slots": [
+          1,
+          10
+        ],
+        "browsed": "RS001"
+      },
+      {
+        "target_slot": 11,
+        "focused_slots": [
+          1,
+          11
+        ],
+        "browsed": "RS001"
+      },
+      {
+        "target_slot": 12,
+        "focused_slots": [
+          1,
+          12
+        ],
+        "browsed": "RS001"
+      }
+    ],
+    "browse_via_slate_enter": [
+      {
+        "slot": 1,
+        "id": "RS001",
+        "sleeve_title": "비 갠 오후",
+        "detail_title": "비 갠 오후",
+        "badge": "선택됨",
+        "marked_slots": [
+          1
+        ]
+      },
+      {
+        "slot": 2,
+        "id": "RS002",
+        "sleeve_title": "새벽의 찻집",
+        "detail_title": "새벽의 찻집",
+        "badge": "선택됨",
+        "marked_slots": [
+          2
+        ]
+      },
+      {
+        "slot": 3,
+        "id": "RS003",
+        "sleeve_title": "네온 질주",
+        "detail_title": "네온 질주",
+        "badge": "선택됨",
+        "marked_slots": [
+          3
+        ]
+      },
+      {
+        "slot": 4,
+        "id": "RS004",
+        "sleeve_title": "빛의 잔결",
+        "detail_title": "빛의 잔결",
+        "badge": "선택됨",
+        "marked_slots": [
+          4
+        ]
+      },
+      {
+        "slot": 5,
+        "id": "RS005",
+        "sleeve_title": "마주 놓은 의자",
+        "detail_title": "마주 놓은 의자",
+        "badge": "선택됨",
+        "marked_slots": [
+          5
+        ]
+      },
+      {
+        "slot": 6,
+        "id": "RS006",
+        "sleeve_title": "남겨 둔 쉼표",
+        "detail_title": "남겨 둔 쉼표",
+        "badge": "선택됨",
+        "marked_slots": [
+          6
+        ]
+      },
+      {
+        "slot": 7,
+        "id": "RS007",
+        "sleeve_title": "토요일의 발걸음",
+        "detail_title": "토요일의 발걸음",
+        "badge": "선택됨",
+        "marked_slots": [
+          7
+        ]
+      },
+      {
+        "slot": 8,
+        "id": "RS008",
+        "sleeve_title": "자정의 푸른 방",
+        "detail_title": "자정의 푸른 방",
+        "badge": "선택됨",
+        "marked_slots": [
+          8
+        ]
+      },
+      {
+        "slot": 9,
+        "id": "RS009",
+        "sleeve_title": "오래된 미래",
+        "detail_title": "오래된 미래",
+        "badge": "선택됨",
+        "marked_slots": [
+          9
+        ]
+      },
+      {
+        "slot": 10,
+        "id": "RS010",
+        "sleeve_title": "바람이 부는 쪽으로",
+        "detail_title": "바람이 부는 쪽으로",
+        "badge": "선택됨",
+        "marked_slots": [
+          10
+        ]
+      },
+      {
+        "slot": 11,
+        "id": "RS011",
+        "sleeve_title": "보내지 못한 편지",
+        "detail_title": "보내지 못한 편지",
+        "badge": "선택됨",
+        "marked_slots": [
+          11
+        ]
+      },
+      {
+        "slot": 12,
+        "id": "RS012",
+        "sleeve_title": "작은 축제",
+        "detail_title": "작은 축제",
+        "badge": "선택됨",
+        "marked_slots": [
+          12
+        ]
+      }
+    ],
+    "escape_without_commit": true
+  }
+}

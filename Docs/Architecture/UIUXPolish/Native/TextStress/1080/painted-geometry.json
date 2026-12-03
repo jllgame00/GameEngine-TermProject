@@ -1,0 +1,194 @@
+{
+  "size": [
+    1920,
+    1080
+  ],
+  "complete": true,
+  "pass": true,
+  "controls": {
+    "dialogue": {
+      "widget": "Next",
+      "button_bounds_by_state": {
+        "short": [
+          1440,
+          952,
+          1589,
+          1008
+        ],
+        "longest-authored": [
+          1440,
+          952,
+          1589,
+          1008
+        ],
+        "long-start": [
+          1440,
+          952,
+          1589,
+          1008
+        ],
+        "long-end": [
+          1440,
+          952,
+          1589,
+          1008
+        ]
+      },
+      "panel_bounds_by_state": {
+        "short": [
+          308,
+          844,
+          1611,
+          1022
+        ],
+        "longest-authored": [
+          308,
+          801,
+          1611,
+          1022
+        ],
+        "long-start": [
+          308,
+          772,
+          1611,
+          1022
+        ],
+        "long-end": [
+          308,
+          772,
+          1611,
+          1022
+        ]
+      },
+      "changed_pixels_between_scroll_extremes": 38321,
+      "visibly_changed_region": [
+        331,
+        826,
+        1590,
+        941
+      ],
+      "scroll_range_slate_units": 144.739990234375,
+      "scroll_end_slate_units": 144.739990234375,
+      "clearance_from_changing_text_to_button_px": 10,
+      "longest_authored": {
+        "source": "/Game/RecordShop/Data/Narrative/DT_D_Dialogue.DT_D_Dialogue#D2_Memory_BEST",
+        "text": "지난번 들었던 판은 교대 뒤에 앉아서 생각을 멈추기에 좋았습니다. 그 뒤로 집에서도 바로 일어나지 않고 잠깐 앉아 있습니다.",
+        "characters": 69,
+        "candidate_strings": 104,
+        "speaker": "시설관리 기사 손님",
+        "button": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reading_area": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scroll_limit": 0.0,
+        "text_preserved": true
+      }
+    },
+    "result": {
+      "widget": "Continue",
+      "button_bounds_by_state": {
+        "short": [
+          95,
+          943,
+          334,
+          1007
+        ],
+        "longest-authored": [
+          95,
+          943,
+          334,
+          1007
+        ],
+        "long-start": [
+          95,
+          943,
+          334,
+          1007
+        ],
+        "long-end": [
+          95,
+          943,
+          334,
+          1007
+        ]
+      },
+      "panel_bounds_by_state": {
+        "short": [
+          74,
+          738,
+          804,
+          1024
+        ],
+        "longest-authored": [
+          74,
+          661,
+          804,
+          1024
+        ],
+        "long-start": [
+          74,
+          661,
+          804,
+          1024
+        ],
+        "long-end": [
+          74,
+          661,
+          804,
+          1024
+        ]
+      },
+      "changed_pixels_between_scroll_extremes": 28055,
+      "visibly_changed_region": [
+        94,
+        738,
+        785,
+        892
+      ],
+      "scroll_range_slate_units": 193.48995971679688,
+      "scroll_end_slate_units": 193.48995971679688,
+      "clearance_from_changing_text_to_button_px": 50,
+      "longest_authored": {
+        "source": "RecordAwareReactions#J_V1|RS011|POOR",
+        "text": "혼자 듣기 좋은 핑거피킹 기타도 잘 들었어요. 저는 처음 듣는 곡이어도 진행을 따라갈 만한 재즈가 듣고 싶었어요. 나중에 조용히 앉을 때 익숙한 합주를 다시 찾아볼게요.\n\n음반 골라주셔서 고마워요. 그럼 가볼게요.",
+        "characters": 119,
+        "candidate_strings": 1464,
+        "record_title": "보내지 못한 편지",
+        "grade_heading": "아쉬운 선택  |  취향 0~1 / 3 일치",
+        "button": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reading_area": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scroll_limit": 77.65998840332031,
+        "text_preserved": true
+      }
+    }
+  },
+  "sha256": {
+    "dialogue-short.png": "fe243ee8073f328aed9bc1312477cbe4fe35b607efd09ee32b3e027c646883cd",
+    "dialogue-longest-authored.png": "2c9b1a06cbfb8930b49ae3e7b3e81a34ee5990f0d7868f4fdb934d1d0a7f5a9d",
+    "dialogue-long-start.png": "402ab2a1ec1030d04bbe9f2dcfa284ce218b0b2d68ce7994c41bcbe63f215b31",
+    "dialogue-long-end.png": "2d2f25b333a4315cb9543917eb40c0048825ad8a42866cb2b29baa75e8a187d3",
+    "result-short.png": "0cac9f34bb5c2526d457c7b85952a9760bb0b370283fd6ebdebbdf49f9ead963",
+    "result-longest-authored.png": "c0d051bed19219881c91cd59159e797bada26cef2ebc05221be21e459792d5f9",
+    "result-long-start.png": "ca5968e979806edc32c4c5b31b4cfec67834566635848776922ddc656e93c7e6",
+    "result-long-end.png": "acf35a8af58bf21d46a1fe5e6314237d82c82737f9fa8e559284b3c30abd01c4"
+  },
+  "coordinate_convention": "inclusive pixel rectangles, top-left origin"
+}

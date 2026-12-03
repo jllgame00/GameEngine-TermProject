@@ -1,0 +1,43 @@
+{
+  "pass": true,
+  "score_paths": 192,
+  "regular_visits": 16,
+  "previous_visit_paths": 72,
+  "catalogue_ids": [
+    "RS001",
+    "RS002",
+    "RS003",
+    "RS004",
+    "RS005",
+    "RS006",
+    "RS007",
+    "RS008",
+    "RS009",
+    "RS010",
+    "RS011",
+    "RS012"
+  ],
+  "genres": {
+    "Electronic": [
+      "RS003",
+      "RS004",
+      "RS009"
+    ],
+    "Folk": [
+      "RS005",
+      "RS010",
+      "RS011"
+    ],
+    "Classical": [
+      "RS006",
+      "RS012"
+    ],
+    "Jazz": [
+      "RS001",
+      "RS002",
+      "RS007",
+      "RS008"
+    ]
+  },
+  "unexpected_errors": []
+}

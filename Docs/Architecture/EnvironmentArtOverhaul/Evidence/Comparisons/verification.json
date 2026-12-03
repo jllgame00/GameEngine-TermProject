@@ -1,0 +1,44 @@
+{
+  "fixed_pairs": {
+    "Views": 32,
+    "Details": 4
+  },
+  "native_motion": {
+    "Before": {
+      "entrance": {
+        "samples": 33,
+        "crossings": 0,
+        "encoded_1080_frames": 98
+      },
+      "exit": {
+        "samples": 34,
+        "crossings": 0,
+        "encoded_1080_frames": 85
+      }
+    },
+    "After": {
+      "entrance": {
+        "samples": 42,
+        "crossings": 1,
+        "encoded_1080_frames": 213
+      },
+      "exit": {
+        "samples": 63,
+        "crossings": 1,
+        "encoded_1080_frames": 215
+      }
+    }
+  },
+  "performance": {
+    "before": {
+      "ue_frames": 600,
+      "rss_samples": 59,
+      "wddm_samples": 8
+    },
+    "after": {
+      "ue_frames": 600,
+      "rss_samples": 54,
+      "wddm_samples": 7
+    }
+  }
+}

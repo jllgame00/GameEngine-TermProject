@@ -1,0 +1,2557 @@
+{
+  "production_widget_sha256": {
+    "Content/RecordShop/UI/Dialogue/WBP_Dialogue.uasset": "adea20618ba5c19e92c0fc6e253e638a03dbbedf509569065953007d51e3574c",
+    "Content/RecordShop/UI/Ending/WBP_Ending.uasset": "c883a118bf898049c6092606e8dd579455e239686e733c3129aec83cf0b64dd6",
+    "Content/RecordShop/UI/HUD/WBP_DayTransition.uasset": "80224029442ab5c631ddae630f7f80276571a461879c674fdf65f0c58bfb303e",
+    "Content/RecordShop/UI/HUD/WBP_ExploreHUD.uasset": "8acf449099e6a0dc5969bf6f270f90eeda2b2081c839c87ceef297e3e9cf93ac",
+    "Content/RecordShop/UI/Listening/WBP_Listening.uasset": "78d08379d2f15a82a7a3694fc06f3bbc7418e68b4fabe4900a7ea57692a44b52",
+    "Content/RecordShop/UI/Prologue/WBP_Prologue.uasset": "404b93da916a1d2d6855754391f33022848dfeffa78d6e3032c055f8ff55ca9b",
+    "Content/RecordShop/UI/RecordSelection/WBP_RecordSelect.uasset": "901f734733a6844037ec81b7381dd91fd45ef0afa85e4e4ab174a7a8d362dceb",
+    "Content/RecordShop/UI/Result/WBP_Result_IntegrationFallback.uasset": "c8582795a8a5e9e09c39ecc9075c8ac0ae02516b1cb0a12dd99e74e980e35c7b",
+    "Content/RecordShop/UI/Title/WBP_Title.uasset": "a9b4c0d491b748c0f9ce0ba99b9a0958145152a4931d040662453ab49a5f5266",
+    "Content/RecordShop/UI/Turntable/WBP_Turntable.uasset": "4ccd102fffaffdeb9380ed77c301288b14c93c3f8af4c5b8f45089cf2dca51a4"
+  },
+  "archive_720_matched_to_original_package_count": 20,
+  "camera_samples_720": {
+    "title-cold": {
+      "camera": "Camera_PresentationShop",
+      "fov_deg": 77.0,
+      "camera_cm": [
+        205.0,
+        245.0,
+        179.0
+      ],
+      "camera_rotation": [
+        -3.4480263669458964,
+        -101.2312079020813,
+        -4.716264399670192e-08
+      ],
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      }
+    },
+    "explore-A1": {
+      "camera": "BP_ThirdPersonCharacter0",
+      "fov_deg": 90.0,
+      "camera_cm": [
+        -140.00000000000006,
+        558.000007712495,
+        139.16431676974756
+      ],
+      "camera_rotation": [
+        -8.000000000000009,
+        -90.00000000000006,
+        -0.0
+      ],
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      }
+    },
+    "A-first-dialogue": {
+      "camera": "Camera_CustomerConversation",
+      "fov_deg": 63.0,
+      "camera_cm": [
+        176.0,
+        365.0,
+        158.0
+      ],
+      "camera_rotation": [
+        -6.188774186121121,
+        -123.94854297333453,
+        -1.0350868303089254e-07
+      ],
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      }
+    },
+    "A1-candidates": {
+      "camera": "Camera_PresentationShelf",
+      "fov_deg": 63.0,
+      "camera_cm": [
+        -53.0,
+        -232.0,
+        185.0
+      ],
+      "camera_rotation": [
+        -4.46416618266386,
+        166.63141201514048,
+        1.004692480010857e-07
+      ],
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      }
+    },
+    "B1-physical-0-Lid": {
+      "camera": "BP_Turntable",
+      "fov_deg": 60.0,
+      "camera_cm": [
+        230.0,
+        297.0,
+        192.0
+      ],
+      "camera_rotation": [
+        -26.46844278449277,
+        155.6136288981986,
+        5.372705482860646e-07
+      ],
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      }
+    },
+    "A1-platter-intro": {
+      "camera": "BP_Turntable",
+      "fov_deg": 60.0,
+      "camera_cm": [
+        230.0,
+        297.0,
+        192.0
+      ],
+      "camera_rotation": [
+        -26.46844278449277,
+        155.6136288981986,
+        5.372705482860646e-07
+      ],
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      }
+    },
+    "A1-customer-listening": {
+      "camera": "Camera_CustomerConversation",
+      "fov_deg": 63.0,
+      "camera_cm": [
+        176.0,
+        365.0,
+        158.0
+      ],
+      "camera_rotation": [
+        -6.188774186121121,
+        -123.94854297333453,
+        -1.0350868303089254e-07
+      ],
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      }
+    },
+    "A1-reaction": {
+      "camera": "Camera_CustomerResult",
+      "fov_deg": 65.0,
+      "camera_cm": [
+        200.0,
+        290.0,
+        165.0
+      ],
+      "camera_rotation": [
+        -5.753620978157755,
+        -130.91438322002512,
+        -1.0166559133367038e-07
+      ],
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      }
+    },
+    "day-1-closing": {
+      "camera": "BP_ThirdPersonCharacter0",
+      "fov_deg": 90.0,
+      "camera_cm": [
+        -140.00000000000006,
+        558.000007712495,
+        139.16431676974756
+      ],
+      "camera_rotation": [
+        -8.000000000000009,
+        -90.00000000000006,
+        -0.0
+      ],
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      }
+    },
+    "A2-line1": {
+      "camera": "Camera_CustomerConversation",
+      "fov_deg": 63.0,
+      "camera_cm": [
+        176.0,
+        365.0,
+        158.0
+      ],
+      "camera_rotation": [
+        -6.188774186121121,
+        -123.94854297333453,
+        -1.0350868303089254e-07
+      ],
+      "lighting": {
+        "Morning": false,
+        "Rain": true,
+        "Sunset": false,
+        "Closing": false
+      }
+    },
+    "B2-line1": {
+      "camera": "Camera_CustomerConversation",
+      "fov_deg": 63.0,
+      "camera_cm": [
+        176.0,
+        365.0,
+        158.0
+      ],
+      "camera_rotation": [
+        -6.188774186121121,
+        -123.94854297333453,
+        -1.0350868303089254e-07
+      ],
+      "lighting": {
+        "Morning": false,
+        "Rain": false,
+        "Sunset": true,
+        "Closing": false
+      }
+    },
+    "ending-0": {
+      "camera": "Camera_PresentationRecord",
+      "fov_deg": 60.0,
+      "camera_cm": [
+        165.0,
+        299.0,
+        177.0
+      ],
+      "camera_rotation": [
+        -24.03695207675862,
+        153.1260796881701,
+        4.831578892627059e-07
+      ],
+      "lighting": {
+        "Morning": false,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": true
+      }
+    },
+    "ending-4": {
+      "camera": "Camera_PresentationShop",
+      "fov_deg": 77.0,
+      "camera_cm": [
+        205.0,
+        245.0,
+        179.0
+      ],
+      "camera_rotation": [
+        -3.4480263669458964,
+        -101.2312079020813,
+        -4.716264399670192e-08
+      ],
+      "lighting": {
+        "Morning": false,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": true
+      }
+    }
+  },
+  "credits_original_and_new_camera_720_exact": true,
+  "runs": {
+    "after-720": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/after-720",
+      "process": {
+        "exit": 0,
+        "assertions": true,
+        "complete": true,
+        "cycles": 17,
+        "history": 16,
+        "llm": 16,
+        "unexpected_errors": [],
+        "fatal": null,
+        "ui_packages_stable": true,
+        "pass": true
+      },
+      "saved_native_png_count": 195,
+      "actual_response_types": [
+        "fallback"
+      ],
+      "mock_responses": [],
+      "physical_steps_per_visit": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "platter_observation": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "B",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "C",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "A",
+            2
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "F",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "D",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "B",
+            2
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "C",
+            2
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "A",
+            3
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "G",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 457.619,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "B",
+            3
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "D",
+            2
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "H",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "I",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "J",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        }
+      ],
+      "non_skip_or_skip": [
+        {
+          "pages": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "skip": false,
+          "last_record": "RS007",
+          "history_unchanged": true
+        }
+      ],
+      "fresh_title_new_game_and_first_day": true,
+      "shelf_filter": null,
+      "operator_stop": null
+    },
+    "final-720-mock": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/final-720-mock",
+      "process": {
+        "exit": 0,
+        "assertions": true,
+        "complete": true,
+        "cycles": 17,
+        "history": 16,
+        "llm": 16,
+        "unexpected_errors": [],
+        "fatal": null,
+        "ui_packages_stable": true,
+        "scope": "full 17-cycle week",
+        "pass": true
+      },
+      "saved_native_png_count": 191,
+      "actual_response_types": [
+        "mock"
+      ],
+      "mock_responses": [
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "record": "RS002",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n〈새벽의 찻집〉, 맞는 구석이 있군. 지금은 이 정도면 됐네. 한숨 돌리고 가지.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈새벽의 찻집〉, 맞는 구석이 있군."
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "record": "RS007",
+          "grade": "POOR",
+          "feedback": "아쉬운 선택  |  취향 0~1 / 3 일치\n〈토요일의 발걸음〉, 제가 찾던 소리와는 달라요. 친구가 올 때까진 조금 조용히 기다릴게요.",
+          "montage": "AM_Angry",
+          "generated_text": "〈토요일의 발걸음〉, 제가 찾던 소리와는 달라요."
+        },
+        {
+          "visit": [
+            "B",
+            1
+          ],
+          "record": "RS003",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈네온 질주〉, 귀에 편하게 들어와요. 돌아가면 첫 컷부터 타임라인에 올려볼게요!",
+          "montage": "AM_HappyHandGesture",
+          "generated_text": "〈네온 질주〉, 귀에 편하게 들어와요."
+        },
+        {
+          "visit": [
+            "C",
+            1
+          ],
+          "record": "RS005",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈마주 놓은 의자〉, 귀에 편하게 들어와요. 첫 수업엔 몇 분만 먼저 불러 보면 좋겠어요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈마주 놓은 의자〉, 귀에 편하게 들어와요."
+        },
+        {
+          "visit": [
+            "A",
+            2
+          ],
+          "record": "RS008",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n지난번엔 〈새벽의 찻집〉도 들었지. 〈자정의 푸른 방〉, 맞는 구석이 있군. 다음에 보면 안부부터 물어보지.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "지난번엔 〈새벽의 찻집〉도 들었지. 〈자정의 푸른 방〉, 맞는 구석이 있군."
+        },
+        {
+          "visit": [
+            "F",
+            1
+          ],
+          "record": "RS009",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n〈오래된 미래〉, 마음에 드는 구석이 있어요. 버스가 왔는지 창밖 좀 볼게요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈오래된 미래〉, 마음에 드는 구석이 있어요."
+        },
+        {
+          "visit": [
+            "D",
+            1
+          ],
+          "record": "RS006",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈남겨 둔 쉼표〉, 잠깐 쉬어 가기 좋습니다. 퇴근하고 와서 그 정도 틈을 한번 남겨 보겠습니다.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈남겨 둔 쉼표〉, 잠깐 쉬어 가기 좋습니다."
+        },
+        {
+          "visit": [
+            "B",
+            2
+          ],
+          "record": "RS010",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n지난번엔 〈네온 질주〉도 들었지요. 〈바람이 부는 쪽으로〉, 마음에 드는 구석이 있어요. 오늘은 의견 중에 두 번 나온 것만 따로 적어둘게요.",
+          "montage": "AM_HappyHandGesture",
+          "generated_text": "지난번엔 〈네온 질주〉도 들었지요. 〈바람이 부는 쪽으로〉, 마음에 드는 구석이 있어요."
+        },
+        {
+          "visit": [
+            "C",
+            2
+          ],
+          "record": "RS011",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n지난번엔 〈마주 놓은 의자〉도 들었지요. 〈보내지 못한 편지〉, 마음에 드는 구석이 있어요. 제 의자를 먼저 놓고 소리부터 한번 맞춰볼게요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "지난번엔 〈마주 놓은 의자〉도 들었지요. 〈보내지 못한 편지〉, 마음에 드는 구석이 있어요."
+        },
+        {
+          "visit": [
+            "A",
+            3
+          ],
+          "record": "RS001",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n지난번엔 〈자정의 푸른 방〉도 들었지. 〈비 갠 오후〉, 생각을 정리하기 좋군. 오늘은 그 친구가 말을 마칠 때까지 기다려 보겠네.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "지난번엔 〈자정의 푸른 방〉도 들었지. 〈비 갠 오후〉, 생각을 정리하기 좋군."
+        },
+        {
+          "visit": [
+            "G",
+            1
+          ],
+          "record": "RS012",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n〈작은 축제〉, 마음에 드는 구석이 있어요. 근황을 다 적기보다 잘 지내냐고 한 줄만 써야겠네요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈작은 축제〉, 마음에 드는 구석이 있어요."
+        },
+        {
+          "visit": [
+            "B",
+            3
+          ],
+          "record": "RS004",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n지난번엔 〈바람이 부는 쪽으로〉도 들었지요. 〈빛의 잔결〉, 귀에 편하게 들어와요. 지우려던 컷은 살리고, 다음 컷까지 한 박자 비워볼게요.",
+          "montage": "AM_HappyHandGesture",
+          "generated_text": "지난번엔 〈바람이 부는 쪽으로〉도 들었지요. 〈빛의 잔결〉, 귀에 편하게 들어와요."
+        },
+        {
+          "visit": [
+            "D",
+            2
+          ],
+          "record": "RS006",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n지난번엔 〈남겨 둔 쉼표〉도 들었습니다. 〈남겨 둔 쉼표〉, 잠깐 쉬어 가기 좋습니다. 작업복만 갈아입고 한 곡이 끝날 때까지 앉아 있겠습니다.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "지난번엔 〈남겨 둔 쉼표〉도 들었습니다. 〈남겨 둔 쉼표〉, 잠깐 쉬어 가기 좋습니다."
+        },
+        {
+          "visit": [
+            "H",
+            1
+          ],
+          "record": "RS008",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n〈자정의 푸른 방〉, 마음에 드는 구석이 있어요. 빈칸 옆에 점만 찍어 놓고 한 번 더 생각할래요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈자정의 푸른 방〉, 마음에 드는 구석이 있어요."
+        },
+        {
+          "visit": [
+            "I",
+            1
+          ],
+          "record": "RS004",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈빛의 잔결〉, 귀에 편하게 들어와요. 이 질감은 잠깐 더 생각나겠네요.\n\n추천해 주셔서 고마워요. 이만 가볼게요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈빛의 잔결〉, 귀에 편하게 들어와요."
+        },
+        {
+          "visit": [
+            "J",
+            1
+          ],
+          "record": "RS007",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n〈토요일의 발걸음〉, 마음에 드는 구석이 있어요. 익숙한 부분부터 따라가 볼게요.\n\n음반 골라주셔서 고마워요. 그럼 가볼게요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈토요일의 발걸음〉, 마음에 드는 구석이 있어요."
+        }
+      ],
+      "physical_steps_per_visit": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "platter_observation": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 14,
+          "accepted_simulated_seconds": 0.415964100509882,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 19,
+          "accepted_simulated_seconds": 0.4205221012234688,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": 14,
+          "accepted_simulated_seconds": 0.42375509813427925,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "B",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 26,
+          "accepted_simulated_seconds": 0.40953079983592033,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "C",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 14,
+          "accepted_simulated_seconds": 0.4311694987118244,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "A",
+            2
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": 11,
+          "accepted_simulated_seconds": 0.4146343022584915,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "F",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 11,
+          "accepted_simulated_seconds": 0.4238954000174999,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "D",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 11,
+          "accepted_simulated_seconds": 0.4274481013417244,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "B",
+            2
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": 11,
+          "accepted_simulated_seconds": 0.400628000497818,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "C",
+            2
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 11,
+          "accepted_simulated_seconds": 0.40517980232834816,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "A",
+            3
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 20,
+          "accepted_simulated_seconds": 0.4067686013877392,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "G",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": 15,
+          "accepted_simulated_seconds": 0.4041741006076336,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "B",
+            3
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 27,
+          "accepted_simulated_seconds": 0.4128682017326355,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "D",
+            2
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 25,
+          "accepted_simulated_seconds": 0.4152792990207672,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "H",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": 27,
+          "accepted_simulated_seconds": 0.4034717008471489,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "I",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 22,
+          "accepted_simulated_seconds": 0.41790859773755074,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "J",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 21,
+          "accepted_simulated_seconds": 0.40327879786491394,
+          "excluded_gaps": 0
+        }
+      ],
+      "non_skip_or_skip": [
+        {
+          "pages": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "skip": true,
+          "last_record": "RS007",
+          "history_unchanged": true
+        }
+      ],
+      "fresh_title_new_game_and_first_day": true,
+      "shelf_filter": {
+        "visit": [
+          "A",
+          1
+        ],
+        "ids": [
+          "RS003",
+          "RS004",
+          "RS009"
+        ],
+        "selected": "RS004",
+        "restored": "RS001",
+        "memo": "점주 메모 · 마음을 가라앉힐 판. 익숙한 피아노 합주부터 비교해 보자."
+      },
+      "operator_stop": null
+    },
+    "before-1440": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/before-1440",
+      "process": {
+        "exit": 0,
+        "assertions": true,
+        "complete": true,
+        "cycles": 17,
+        "history": 16,
+        "llm": 16,
+        "unexpected_errors": [],
+        "fatal": null,
+        "pass": true
+      },
+      "saved_native_png_count": 195,
+      "actual_response_types": [
+        "fallback"
+      ],
+      "mock_responses": [],
+      "physical_steps_per_visit": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "platter_observation": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "B",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "C",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "A",
+            2
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "F",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "D",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "B",
+            2
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "C",
+            2
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "A",
+            3
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "G",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "B",
+            3
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "D",
+            2
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "H",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "I",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "J",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        }
+      ],
+      "non_skip_or_skip": [
+        {
+          "pages": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "skip": false,
+          "last_record": "RS007",
+          "history_unchanged": true
+        }
+      ],
+      "fresh_title_new_game_and_first_day": true,
+      "shelf_filter": null,
+      "operator_stop": null
+    },
+    "before-1080-recovered": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/before-1080-recovered",
+      "process": {
+        "exit": 15,
+        "assertions": false,
+        "complete": false,
+        "cycles": 11,
+        "history": 0,
+        "llm": 10,
+        "unexpected_errors": [],
+        "fatal": null,
+        "ui_packages_stable": true,
+        "scope": "full 17-cycle week",
+        "pass": false
+      },
+      "saved_native_png_count": 146,
+      "actual_response_types": [
+        "mock"
+      ],
+      "mock_responses": [
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "record": "RS002",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n〈새벽의 찻집〉, 맞는 구석이 있군. 지금은 이 정도면 됐네. 한숨 돌리고 가지.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈새벽의 찻집〉, 맞는 구석이 있군."
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "record": "RS007",
+          "grade": "POOR",
+          "feedback": "아쉬운 선택  |  취향 0~1 / 3 일치\n〈토요일의 발걸음〉, 제가 찾던 소리와는 달라요. 친구가 올 때까진 조금 조용히 기다릴게요.",
+          "montage": "AM_Angry",
+          "generated_text": "〈토요일의 발걸음〉, 제가 찾던 소리와는 달라요."
+        },
+        {
+          "visit": [
+            "B",
+            1
+          ],
+          "record": "RS003",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈네온 질주〉, 귀에 편하게 들어와요. 돌아가면 첫 컷부터 타임라인에 올려볼게요!",
+          "montage": "AM_HappyHandGesture",
+          "generated_text": "〈네온 질주〉, 귀에 편하게 들어와요."
+        },
+        {
+          "visit": [
+            "C",
+            1
+          ],
+          "record": "RS005",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈마주 놓은 의자〉, 귀에 편하게 들어와요. 첫 수업엔 몇 분만 먼저 불러 보면 좋겠어요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈마주 놓은 의자〉, 귀에 편하게 들어와요."
+        },
+        {
+          "visit": [
+            "A",
+            2
+          ],
+          "record": "RS008",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n지난번엔 〈새벽의 찻집〉도 들었지. 〈자정의 푸른 방〉, 맞는 구석이 있군. 다음에 보면 안부부터 물어보지.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "지난번엔 〈새벽의 찻집〉도 들었지. 〈자정의 푸른 방〉, 맞는 구석이 있군."
+        },
+        {
+          "visit": [
+            "F",
+            1
+          ],
+          "record": "RS009",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n〈오래된 미래〉, 마음에 드는 구석이 있어요. 버스가 왔는지 창밖 좀 볼게요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈오래된 미래〉, 마음에 드는 구석이 있어요."
+        },
+        {
+          "visit": [
+            "D",
+            1
+          ],
+          "record": "RS006",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈남겨 둔 쉼표〉, 잠깐 쉬어 가기 좋습니다. 퇴근하고 와서 그 정도 틈을 한번 남겨 보겠습니다.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈남겨 둔 쉼표〉, 잠깐 쉬어 가기 좋습니다."
+        },
+        {
+          "visit": [
+            "B",
+            2
+          ],
+          "record": "RS010",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n지난번엔 〈네온 질주〉도 들었지요. 〈바람이 부는 쪽으로〉, 마음에 드는 구석이 있어요. 오늘은 의견 중에 두 번 나온 것만 따로 적어둘게요.",
+          "montage": "AM_HappyHandGesture",
+          "generated_text": "지난번엔 〈네온 질주〉도 들었지요. 〈바람이 부는 쪽으로〉, 마음에 드는 구석이 있어요."
+        },
+        {
+          "visit": [
+            "C",
+            2
+          ],
+          "record": "RS011",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n지난번엔 〈마주 놓은 의자〉도 들었지요. 〈보내지 못한 편지〉, 마음에 드는 구석이 있어요. 제 의자를 먼저 놓고 소리부터 한번 맞춰볼게요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "지난번엔 〈마주 놓은 의자〉도 들었지요. 〈보내지 못한 편지〉, 마음에 드는 구석이 있어요."
+        },
+        {
+          "visit": [
+            "A",
+            3
+          ],
+          "record": "RS001",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n지난번엔 〈자정의 푸른 방〉도 들었지. 〈비 갠 오후〉, 생각을 정리하기 좋군. 오늘은 그 친구가 말을 마칠 때까지 기다려 보겠네.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "지난번엔 〈자정의 푸른 방〉도 들었지. 〈비 갠 오후〉, 생각을 정리하기 좋군."
+        }
+      ],
+      "physical_steps_per_visit": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "platter_observation": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 26,
+          "accepted_simulated_seconds": 0.405817199498415,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 13,
+          "accepted_simulated_seconds": 0.4130233973264694,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": 13,
+          "accepted_simulated_seconds": 0.4228462018072605,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "B",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 13,
+          "accepted_simulated_seconds": 0.4304284006357193,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "C",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 13,
+          "accepted_simulated_seconds": 0.4285066984593868,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "A",
+            2
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": 10,
+          "accepted_simulated_seconds": 0.40280869975686073,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "F",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 10,
+          "accepted_simulated_seconds": 0.412517998367548,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "D",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 10,
+          "accepted_simulated_seconds": 0.409519299864769,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "B",
+            2
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": 11,
+          "accepted_simulated_seconds": 0.4281884990632534,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "C",
+            2
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 11,
+          "accepted_simulated_seconds": 0.43017520010471344,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "A",
+            3
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 10,
+          "accepted_simulated_seconds": 0.4101077988743782,
+          "excluded_gaps": 0
+        }
+      ],
+      "non_skip_or_skip": [],
+      "fresh_title_new_game_and_first_day": false,
+      "shelf_filter": {
+        "visit": [
+          "A",
+          1
+        ],
+        "ids": [
+          "RS003",
+          "RS004",
+          "RS009"
+        ],
+        "selected": "RS004",
+        "restored": "RS001",
+        "memo": "점주 메모 · 마음을 가라앉힐 판. 익숙한 피아노 합주부터 비교해 보자."
+      },
+      "operator_stop": {
+        "reason": "Release this original-project GPU slot for three required Closing and Credits fixtures after the complete B2 reaction screenshot.",
+        "completed_cycles": 11,
+        "native_pid": 5424
+      }
+    },
+    "settled-shelf-720": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/settled-shelf-720",
+      "process": {
+        "exit": 0,
+        "assertions": true,
+        "complete": true,
+        "cycles": 1,
+        "history": 0,
+        "llm": 0,
+        "unexpected_errors": [],
+        "fatal": null,
+        "ui_packages_stable": true,
+        "scope": "scheduled tutorial and A1 shelf",
+        "pass": true
+      },
+      "saved_native_png_count": 36,
+      "actual_response_types": [],
+      "mock_responses": [],
+      "physical_steps_per_visit": [
+        5
+      ],
+      "platter_observation": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 9,
+          "accepted_simulated_seconds": 0.6077845059335232,
+          "excluded_gaps": 0
+        }
+      ],
+      "non_skip_or_skip": [],
+      "fresh_title_new_game_and_first_day": false,
+      "shelf_filter": {
+        "visit": [
+          "A",
+          1
+        ],
+        "ids": [
+          "RS003",
+          "RS004",
+          "RS009"
+        ],
+        "selected": "RS004",
+        "restored": "RS001",
+        "memo": "점주 메모 · 마음을 가라앉힐 판. 익숙한 피아노 합주부터 비교해 보자."
+      },
+      "operator_stop": null
+    },
+    "settled-shelf-1080": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/settled-shelf-1080",
+      "process": {
+        "exit": 0,
+        "assertions": true,
+        "complete": true,
+        "cycles": 1,
+        "history": 0,
+        "llm": 0,
+        "unexpected_errors": [],
+        "fatal": null,
+        "ui_packages_stable": true,
+        "scope": "scheduled tutorial and A1 shelf",
+        "pass": true
+      },
+      "saved_native_png_count": 36,
+      "actual_response_types": [],
+      "mock_responses": [],
+      "physical_steps_per_visit": [
+        5
+      ],
+      "platter_observation": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 24,
+          "accepted_simulated_seconds": 0.41597190126776695,
+          "excluded_gaps": 0
+        }
+      ],
+      "non_skip_or_skip": [],
+      "fresh_title_new_game_and_first_day": false,
+      "shelf_filter": {
+        "visit": [
+          "A",
+          1
+        ],
+        "ids": [
+          "RS003",
+          "RS004",
+          "RS009"
+        ],
+        "selected": "RS004",
+        "restored": "RS001",
+        "memo": "점주 메모 · 마음을 가라앉힐 판. 익숙한 피아노 합주부터 비교해 보자."
+      },
+      "operator_stop": null
+    },
+    "original-credits-720": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/original-credits-720",
+      "process": {
+        "exit": 0,
+        "assertions": true,
+        "complete": true,
+        "cycles": 0,
+        "history": 0,
+        "llm": 0,
+        "unexpected_errors": [],
+        "fatal": null,
+        "ui_packages_stable": true,
+        "scope": "unsaved accepted final result to natural Credits and Title",
+        "pass": true
+      },
+      "saved_native_png_count": 10,
+      "actual_response_types": [],
+      "mock_responses": [],
+      "physical_steps_per_visit": [],
+      "platter_observation": [],
+      "non_skip_or_skip": [
+        {
+          "pages": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "skip": false,
+          "last_record": "RS007",
+          "history_unchanged": true
+        }
+      ],
+      "fresh_title_new_game_and_first_day": false,
+      "shelf_filter": null,
+      "operator_stop": null
+    },
+    "settled-credits-1080": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/settled-credits-1080",
+      "process": {
+        "exit": 0,
+        "assertions": true,
+        "complete": true,
+        "cycles": 0,
+        "history": 0,
+        "llm": 0,
+        "unexpected_errors": [],
+        "fatal": null,
+        "ui_packages_stable": true,
+        "scope": "unsaved accepted final result to natural Credits and Title",
+        "pass": true
+      },
+      "saved_native_png_count": 10,
+      "actual_response_types": [],
+      "mock_responses": [],
+      "physical_steps_per_visit": [],
+      "platter_observation": [],
+      "non_skip_or_skip": [
+        {
+          "pages": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "skip": false,
+          "last_record": "RS007",
+          "history_unchanged": true
+        }
+      ],
+      "fresh_title_new_game_and_first_day": false,
+      "shelf_filter": null,
+      "operator_stop": null
+    },
+    "settled-credits-1440": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/settled-credits-1440",
+      "process": {
+        "exit": 0,
+        "assertions": true,
+        "complete": true,
+        "cycles": 0,
+        "history": 0,
+        "llm": 0,
+        "unexpected_errors": [],
+        "fatal": null,
+        "ui_packages_stable": true,
+        "scope": "unsaved accepted final result to natural Credits and Title",
+        "pass": true
+      },
+      "saved_native_png_count": 10,
+      "actual_response_types": [],
+      "mock_responses": [],
+      "physical_steps_per_visit": [],
+      "platter_observation": [],
+      "non_skip_or_skip": [
+        {
+          "pages": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "skip": false,
+          "last_record": "RS007",
+          "history_unchanged": true
+        }
+      ],
+      "fresh_title_new_game_and_first_day": false,
+      "shelf_filter": null,
+      "operator_stop": null
+    },
+    "original-credits-1080": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/original-credits-1080",
+      "process": {
+        "exit": 0,
+        "assertions": true,
+        "complete": true,
+        "cycles": 0,
+        "history": 0,
+        "llm": 0,
+        "unexpected_errors": [],
+        "fatal": null,
+        "ui_packages_stable": true,
+        "scope": "unsaved accepted final result to natural Credits and Title",
+        "pass": true
+      },
+      "saved_native_png_count": 10,
+      "actual_response_types": [],
+      "mock_responses": [],
+      "physical_steps_per_visit": [],
+      "platter_observation": [],
+      "non_skip_or_skip": [
+        {
+          "pages": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "skip": false,
+          "last_record": "RS007",
+          "history_unchanged": true
+        }
+      ],
+      "fresh_title_new_game_and_first_day": false,
+      "shelf_filter": null,
+      "operator_stop": null
+    },
+    "original-shelf-720": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/original-shelf-720",
+      "process": {
+        "exit": 0,
+        "assertions": true,
+        "complete": true,
+        "cycles": 1,
+        "history": 0,
+        "llm": 0,
+        "unexpected_errors": [],
+        "fatal": null,
+        "ui_packages_stable": true,
+        "scope": "scheduled tutorial and A1 shelf",
+        "pass": true
+      },
+      "saved_native_png_count": 36,
+      "actual_response_types": [],
+      "mock_responses": [],
+      "physical_steps_per_visit": [
+        5
+      ],
+      "platter_observation": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 26,
+          "accepted_simulated_seconds": 0.4094494991004467,
+          "excluded_gaps": 0
+        }
+      ],
+      "non_skip_or_skip": [],
+      "fresh_title_new_game_and_first_day": false,
+      "shelf_filter": {
+        "visit": [
+          "A",
+          1
+        ],
+        "ids": [
+          "RS003",
+          "RS004",
+          "RS009"
+        ],
+        "selected": "RS004",
+        "restored": "RS001",
+        "memo": "점주 메모 · 마음을 가라앉힐 판. 익숙한 피아노 합주부터 비교해 보자."
+      },
+      "operator_stop": null
+    },
+    "final-1080-recovered": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/final-1080-recovered",
+      "process": {
+        "exit": 15,
+        "assertions": false,
+        "complete": false,
+        "cycles": 5,
+        "history": 0,
+        "llm": 4,
+        "unexpected_errors": [],
+        "fatal": null,
+        "ui_packages_stable": true,
+        "scope": "full 17-cycle week",
+        "pass": false
+      },
+      "saved_native_png_count": 81,
+      "actual_response_types": [
+        "mock"
+      ],
+      "mock_responses": [
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "record": "RS002",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n〈새벽의 찻집〉, 맞는 구석이 있군. 지금은 이 정도면 됐네. 한숨 돌리고 가지.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈새벽의 찻집〉, 맞는 구석이 있군."
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "record": "RS007",
+          "grade": "POOR",
+          "feedback": "아쉬운 선택  |  취향 0~1 / 3 일치\n〈토요일의 발걸음〉, 제가 찾던 소리와는 달라요. 친구가 올 때까진 조금 조용히 기다릴게요.",
+          "montage": "AM_Angry",
+          "generated_text": "〈토요일의 발걸음〉, 제가 찾던 소리와는 달라요."
+        },
+        {
+          "visit": [
+            "B",
+            1
+          ],
+          "record": "RS003",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈네온 질주〉, 귀에 편하게 들어와요. 돌아가면 첫 컷부터 타임라인에 올려볼게요!",
+          "montage": "AM_HappyHandGesture",
+          "generated_text": "〈네온 질주〉, 귀에 편하게 들어와요."
+        },
+        {
+          "visit": [
+            "C",
+            1
+          ],
+          "record": "RS005",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈마주 놓은 의자〉, 귀에 편하게 들어와요. 첫 수업엔 몇 분만 먼저 불러 보면 좋겠어요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈마주 놓은 의자〉, 귀에 편하게 들어와요."
+        }
+      ],
+      "physical_steps_per_visit": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "platter_observation": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 27,
+          "accepted_simulated_seconds": 0.4093533009290695,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 12,
+          "accepted_simulated_seconds": 0.41664059832692146,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": 11,
+          "accepted_simulated_seconds": 0.40065300092101097,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "B",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 11,
+          "accepted_simulated_seconds": 0.42348550260066986,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "C",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 10,
+          "accepted_simulated_seconds": 0.4049117974936962,
+          "excluded_gaps": 0
+        }
+      ],
+      "non_skip_or_skip": [],
+      "fresh_title_new_game_and_first_day": false,
+      "shelf_filter": {
+        "visit": [
+          "A",
+          1
+        ],
+        "ids": [
+          "RS003",
+          "RS004",
+          "RS009"
+        ],
+        "selected": "RS004",
+        "restored": "RS001",
+        "memo": "점주 메모 · 마음을 가라앉힐 판. 익숙한 피아노 합주부터 비교해 보자."
+      },
+      "operator_stop": {
+        "reason": "Duplicate supplementary week stopped after all twelve durable visual pairs and the final shelf were verified.",
+        "completed_cycles": 5,
+        "native_pid": 23720,
+        "preserved_pngs": 81,
+        "result_A1_sha256": "fb865773d3074f92f9bc3e9b2f49b47c5c1600079d0f17d2d5e3c59c0084704e"
+      }
+    },
+    "final-1440-offline": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/final-1440-offline",
+      "process": {
+        "exit": 15,
+        "assertions": false,
+        "complete": false,
+        "cycles": 3,
+        "history": 0,
+        "llm": 2,
+        "unexpected_errors": [],
+        "fatal": null,
+        "ui_packages_stable": true,
+        "scope": "full 17-cycle week",
+        "pass": false
+      },
+      "saved_native_png_count": 58,
+      "actual_response_types": [
+        "fallback"
+      ],
+      "mock_responses": [],
+      "physical_steps_per_visit": [
+        5,
+        5,
+        5
+      ],
+      "platter_observation": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 11,
+          "accepted_simulated_seconds": 0.40013590082526207,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 11,
+          "accepted_simulated_seconds": 0.43318259716033936,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": 9,
+          "accepted_simulated_seconds": 0.4145869016647339,
+          "excluded_gaps": 0
+        }
+      ],
+      "non_skip_or_skip": [],
+      "fresh_title_new_game_and_first_day": false,
+      "shelf_filter": {
+        "visit": [
+          "A",
+          1
+        ],
+        "ids": [
+          "RS003",
+          "RS004",
+          "RS009"
+        ],
+        "selected": "RS004",
+        "restored": "RS001",
+        "memo": "점주 메모 · 마음을 가라앉힐 판. 익숙한 피아노 합주부터 비교해 보자."
+      },
+      "operator_stop": {
+        "reason": "Targeted same-mode A1 result completed; stop supplemental week after this planned scope.",
+        "completed_cycles": 3,
+        "native_pid": 44460,
+        "preserved_pngs": 58,
+        "result_A1_sha256": "53a4be8d8f95ed2355aabb8a38e3f8e47595bc9ccb28daaa8221b80796a9eb37"
+      }
+    },
+    "before-1080-mock": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/before-1080-mock",
+      "process": {
+        "exit": 0,
+        "assertions": false,
+        "complete": true,
+        "cycles": 5,
+        "history": 0,
+        "llm": 4,
+        "unexpected_errors": [],
+        "fatal": "Traceback (most recent call last):\n  File \"D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\HistoryCleanup\\week-instrumented.py\", line 871, in tick\n    except StopIteration:level.editor_request_end_play();phase['end']=time.monotonic()\n     ^^^^^^^^^^^^^^^^^^\n  File \"D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\HistoryCleanup\\week-instrumented.py\", line 625, in run\n    if SOUNDTRACK_TEST:\n  File \"D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\HistoryCleanup\\week-instrumented.py\", line 149, in wait\n    yield\n          \nAssertionError: Timed out <function run.<locals>.<lambda> at 0x0000026177DBF4C0>\n",
+        "pass": false
+      },
+      "saved_native_png_count": 88,
+      "actual_response_types": [
+        "mock"
+      ],
+      "mock_responses": [
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "record": "RS002",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n〈새벽의 찻집〉, 맞는 구석이 있군. 지금은 이 정도면 됐네. 한숨 돌리고 가지.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈새벽의 찻집〉, 맞는 구석이 있군."
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "record": "RS007",
+          "grade": "POOR",
+          "feedback": "아쉬운 선택  |  취향 0~1 / 3 일치\n〈토요일의 발걸음〉, 제가 찾던 소리와는 달라요. 친구가 올 때까진 조금 조용히 기다릴게요.",
+          "montage": "AM_Angry",
+          "generated_text": "〈토요일의 발걸음〉, 제가 찾던 소리와는 달라요."
+        },
+        {
+          "visit": [
+            "B",
+            1
+          ],
+          "record": "RS003",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈네온 질주〉, 귀에 편하게 들어와요. 돌아가면 첫 컷부터 타임라인에 올려볼게요!",
+          "montage": "AM_HappyHandGesture",
+          "generated_text": "〈네온 질주〉, 귀에 편하게 들어와요."
+        },
+        {
+          "visit": [
+            "C",
+            1
+          ],
+          "record": "RS005",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈마주 놓은 의자〉, 귀에 편하게 들어와요. 첫 수업엔 몇 분만 먼저 불러 보면 좋겠어요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈마주 놓은 의자〉, 귀에 편하게 들어와요."
+        }
+      ],
+      "physical_steps_per_visit": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "platter_observation": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "B",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "C",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "A",
+            2
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 432.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        }
+      ],
+      "non_skip_or_skip": [],
+      "fresh_title_new_game_and_first_day": false,
+      "shelf_filter": null,
+      "operator_stop": null
+    },
+    "after-1080-mock": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/after-1080-mock",
+      "process": {
+        "exit": 0,
+        "assertions": false,
+        "complete": true,
+        "cycles": 8,
+        "history": 0,
+        "llm": 7,
+        "unexpected_errors": [],
+        "fatal": "Traceback (most recent call last):\n  File \"D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\HistoryCleanup\\week-instrumented.py\", line 871, in tick\n    except StopIteration:level.editor_request_end_play();phase['end']=time.monotonic()\n     ^^^^^^^^^^^^^^^^^^\n  File \"D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\HistoryCleanup\\week-instrumented.py\", line 620, in run\n    R['physical_cycles'][-1]['lp_degrees_per_second']=actual_speed\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (78, 360.8279323331631)\n",
+        "ui_packages_stable": true,
+        "pass": false
+      },
+      "saved_native_png_count": 114,
+      "actual_response_types": [
+        "mock"
+      ],
+      "mock_responses": [
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "record": "RS002",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n〈새벽의 찻집〉, 맞는 구석이 있군. 지금은 이 정도면 됐네. 한숨 돌리고 가지.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈새벽의 찻집〉, 맞는 구석이 있군."
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "record": "RS007",
+          "grade": "POOR",
+          "feedback": "아쉬운 선택  |  취향 0~1 / 3 일치\n〈토요일의 발걸음〉, 제가 찾던 소리와는 달라요. 친구가 올 때까진 조금 조용히 기다릴게요.",
+          "montage": "AM_Angry",
+          "generated_text": "〈토요일의 발걸음〉, 제가 찾던 소리와는 달라요."
+        },
+        {
+          "visit": [
+            "B",
+            1
+          ],
+          "record": "RS003",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈네온 질주〉, 귀에 편하게 들어와요. 돌아가면 첫 컷부터 타임라인에 올려볼게요!",
+          "montage": "AM_HappyHandGesture",
+          "generated_text": "〈네온 질주〉, 귀에 편하게 들어와요."
+        },
+        {
+          "visit": [
+            "C",
+            1
+          ],
+          "record": "RS005",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈마주 놓은 의자〉, 귀에 편하게 들어와요. 첫 수업엔 몇 분만 먼저 불러 보면 좋겠어요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈마주 놓은 의자〉, 귀에 편하게 들어와요."
+        },
+        {
+          "visit": [
+            "A",
+            2
+          ],
+          "record": "RS008",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n지난번엔 〈새벽의 찻집〉도 들었지. 〈자정의 푸른 방〉, 맞는 구석이 있군. 다음에 보면 안부부터 물어보지.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "지난번엔 〈새벽의 찻집〉도 들었지. 〈자정의 푸른 방〉, 맞는 구석이 있군."
+        },
+        {
+          "visit": [
+            "F",
+            1
+          ],
+          "record": "RS009",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n〈오래된 미래〉, 마음에 드는 구석이 있어요. 버스가 왔는지 창밖 좀 볼게요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈오래된 미래〉, 마음에 드는 구석이 있어요."
+        },
+        {
+          "visit": [
+            "D",
+            1
+          ],
+          "record": "RS006",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈남겨 둔 쉼표〉, 잠깐 쉬어 가기 좋습니다. 퇴근하고 와서 그 정도 틈을 한번 남겨 보겠습니다.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈남겨 둔 쉼표〉, 잠깐 쉬어 가기 좋습니다."
+        }
+      ],
+      "physical_steps_per_visit": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "platter_observation": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "B",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "C",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "A",
+            2
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "F",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        },
+        {
+          "visit": [
+            "D",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": null,
+          "accepted_simulated_seconds": null,
+          "excluded_gaps": null
+        }
+      ],
+      "non_skip_or_skip": [],
+      "fresh_title_new_game_and_first_day": false,
+      "shelf_filter": null,
+      "operator_stop": null
+    },
+    "after-1440": {
+      "folder": "Saved/Phase8B/VisualWork/Runs/after-1440",
+      "process": {
+        "exit": 0,
+        "assertions": false,
+        "complete": true,
+        "cycles": 5,
+        "history": 0,
+        "llm": 4,
+        "unexpected_errors": [],
+        "fatal": "Traceback (most recent call last):\n  File \"D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\HistoryCleanup\\week-instrumented.py\", line 901, in tick\n  File \"D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\HistoryCleanup\\week-instrumented.py\", line 641, in run\n    yield from frames(3)\n           ^^^^^^^^^^^^^^\nAssertionError: ('RPM sample starvation', 78, 0.8309921026229858, 3, 2)\n",
+        "ui_packages_stable": true,
+        "scope": "full 17-cycle week",
+        "pass": false
+      },
+      "saved_native_png_count": 89,
+      "actual_response_types": [
+        "mock"
+      ],
+      "mock_responses": [
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "record": "RS002",
+          "grade": "GOOD",
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n〈새벽의 찻집〉, 맞는 구석이 있군. 지금은 이 정도면 됐네. 한숨 돌리고 가지.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈새벽의 찻집〉, 맞는 구석이 있군."
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "record": "RS007",
+          "grade": "POOR",
+          "feedback": "아쉬운 선택  |  취향 0~1 / 3 일치\n〈토요일의 발걸음〉, 제가 찾던 소리와는 달라요. 친구가 올 때까진 조금 조용히 기다릴게요.",
+          "montage": "AM_Angry",
+          "generated_text": "〈토요일의 발걸음〉, 제가 찾던 소리와는 달라요."
+        },
+        {
+          "visit": [
+            "B",
+            1
+          ],
+          "record": "RS003",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈네온 질주〉, 귀에 편하게 들어와요. 돌아가면 첫 컷부터 타임라인에 올려볼게요!",
+          "montage": "AM_HappyHandGesture",
+          "generated_text": "〈네온 질주〉, 귀에 편하게 들어와요."
+        },
+        {
+          "visit": [
+            "C",
+            1
+          ],
+          "record": "RS005",
+          "grade": "BEST",
+          "feedback": "최고의 선택  |  취향 3 / 3 일치\n〈마주 놓은 의자〉, 귀에 편하게 들어와요. 첫 수업엔 몇 분만 먼저 불러 보면 좋겠어요.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "generated_text": "〈마주 놓은 의자〉, 귀에 편하게 들어와요."
+        }
+      ],
+      "physical_steps_per_visit": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "platter_observation": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 35,
+          "accepted_simulated_seconds": 0.5644768998026848,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 35,
+          "accepted_simulated_seconds": 0.5650850012898445,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "E",
+            1
+          ],
+          "selected_rpm": 78,
+          "observed_deg_per_sec": 468.0,
+          "frames": 34,
+          "accepted_simulated_seconds": 0.5555063001811504,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "B",
+            1
+          ],
+          "selected_rpm": 33,
+          "observed_deg_per_sec": 198.0,
+          "frames": 34,
+          "accepted_simulated_seconds": 0.553769800812006,
+          "excluded_gaps": 0
+        },
+        {
+          "visit": [
+            "C",
+            1
+          ],
+          "selected_rpm": 45,
+          "observed_deg_per_sec": 270.0,
+          "frames": 5,
+          "accepted_simulated_seconds": 0.6516690999269485,
+          "excluded_gaps": 0
+        }
+      ],
+      "non_skip_or_skip": [],
+      "fresh_title_new_game_and_first_day": false,
+      "shelf_filter": {
+        "visit": [
+          "A",
+          1
+        ],
+        "ids": [
+          "RS003",
+          "RS004",
+          "RS009"
+        ],
+        "selected": "RS004",
+        "restored": "RS001",
+        "memo": "점주 메모 · 마음을 가라앉힐 판. 익숙한 피아노 합주부터 비교해 보자."
+      },
+      "operator_stop": null
+    }
+  }
+}

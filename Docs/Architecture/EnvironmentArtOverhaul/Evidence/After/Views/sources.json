@@ -1,0 +1,834 @@
+{
+  "Morning-inside-to-entrance": {
+    "png": "Morning-inside-to-entrance.png",
+    "eye": [
+      162.0,
+      170.0,
+      162.0
+    ],
+    "rotation": [
+      -1.7252850755639892,
+      -102.46641102321367,
+      -2.3897484792188203e-08
+    ],
+    "target": [
+      -10,
+      -608,
+      138
+    ],
+    "fov": 73.0,
+    "visible_lighting": [
+      "Morning"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Morning-inside-to-entrance.png",
+    "sha256": "6a4db5fabec64b2dabd8a647d93ac07b08949da9e3a916e5a49d5d463cb46103",
+    "review_jpg": "Morning-inside-to-entrance.jpg",
+    "review_sha256": "b03c53ede1253186ea023418ddfacbcf87233ec85393ed0b959bf441bad472a7"
+  },
+  "Morning-entrance-inward": {
+    "png": "Morning-entrance-inward.png",
+    "eye": [
+      -20.0,
+      -519.0,
+      163.0
+    ],
+    "rotation": [
+      -1.4049272861748254,
+      87.558635274808,
+      1.6629711746716868e-08
+    ],
+    "target": [
+      13,
+      255,
+      144
+    ],
+    "fov": 78.0,
+    "visible_lighting": [
+      "Morning"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Morning-entrance-inward.png",
+    "sha256": "a88ed081813399062a8030297238dbec96ad290206c963c9b45a7fb9cf38edb8",
+    "review_jpg": "Morning-entrance-inward.jpg",
+    "review_sha256": "a9da11e011b1a12be38f13b335bba37a79cabc9f52cf3f2a46fc2a4bb28fdeb0"
+  },
+  "Morning-center-diagonal": {
+    "png": "Morning-center-diagonal.png",
+    "eye": [
+      304.0,
+      -396.0,
+      177.0
+    ],
+    "rotation": [
+      -3.1396477512619736,
+      126.70872850830891,
+      5.375829879898043e-08
+    ],
+    "target": [
+      -121,
+      174,
+      138
+    ],
+    "fov": 78.0,
+    "visible_lighting": [
+      "Morning"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Morning-center-diagonal.png",
+    "sha256": "e215fb0d173294c52a0ee7feac87cbfd171a51b64a95bc1e9f3e152c87c61ac6",
+    "review_jpg": "Morning-center-diagonal.jpg",
+    "review_sha256": "9267b9fb0f59f6781718f87eab2397831139b23485871fdb5214ad5d80a6908e"
+  },
+  "Morning-counter-turntable": {
+    "png": "Morning-counter-turntable.png",
+    "eye": [
+      -221.0,
+      87.0,
+      178.0
+    ],
+    "rotation": [
+      -7.946442124260041,
+      44.629158709171925,
+      4.779403162821527e-08
+    ],
+    "target": [
+      90,
+      394,
+      117
+    ],
+    "fov": 67.0,
+    "visible_lighting": [
+      "Morning"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Morning-counter-turntable.png",
+    "sha256": "09a6b89a2fc5f00ac2706a741ad42fa3565eeb6bcadf6a76faf603277920d5d8",
+    "review_jpg": "Morning-counter-turntable.jpg",
+    "review_sha256": "af8aa204bd6c4844da538a5042f4d5a60d604737461fc11c403d1228cf4cb6fa"
+  },
+  "Morning-dialogue-camera": {
+    "png": "Morning-dialogue-camera.png",
+    "eye": [
+      176.0,
+      365.0,
+      158.0
+    ],
+    "rotation": [
+      -6.188774186121121,
+      -123.94854297333453,
+      -1.0350868303089254e-07
+    ],
+    "target": [
+      73,
+      212,
+      138
+    ],
+    "fov": 63.0,
+    "visible_lighting": [
+      "Morning"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Morning-dialogue-camera.png",
+    "sha256": "e773fe403f700c7cee50175a3edf845c96f48f201c44ad4bf6402be8073bad63",
+    "review_jpg": "Morning-dialogue-camera.jpg",
+    "review_sha256": "50a48daf55fc31185f56c61a67b3dab8480c74547bf37850c5124989fab1af1e"
+  },
+  "Morning-explore-camera": {
+    "png": "Morning-explore-camera.png",
+    "eye": [
+      -140.0,
+      558.0000187819,
+      139.2886078563
+    ],
+    "rotation": [
+      -8.000000016856289,
+      -89.99999999999999,
+      -9.702773644250401e-08
+    ],
+    "target": [
+      -140,
+      58.0000187819,
+      69.0181903551
+    ],
+    "fov": 90.0,
+    "visible_lighting": [
+      "Morning"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Morning-explore-camera.png",
+    "sha256": "c3d71481f58ef8c437f9684e08dcdf5efd20751eefccfc98f78c3cbb15cf653b",
+    "review_jpg": "Morning-explore-camera.jpg",
+    "review_sha256": "15d6ad62d15221bd36aed9c9763bea0d5187041560f233eecef96f84f0621225"
+  },
+  "Morning-street-frontage": {
+    "png": "Morning-street-frontage.png",
+    "eye": [
+      190.0,
+      -1125.0,
+      180.0
+    ],
+    "rotation": [
+      -2.9500477331930024,
+      110.81821209817723,
+      4.417979491768515e-08
+    ],
+    "target": [
+      -10,
+      -599,
+      151
+    ],
+    "fov": 72.0,
+    "visible_lighting": [
+      "Morning"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Morning-street-frontage.png",
+    "sha256": "554f17df8354a18fb61ce90d23ae971cbbd1b804d3c1a90cc479b6a38c45b6ad",
+    "review_jpg": "Morning-street-frontage.jpg",
+    "review_sha256": "b405e16fa214d3c76cbf197921326fe470391ac6a903074f3dc9b925d762a63e"
+  },
+  "Morning-street-wide": {
+    "png": "Morning-street-wide.png",
+    "eye": [
+      196.0,
+      -1655.0,
+      199.0
+    ],
+    "rotation": [
+      0.6916400159642778,
+      101.29949798506021,
+      -9.472216682595091e-09
+    ],
+    "target": [
+      -15,
+      -599,
+      212
+    ],
+    "fov": 74.0,
+    "visible_lighting": [
+      "Morning"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Morning-street-wide.png",
+    "sha256": "696a2df0e04cfcd3a265fae90b7c79297c79dd7acb44eb5c3799869453638996",
+    "review_jpg": "Morning-street-wide.jpg",
+    "review_sha256": "0259e76547d69034041255512958f42a6cdfe35fc2a24091abdfb4701a99475d"
+  },
+  "Rain-inside-to-entrance": {
+    "png": "Rain-inside-to-entrance.png",
+    "eye": [
+      162.0,
+      170.0,
+      162.0
+    ],
+    "rotation": [
+      -1.7252850755639892,
+      -102.46641102321367,
+      -2.3897484792188203e-08
+    ],
+    "target": [
+      -10,
+      -608,
+      138
+    ],
+    "fov": 73.0,
+    "visible_lighting": [
+      "Rain"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Rain-inside-to-entrance.png",
+    "sha256": "029776c0d77dcd7986b5ab91bd6e43bc9af548caa32427b72fa3eaa33c4a7938",
+    "review_jpg": "Rain-inside-to-entrance.jpg",
+    "review_sha256": "2c6b83be3bb7bc8eb8853940c1250eca9da0dbe6ae7ad969ef438a28ba17b7bd"
+  },
+  "Rain-entrance-inward": {
+    "png": "Rain-entrance-inward.png",
+    "eye": [
+      -20.0,
+      -519.0,
+      163.0
+    ],
+    "rotation": [
+      -1.4049272861748254,
+      87.558635274808,
+      1.6629711746716868e-08
+    ],
+    "target": [
+      13,
+      255,
+      144
+    ],
+    "fov": 78.0,
+    "visible_lighting": [
+      "Rain"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Rain-entrance-inward.png",
+    "sha256": "97f88420608cb43ce499e55ccf2222f6dec1914b82b737f626cf339bf4f551bf",
+    "review_jpg": "Rain-entrance-inward.jpg",
+    "review_sha256": "3fe81ab803b0e6f8d966d6d50b0f3b32e26690f24f8c80a77484296f8d57994a"
+  },
+  "Rain-center-diagonal": {
+    "png": "Rain-center-diagonal.png",
+    "eye": [
+      304.0,
+      -396.0,
+      177.0
+    ],
+    "rotation": [
+      -3.1396477512619736,
+      126.70872850830891,
+      5.375829879898043e-08
+    ],
+    "target": [
+      -121,
+      174,
+      138
+    ],
+    "fov": 78.0,
+    "visible_lighting": [
+      "Rain"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Rain-center-diagonal.png",
+    "sha256": "92f2e739e584403ac3de646c5d73a477228272226949c82a84a6530c0821b29e",
+    "review_jpg": "Rain-center-diagonal.jpg",
+    "review_sha256": "b66d83d8b26cc3c48f39d2578804766d5dd7b686fc56a08ccc3fc8a4ea6720fb"
+  },
+  "Rain-counter-turntable": {
+    "png": "Rain-counter-turntable.png",
+    "eye": [
+      -221.0,
+      87.0,
+      178.0
+    ],
+    "rotation": [
+      -7.946442124260041,
+      44.629158709171925,
+      4.779403162821527e-08
+    ],
+    "target": [
+      90,
+      394,
+      117
+    ],
+    "fov": 67.0,
+    "visible_lighting": [
+      "Rain"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Rain-counter-turntable.png",
+    "sha256": "db0151df3dd7e831c7a8ecb91541b7dba34d782cfeabcfec7af32e5fd46bd223",
+    "review_jpg": "Rain-counter-turntable.jpg",
+    "review_sha256": "33adbc1ca533fba520bf372c2f60a3e6b27d5854f1d47318c5978191e6579a5b"
+  },
+  "Rain-dialogue-camera": {
+    "png": "Rain-dialogue-camera.png",
+    "eye": [
+      176.0,
+      365.0,
+      158.0
+    ],
+    "rotation": [
+      -6.188774186121121,
+      -123.94854297333453,
+      -1.0350868303089254e-07
+    ],
+    "target": [
+      73,
+      212,
+      138
+    ],
+    "fov": 63.0,
+    "visible_lighting": [
+      "Rain"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Rain-dialogue-camera.png",
+    "sha256": "fb6435e911e62fd0d16dfbf0c9bda79f18350cb4e613251cd31a8ee1026a087a",
+    "review_jpg": "Rain-dialogue-camera.jpg",
+    "review_sha256": "512494c7d95cb184a5162ff66ac1fd0c9f40088ed72d765d81a7acfb9e3efb65"
+  },
+  "Rain-explore-camera": {
+    "png": "Rain-explore-camera.png",
+    "eye": [
+      -140.0,
+      558.0000187819,
+      139.2886078563
+    ],
+    "rotation": [
+      -8.000000016856289,
+      -89.99999999999999,
+      -9.702773644250401e-08
+    ],
+    "target": [
+      -140,
+      58.0000187819,
+      69.0181903551
+    ],
+    "fov": 90.0,
+    "visible_lighting": [
+      "Rain"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Rain-explore-camera.png",
+    "sha256": "e8572e35ab0a45ce55bb10b277b20575bf47d535a3769f52bc665b56a055339a",
+    "review_jpg": "Rain-explore-camera.jpg",
+    "review_sha256": "131ae865b01a3ea72091a8acbbb75854433f66337dfa0f5658986cb3a0febaf8"
+  },
+  "Rain-street-frontage": {
+    "png": "Rain-street-frontage.png",
+    "eye": [
+      190.0,
+      -1125.0,
+      180.0
+    ],
+    "rotation": [
+      -2.9500477331930024,
+      110.81821209817723,
+      4.417979491768515e-08
+    ],
+    "target": [
+      -10,
+      -599,
+      151
+    ],
+    "fov": 72.0,
+    "visible_lighting": [
+      "Rain"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Rain-street-frontage.png",
+    "sha256": "c73acad82079e2eecb25065778cf95c1635fd660b58b1de51296f4faf120a096",
+    "review_jpg": "Rain-street-frontage.jpg",
+    "review_sha256": "eef37cb12a49fcf5ff1ed1a87ee0e72d71736d46cf9634ed76a71003725ecf4d"
+  },
+  "Rain-street-wide": {
+    "png": "Rain-street-wide.png",
+    "eye": [
+      196.0,
+      -1655.0,
+      199.0
+    ],
+    "rotation": [
+      0.6916400159642778,
+      101.29949798506021,
+      -9.472216682595091e-09
+    ],
+    "target": [
+      -15,
+      -599,
+      212
+    ],
+    "fov": 74.0,
+    "visible_lighting": [
+      "Rain"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Rain-street-wide.png",
+    "sha256": "26ece5042e9d8172de13ce907b9b1390c0631c823ed4e55c2b4118778da84801",
+    "review_jpg": "Rain-street-wide.jpg",
+    "review_sha256": "d18d1913410741ddafb8dd869e8770d6ec38e78db6b1273739490ba70597159f"
+  },
+  "Sunset-inside-to-entrance": {
+    "png": "Sunset-inside-to-entrance.png",
+    "eye": [
+      162.0,
+      170.0,
+      162.0
+    ],
+    "rotation": [
+      -1.7252850755639892,
+      -102.46641102321367,
+      -2.3897484792188203e-08
+    ],
+    "target": [
+      -10,
+      -608,
+      138
+    ],
+    "fov": 73.0,
+    "visible_lighting": [
+      "Sunset"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Sunset-inside-to-entrance.png",
+    "sha256": "d9d6d2cd2ee782a373480e8dc2888382ffbeaa987036d5549fcde09498429579",
+    "review_jpg": "Sunset-inside-to-entrance.jpg",
+    "review_sha256": "d710bb55e1eb5e0df998100872e6cde179d5ca4b853142a558fddffeda55da50"
+  },
+  "Sunset-entrance-inward": {
+    "png": "Sunset-entrance-inward.png",
+    "eye": [
+      -20.0,
+      -519.0,
+      163.0
+    ],
+    "rotation": [
+      -1.4049272861748254,
+      87.558635274808,
+      1.6629711746716868e-08
+    ],
+    "target": [
+      13,
+      255,
+      144
+    ],
+    "fov": 78.0,
+    "visible_lighting": [
+      "Sunset"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Sunset-entrance-inward.png",
+    "sha256": "857f63ccc7a8b7a233aaa37c6a3b422be080d7e5f7b94f1a216a66af7769c072",
+    "review_jpg": "Sunset-entrance-inward.jpg",
+    "review_sha256": "372c09b7dd963860292eaddbd7cf57ae79f8688aadc72efe2d8ca7ab783e1b8c"
+  },
+  "Sunset-center-diagonal": {
+    "png": "Sunset-center-diagonal.png",
+    "eye": [
+      304.0,
+      -396.0,
+      177.0
+    ],
+    "rotation": [
+      -3.1396477512619736,
+      126.70872850830891,
+      5.375829879898043e-08
+    ],
+    "target": [
+      -121,
+      174,
+      138
+    ],
+    "fov": 78.0,
+    "visible_lighting": [
+      "Sunset"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Sunset-center-diagonal.png",
+    "sha256": "201b3ff1f116881662bb0ecd31dde86b5ef2b08c5d1315bd3665b9d109c36a65",
+    "review_jpg": "Sunset-center-diagonal.jpg",
+    "review_sha256": "13f65d6200f784d0c439a87f399bd43713e63c2e915e1856663b04520eae36ab"
+  },
+  "Sunset-counter-turntable": {
+    "png": "Sunset-counter-turntable.png",
+    "eye": [
+      -221.0,
+      87.0,
+      178.0
+    ],
+    "rotation": [
+      -7.946442124260041,
+      44.629158709171925,
+      4.779403162821527e-08
+    ],
+    "target": [
+      90,
+      394,
+      117
+    ],
+    "fov": 67.0,
+    "visible_lighting": [
+      "Sunset"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Sunset-counter-turntable.png",
+    "sha256": "aa6aea5d757f1d668f08705275261bb25d58ce9c040bb0f905a99c6611fe3fac",
+    "review_jpg": "Sunset-counter-turntable.jpg",
+    "review_sha256": "b1359bd32bbcfe3197560f7f20e1ec21e9c6e93b3072486b1803dfd1672e70b6"
+  },
+  "Sunset-dialogue-camera": {
+    "png": "Sunset-dialogue-camera.png",
+    "eye": [
+      176.0,
+      365.0,
+      158.0
+    ],
+    "rotation": [
+      -6.188774186121121,
+      -123.94854297333453,
+      -1.0350868303089254e-07
+    ],
+    "target": [
+      73,
+      212,
+      138
+    ],
+    "fov": 63.0,
+    "visible_lighting": [
+      "Sunset"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Sunset-dialogue-camera.png",
+    "sha256": "22b25997122e3f99853c76a817c08878de4bac2947bb7a406c9f04ed7c20ab83",
+    "review_jpg": "Sunset-dialogue-camera.jpg",
+    "review_sha256": "224a7d3cb4e70f89086a5876e5598b4c0f06736c90b8f9dd2f8b92d1359e0b96"
+  },
+  "Sunset-explore-camera": {
+    "png": "Sunset-explore-camera.png",
+    "eye": [
+      -140.0,
+      558.0000187819,
+      139.2886078563
+    ],
+    "rotation": [
+      -8.000000016856289,
+      -89.99999999999999,
+      -9.702773644250401e-08
+    ],
+    "target": [
+      -140,
+      58.0000187819,
+      69.0181903551
+    ],
+    "fov": 90.0,
+    "visible_lighting": [
+      "Sunset"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Sunset-explore-camera.png",
+    "sha256": "74978a53f53243d638061ea5c70cd2d3d3d645ed6806b106cdf552d7d12ccd72",
+    "review_jpg": "Sunset-explore-camera.jpg",
+    "review_sha256": "e884d9e882fe76e20a987fc003a8dc27672a0bf8504a056916a1766fa083748f"
+  },
+  "Sunset-street-frontage": {
+    "png": "Sunset-street-frontage.png",
+    "eye": [
+      190.0,
+      -1125.0,
+      180.0
+    ],
+    "rotation": [
+      -2.9500477331930024,
+      110.81821209817723,
+      4.417979491768515e-08
+    ],
+    "target": [
+      -10,
+      -599,
+      151
+    ],
+    "fov": 72.0,
+    "visible_lighting": [
+      "Sunset"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Sunset-street-frontage.png",
+    "sha256": "ce32112256b0400a8ea8b3e43675034ca9fb93d83f663df3efab34e08d1a5cb6",
+    "review_jpg": "Sunset-street-frontage.jpg",
+    "review_sha256": "4bb71cff6957a08e0a937c4c22f8c0dc9628f770ae4cecf9aed03034ec0511da"
+  },
+  "Sunset-street-wide": {
+    "png": "Sunset-street-wide.png",
+    "eye": [
+      196.0,
+      -1655.0,
+      199.0
+    ],
+    "rotation": [
+      0.6916400159642778,
+      101.29949798506021,
+      -9.472216682595091e-09
+    ],
+    "target": [
+      -15,
+      -599,
+      212
+    ],
+    "fov": 74.0,
+    "visible_lighting": [
+      "Sunset"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Sunset-street-wide.png",
+    "sha256": "a0b45a939a2157ffa598124794bbd42f63db0e38efbdcf5bcba0728aff3669e9",
+    "review_jpg": "Sunset-street-wide.jpg",
+    "review_sha256": "31ffa78f5ba1b7c3c12eaaa0e437137f5bfcfc5eff8ef72535bce06cbbeee4f6"
+  },
+  "Closing-inside-to-entrance": {
+    "png": "Closing-inside-to-entrance.png",
+    "eye": [
+      162.0,
+      170.0,
+      162.0
+    ],
+    "rotation": [
+      -1.7252850755639892,
+      -102.46641102321367,
+      -2.3897484792188203e-08
+    ],
+    "target": [
+      -10,
+      -608,
+      138
+    ],
+    "fov": 73.0,
+    "visible_lighting": [
+      "Closing"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Closing-inside-to-entrance.png",
+    "sha256": "55a486841721ef6094dd482181abb64523a772797226c3e53638074da175ed6a",
+    "review_jpg": "Closing-inside-to-entrance.jpg",
+    "review_sha256": "27c7f99d29660cfce3e71d9dce7987c7d699023cecfed8c497620623405cf895"
+  },
+  "Closing-entrance-inward": {
+    "png": "Closing-entrance-inward.png",
+    "eye": [
+      -20.0,
+      -519.0,
+      163.0
+    ],
+    "rotation": [
+      -1.4049272861748254,
+      87.558635274808,
+      1.6629711746716868e-08
+    ],
+    "target": [
+      13,
+      255,
+      144
+    ],
+    "fov": 78.0,
+    "visible_lighting": [
+      "Closing"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Closing-entrance-inward.png",
+    "sha256": "3f98fbcd835fe1752ab87a89a28544b321522f247c3c9d2f05d3a21bd2cfe100",
+    "review_jpg": "Closing-entrance-inward.jpg",
+    "review_sha256": "7f59ae3618d8a8c8851af5a5fe2d27cd58f23ac8feebf45a25a8d0a6b81b6d45"
+  },
+  "Closing-center-diagonal": {
+    "png": "Closing-center-diagonal.png",
+    "eye": [
+      304.0,
+      -396.0,
+      177.0
+    ],
+    "rotation": [
+      -3.1396477512619736,
+      126.70872850830891,
+      5.375829879898043e-08
+    ],
+    "target": [
+      -121,
+      174,
+      138
+    ],
+    "fov": 78.0,
+    "visible_lighting": [
+      "Closing"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Closing-center-diagonal.png",
+    "sha256": "ce54e882d6678946f92c5cc6ee79a4c12679c13dc181a43b5d8867b5b36fb7c8",
+    "review_jpg": "Closing-center-diagonal.jpg",
+    "review_sha256": "b4956e5db09b6274f73b13bcb5f499eb0618fdb7c803529ca8e7d74cc81e2714"
+  },
+  "Closing-counter-turntable": {
+    "png": "Closing-counter-turntable.png",
+    "eye": [
+      -221.0,
+      87.0,
+      178.0
+    ],
+    "rotation": [
+      -7.946442124260041,
+      44.629158709171925,
+      4.779403162821527e-08
+    ],
+    "target": [
+      90,
+      394,
+      117
+    ],
+    "fov": 67.0,
+    "visible_lighting": [
+      "Closing"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Closing-counter-turntable.png",
+    "sha256": "d9c232e1c8729bad1007d259e080b4735a92f0e4679da88dd08bc0d932dd3976",
+    "review_jpg": "Closing-counter-turntable.jpg",
+    "review_sha256": "2848c7863c940bd6fa6d4794c1c8419a091aa0e331ebe94093320143cfb6e8aa"
+  },
+  "Closing-dialogue-camera": {
+    "png": "Closing-dialogue-camera.png",
+    "eye": [
+      176.0,
+      365.0,
+      158.0
+    ],
+    "rotation": [
+      -6.188774186121121,
+      -123.94854297333453,
+      -1.0350868303089254e-07
+    ],
+    "target": [
+      73,
+      212,
+      138
+    ],
+    "fov": 63.0,
+    "visible_lighting": [
+      "Closing"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Closing-dialogue-camera.png",
+    "sha256": "8cb1180bb13189c8f94cb1ae0873b675a75bcc39ea32fc11e88505f0e2d3beff",
+    "review_jpg": "Closing-dialogue-camera.jpg",
+    "review_sha256": "71bbd7f9900d73c5dbadf13711e2392a12beb0e9a062565a40559d6f650c0e62"
+  },
+  "Closing-explore-camera": {
+    "png": "Closing-explore-camera.png",
+    "eye": [
+      -140.0,
+      558.0000187819,
+      139.2886078563
+    ],
+    "rotation": [
+      -8.000000016856289,
+      -89.99999999999999,
+      -9.702773644250401e-08
+    ],
+    "target": [
+      -140,
+      58.0000187819,
+      69.0181903551
+    ],
+    "fov": 90.0,
+    "visible_lighting": [
+      "Closing"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Closing-explore-camera.png",
+    "sha256": "7de10ff1cbae26763d228326e996a58d40052ab7f5eaec816e669d232ed02d12",
+    "review_jpg": "Closing-explore-camera.jpg",
+    "review_sha256": "22c5e1c7d5035cad23ae363c61fd93c032f62cd84984e74c4483b9ed6f9e0d12"
+  },
+  "Closing-street-frontage": {
+    "png": "Closing-street-frontage.png",
+    "eye": [
+      190.0,
+      -1125.0,
+      180.0
+    ],
+    "rotation": [
+      -2.9500477331930024,
+      110.81821209817723,
+      4.417979491768515e-08
+    ],
+    "target": [
+      -10,
+      -599,
+      151
+    ],
+    "fov": 72.0,
+    "visible_lighting": [
+      "Closing"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Closing-street-frontage.png",
+    "sha256": "52206fcf168b1dfe8083a612dd0f7a0b5eff73dfc33c93b32851f64da5154984",
+    "review_jpg": "Closing-street-frontage.jpg",
+    "review_sha256": "5abf41a175e5f882da535f5f9d2ee2a7235ecc0ec3f70f62fc19a8c83c32ed8f"
+  },
+  "Closing-street-wide": {
+    "png": "Closing-street-wide.png",
+    "eye": [
+      196.0,
+      -1655.0,
+      199.0
+    ],
+    "rotation": [
+      0.6916400159642778,
+      101.29949798506021,
+      -9.472216682595091e-09
+    ],
+    "target": [
+      -15,
+      -599,
+      212
+    ],
+    "fov": 74.0,
+    "visible_lighting": [
+      "Closing"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-architecture-1080/Closing-street-wide.png",
+    "sha256": "0e656880dd5159f5f4780f542a8c672bca0795f23279443524cd0b0ed4681da9",
+    "review_jpg": "Closing-street-wide.jpg",
+    "review_sha256": "ffd18f443a25ec4172bb6c1029b39441feead9b82fb9a5f9e012e5d961876531"
+  }
+}

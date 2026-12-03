@@ -1,0 +1,327 @@
+{
+  "Phase8C_WalnutBoardFloor/StaticMeshComponent0": {
+    "mesh": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_StaggeredWalnutFloor.SM_Phase8C_StaggeredWalnutFloor",
+    "slots": [
+      {
+        "slot": "FloorWalnut_3",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_3.MI_Phase8C_WalnutFloor_3",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_3.MI_Phase8C_WalnutFloor_3"
+      },
+      {
+        "slot": "FloorWalnut_1",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_1.MI_Phase8C_WalnutFloor_1",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_1.MI_Phase8C_WalnutFloor_1"
+      },
+      {
+        "slot": "FloorWalnut_4",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_4.MI_Phase8C_WalnutFloor_4",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_4.MI_Phase8C_WalnutFloor_4"
+      },
+      {
+        "slot": "FloorWalnut_2",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_2.MI_Phase8C_WalnutFloor_2",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_2.MI_Phase8C_WalnutFloor_2"
+      },
+      {
+        "slot": "FloorWalnut_0",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_0.MI_Phase8C_WalnutFloor_0",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_0.MI_Phase8C_WalnutFloor_0"
+      }
+    ]
+  },
+  "Phase8C_CeilingJoinery/StaticMeshComponent0": {
+    "mesh": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_CeilingJoinery.SM_Phase8C_CeilingJoinery",
+    "slots": [
+      {
+        "slot": "ShopWalnut",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut"
+      },
+      {
+        "slot": "CeilingPlaster",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Plaster.M_Shop_Plaster",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Plaster.M_Shop_Plaster"
+      }
+    ]
+  },
+  "Phase8C_EnamelPendant_-210_-250/StaticMeshComponent0": {
+    "mesh": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_SpunEnamelPendant.SM_Phase8C_SpunEnamelPendant",
+    "slots": [
+      {
+        "slot": "LampCharcoal",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal"
+      },
+      {
+        "slot": "LampBrass",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Brass.M_Shop_Brass",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Brass.M_Shop_Brass"
+      },
+      {
+        "slot": "LampOpal",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_OpalDiffuser.M_Phase8C_OpalDiffuser",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_OpalDiffuser.M_Phase8C_OpalDiffuser"
+      }
+    ]
+  },
+  "Phase8C_EnamelPendant_-210_270/StaticMeshComponent0": {
+    "mesh": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_SpunEnamelPendant.SM_Phase8C_SpunEnamelPendant",
+    "slots": [
+      {
+        "slot": "LampCharcoal",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal"
+      },
+      {
+        "slot": "LampBrass",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Brass.M_Shop_Brass",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Brass.M_Shop_Brass"
+      },
+      {
+        "slot": "LampOpal",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_OpalDiffuser.M_Phase8C_OpalDiffuser",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_OpalDiffuser.M_Phase8C_OpalDiffuser"
+      }
+    ]
+  },
+  "Phase8C_EnamelPendant_210_-250/StaticMeshComponent0": {
+    "mesh": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_SpunEnamelPendant.SM_Phase8C_SpunEnamelPendant",
+    "slots": [
+      {
+        "slot": "LampCharcoal",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal"
+      },
+      {
+        "slot": "LampBrass",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Brass.M_Shop_Brass",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Brass.M_Shop_Brass"
+      },
+      {
+        "slot": "LampOpal",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_OpalDiffuser.M_Phase8C_OpalDiffuser",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_OpalDiffuser.M_Phase8C_OpalDiffuser"
+      }
+    ]
+  },
+  "Phase8C_EnamelPendant_210_270/StaticMeshComponent0": {
+    "mesh": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_SpunEnamelPendant.SM_Phase8C_SpunEnamelPendant",
+    "slots": [
+      {
+        "slot": "LampCharcoal",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal"
+      },
+      {
+        "slot": "LampBrass",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Brass.M_Shop_Brass",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Brass.M_Shop_Brass"
+      },
+      {
+        "slot": "LampOpal",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_OpalDiffuser.M_Phase8C_OpalDiffuser",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_OpalDiffuser.M_Phase8C_OpalDiffuser"
+      }
+    ]
+  },
+  "Phase8C_ListeningCounter/StaticMeshComponent0": {
+    "mesh": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Meshes/SM_8C_ListeningCounter.SM_8C_ListeningCounter",
+    "slots": [
+      {
+        "slot": "M_8C_Walnut",
+        "asset": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Walnut.M_8C_Walnut",
+        "effective": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Walnut.M_8C_Walnut"
+      },
+      {
+        "slot": "M_8C_SmokedWalnut",
+        "asset": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_SmokedWalnut.M_8C_SmokedWalnut",
+        "effective": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_SmokedWalnut.M_8C_SmokedWalnut"
+      },
+      {
+        "slot": "M_8C_Bronze",
+        "asset": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Bronze.M_8C_Bronze",
+        "effective": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Bronze.M_8C_Bronze"
+      },
+      {
+        "slot": "M_8C_Graphite",
+        "asset": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Graphite.M_8C_Graphite",
+        "effective": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Graphite.M_8C_Graphite"
+      },
+      {
+        "slot": "M_8C_Catalogue",
+        "asset": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Catalogue.M_8C_Catalogue",
+        "effective": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Catalogue.M_8C_Catalogue"
+      }
+    ]
+  },
+  "Phase8C_LeftMonitor/StaticMeshComponent0": {
+    "mesh": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_MonitorSpeaker.SM_Phase8C_MonitorSpeaker",
+    "slots": [
+      {
+        "slot": "ShopWalnut",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut"
+      },
+      {
+        "slot": "LampCharcoal",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal"
+      },
+      {
+        "slot": "SpeakerCone",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_SpeakerCone.M_Phase8C_SpeakerCone",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_SpeakerCone.M_Phase8C_SpeakerCone"
+      },
+      {
+        "slot": "SpeakerGrille",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_SpeakerGrille.M_Phase8C_SpeakerGrille",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_SpeakerGrille.M_Phase8C_SpeakerGrille"
+      },
+      {
+        "slot": "LampBrass",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Brass.M_Shop_Brass",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Brass.M_Shop_Brass"
+      }
+    ]
+  },
+  "Phase8C_RightMonitor/StaticMeshComponent0": {
+    "mesh": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_MonitorSpeaker.SM_Phase8C_MonitorSpeaker",
+    "slots": [
+      {
+        "slot": "ShopWalnut",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut"
+      },
+      {
+        "slot": "LampCharcoal",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal"
+      },
+      {
+        "slot": "SpeakerCone",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_SpeakerCone.M_Phase8C_SpeakerCone",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_SpeakerCone.M_Phase8C_SpeakerCone"
+      },
+      {
+        "slot": "SpeakerGrille",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_SpeakerGrille.M_Phase8C_SpeakerGrille",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_SpeakerGrille.M_Phase8C_SpeakerGrille"
+      },
+      {
+        "slot": "LampBrass",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Brass.M_Shop_Brass",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Brass.M_Shop_Brass"
+      }
+    ]
+  },
+  "Phase8C_AnalogAmplifier/StaticMeshComponent0": {
+    "mesh": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_AnalogAmplifier.SM_Phase8C_AnalogAmplifier",
+    "slots": [
+      {
+        "slot": "LampCharcoal",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal"
+      },
+      {
+        "slot": "AmpAluminum",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_AmpAluminum.M_Phase8C_AmpAluminum",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_AmpAluminum.M_Phase8C_AmpAluminum"
+      },
+      {
+        "slot": "ShopWalnut",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut"
+      },
+      {
+        "slot": "AmpDial",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_AmpDial.M_Phase8C_AmpDial",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_AmpDial.M_Phase8C_AmpDial"
+      }
+    ]
+  },
+  "Phase8C_ReadingBench/StaticMeshComponent0": {
+    "mesh": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_ReadingBench.SM_Phase8C_ReadingBench",
+    "slots": [
+      {
+        "slot": "ShopWalnut",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut"
+      },
+      {
+        "slot": "NookFabric",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_NookFabric.M_Phase8C_NookFabric",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_NookFabric.M_Phase8C_NookFabric"
+      },
+      {
+        "slot": "NookPiping",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_NookPiping.M_Phase8C_NookPiping",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_NookPiping.M_Phase8C_NookPiping"
+      },
+      {
+        "slot": "LampBrass",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Brass.M_Shop_Brass",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Brass.M_Shop_Brass"
+      }
+    ]
+  },
+  "Phase8C_ReadingSideTable/StaticMeshComponent0": {
+    "mesh": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_SideTable.SM_Phase8C_SideTable",
+    "slots": [
+      {
+        "slot": "ShopWalnut",
+        "asset": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut",
+        "effective": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut"
+      }
+    ]
+  },
+  "Phase8C_ReadingPottedPlant/StaticMeshComponent0": {
+    "mesh": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_BroadleafPot.SM_Phase8C_BroadleafPot",
+    "slots": [
+      {
+        "slot": "Terracotta",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_Terracotta.M_Phase8C_Terracotta",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_Terracotta.M_Phase8C_Terracotta"
+      },
+      {
+        "slot": "PotSoil",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_PotSoil.M_Phase8C_PotSoil",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_PotSoil.M_Phase8C_PotSoil"
+      },
+      {
+        "slot": "FoliageShade",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_FoliageShade.M_Phase8C_FoliageShade",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_FoliageShade.M_Phase8C_FoliageShade"
+      },
+      {
+        "slot": "FoliageLight",
+        "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_FoliageLight.M_Phase8C_FoliageLight",
+        "effective": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_FoliageLight.M_Phase8C_FoliageLight"
+      }
+    ]
+  },
+  "Phase8C_RecordFlipIsland/StaticMeshComponent0": {
+    "mesh": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Meshes/SM_8C_LPFlipIsland.SM_8C_LPFlipIsland",
+    "slots": [
+      {
+        "slot": "M_8C_Walnut",
+        "asset": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Walnut.M_8C_Walnut",
+        "effective": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Walnut.M_8C_Walnut"
+      },
+      {
+        "slot": "M_8C_SmokedWalnut",
+        "asset": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_SmokedWalnut.M_8C_SmokedWalnut",
+        "effective": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_SmokedWalnut.M_8C_SmokedWalnut"
+      },
+      {
+        "slot": "M_8C_Bronze",
+        "asset": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Bronze.M_8C_Bronze",
+        "effective": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Bronze.M_8C_Bronze"
+      },
+      {
+        "slot": "M_8C_Catalogue",
+        "asset": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Catalogue.M_8C_Catalogue",
+        "effective": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Catalogue.M_8C_Catalogue"
+      }
+    ]
+  }
+}

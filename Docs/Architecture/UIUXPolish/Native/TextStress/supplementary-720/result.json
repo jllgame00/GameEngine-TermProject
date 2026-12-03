@@ -1,0 +1,234 @@
+{
+  "pass": true,
+  "complete": true,
+  "expected_viewport": [
+    1280,
+    720
+  ],
+  "states": {
+    "dialogue": {
+      "widget": "/Game/RecordShop/UI/Dialogue/WBP_Dialogue.WBP_Dialogue_C",
+      "button_short": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "button_start": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "panel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reading_area": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scroll_start": 0.0,
+      "scroll_limit": 180.1351318359375,
+      "text_origin": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scroll_at_end": 180.1351318359375,
+      "button_end": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "text_at_end": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "text_preserved": true,
+      "geometry_fallback": "Slate cached geometry unavailable; measure the painted button, paper panel and moving text from all recorded native PNGs."
+    },
+    "result": {
+      "widget": "/Game/RecordShop/UI/Result/WBP_Result_IntegrationFallback.WBP_Result_IntegrationFallback_C",
+      "button_short": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "button_start": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "panel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reading_area": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scroll_start": 0.0,
+      "scroll_limit": 330.8648681640625,
+      "text_origin": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scroll_at_end": 330.8648681640625,
+      "button_end": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "text_at_end": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "text_preserved": true,
+      "geometry_fallback": "Slate cached geometry unavailable; measure the painted button, paper panel and moving text from all recorded native PNGs."
+    },
+    "title": {
+      "panel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continue": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quit": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "prologue": {
+      "panel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continue": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_class": "/Game/RecordShop/UI/Prologue/WBP_Prologue.WBP_Prologue_C"
+    },
+    "ending": {
+      "panel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continue": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_class": "/Game/RecordShop/UI/Ending/WBP_Ending.WBP_Ending_C"
+    },
+    "credits": {
+      "panel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continue": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_class": "/Game/RecordShop/UI/Ending/WBP_Ending.WBP_Ending_C"
+    }
+  },
+  "fixture": "Local Korean text, production UMG widgets rendered in the shop. No service request.",
+  "generated_chars": 160,
+  "authored_tail_chars": 149,
+  "message_chars": 310,
+  "authored_tail": "지난번 골라준 음반은 차분하고 익숙해서 좋았네. 그날 내 기분에는 잘 맞더군. 며칠 전에 가까이 지내는 젊은 사람과 이야기를 했네. 말이 자꾸 어긋나는 것 같더군. 그 사람 얘기를 또 하려는 건 아니야. 다음에 무슨 말부터 할지, 잠깐 생각이나 정리하고 싶어서 왔네.",
+  "actual_viewport": [
+    1280,
+    720
+  ],
+  "authored_coverage": {
+    "visit_definitions": 17,
+    "dialogue_tables": 12,
+    "unique_routed_rows": 104,
+    "result_candidates": 1464
+  },
+  "longest_authored": {
+    "dialogue": {
+      "source": "/Game/RecordShop/Data/Narrative/DT_D_Dialogue.DT_D_Dialogue#D2_Memory_BEST",
+      "text": "지난번 들었던 판은 교대 뒤에 앉아서 생각을 멈추기에 좋았습니다. 그 뒤로 집에서도 바로 일어나지 않고 잠깐 앉아 있습니다.",
+      "characters": 69,
+      "candidate_strings": 104,
+      "speaker": "시설관리 기사 손님",
+      "button": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reading_area": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scroll_limit": 0.0,
+      "text_preserved": true
+    },
+    "result": {
+      "source": "RecordAwareReactions#J_V1|RS011|POOR",
+      "text": "혼자 듣기 좋은 핑거피킹 기타도 잘 들었어요. 저는 처음 듣는 곡이어도 진행을 따라갈 만한 재즈가 듣고 싶었어요. 나중에 조용히 앉을 때 익숙한 합주를 다시 찾아볼게요.\n\n음반 골라주셔서 고마워요. 그럼 가볼게요.",
+      "characters": 119,
+      "candidate_strings": 1464,
+      "record_title": "보내지 못한 편지",
+      "button": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reading_area": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scroll_limit": 88.43243408203125,
+      "text_preserved": true
+    }
+  }
+}

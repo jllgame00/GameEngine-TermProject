@@ -1,0 +1,105 @@
+{
+  "pass": true,
+  "meshes": {
+    "SM_8C_LPFlipIsland": {
+      "bounds_min_max_cm": [
+        [
+          -42.000003814697266,
+          -80.00000762939453,
+          0.0
+        ],
+        [
+          42.000003814697266,
+          80.00000762939453,
+          99.9749984741211
+        ]
+      ],
+      "convexes": 2,
+      "sections_triangles": {
+        "M_8C_Walnut": 11664,
+        "M_8C_SmokedWalnut": 2796,
+        "M_8C_Bronze": 1504,
+        "M_8C_Catalogue": 14040
+      },
+      "lod0_triangles": 30004,
+      "source_evaluated_triangles": 30020,
+      "removed_during_fbx_build": 16,
+      "lightmap_coordinate_index": 1,
+      "minimum_brass_distance_cm": {
+        "-1,-58.4": 5.506,
+        "-1,-19.4": 5.506,
+        "-1,19.4": 5.506,
+        "-1,58.4": 5.506,
+        "1,-58.4": 5.506,
+        "1,-19.4": 5.506,
+        "1,19.4": 5.506,
+        "1,58.4": 5.506
+      }
+    },
+    "SM_8C_ListeningCounter": {
+      "bounds_min_max_cm": [
+        [
+          -232.50001525878906,
+          -43.00001907348633,
+          0.0
+        ],
+        [
+          232.50001525878906,
+          43.00001907348633,
+          90.0
+        ]
+      ],
+      "convexes": 2,
+      "sections_triangles": {
+        "M_8C_Walnut": 20064,
+        "M_8C_SmokedWalnut": 9912,
+        "M_8C_Bronze": 6320,
+        "M_8C_Graphite": 376,
+        "M_8C_Catalogue": 300
+      },
+      "lod0_triangles": 36972,
+      "source_evaluated_triangles": 36972,
+      "removed_during_fbx_build": 0,
+      "lightmap_coordinate_index": 1,
+      "turntable_and_speaker_support_cm": {
+        "(-20, 0)": 90.0,
+        "(-65.58, -37.05)": 90.0,
+        "(-65.58, 37.05)": 90.0,
+        "(25.58, -37.05)": 90.0,
+        "(25.58, 37.05)": 90.0,
+        "(-142, 23)": 90.0,
+        "(170, 0)": 90.0
+      },
+      "distance_to_public_drawer_pull_cm": {
+        "as_designed": 6.278,
+        "flip_x": 50.483,
+        "flip_y": 36.982,
+        "flip_xy": 36.982
+      },
+      "public_drawer_pull_expected_end_cm": [
+        -101.8,
+        -41.1,
+        74.71
+      ],
+      "public_drawer_pull_end_distances_cm": {
+        "as_designed": 0.49,
+        "flip_x": 44.144,
+        "flip_y": 30.146,
+        "flip_xy": 30.146
+      }
+    }
+  },
+  "packages": {
+    "Content/RecordShop/Art/Environment/Furniture/Phase8C/Textures/T_8C_CataloguePrint.uasset": "a52d7fe8af35167dfcb910258d3cc760c134b2745c600af8a40fc2a32b017ce3",
+    "Content/RecordShop/Art/Environment/Furniture/Phase8C/Textures/T_8C_Walnut.uasset": "0eb56ce24fad3da152ed8a0143984d9717a3f2a739dab0d3bf4884444d528087",
+    "Content/RecordShop/Art/Environment/Furniture/Phase8C/Textures/T_8C_Walnut_N.uasset": "5b155fc19503dc622d1a75e079e82b20d6b2e2236558cddcd6f1ac610fd157dd",
+    "Content/RecordShop/Art/Environment/Furniture/Phase8C/Textures/T_8C_Walnut_R.uasset": "92b30d71678e0215b9a681dc522c3b2954b50b1d06193cf2d66c8f6c4ab06748",
+    "Content/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Walnut.uasset": "5d19e34429b45953f81ee2d61a7d88f2426830e410b93f7a28060194d1206b9c",
+    "Content/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_SmokedWalnut.uasset": "f17ca467a78dcec4f35d514c3ae95fd8e383e3aa6e0973ca25c24662caa9de0f",
+    "Content/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Bronze.uasset": "c3221b34f20e69985854d826ac75e24509376a1b5c5128b8f057cce1a9d1399a",
+    "Content/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Graphite.uasset": "1373b1e034d30f27e72ff89228e7cd3d1fbb064be513537e3218b674e1f26001",
+    "Content/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Catalogue.uasset": "240199b5de9847d53c1b4afdafc03b9097a2777fc01360c3229555a901afd9e7",
+    "Content/RecordShop/Art/Environment/Furniture/Phase8C/Meshes/SM_8C_LPFlipIsland.uasset": "57448878a5f7f520b91d203e764fda2924197e5ce7212061cd9875daa692ba79",
+    "Content/RecordShop/Art/Environment/Furniture/Phase8C/Meshes/SM_8C_ListeningCounter.uasset": "d8ee2fddaf5c1a39d0029cc9ff9b976cb864b3da32a0a80f687d3bde30f273f0"
+  }
+}

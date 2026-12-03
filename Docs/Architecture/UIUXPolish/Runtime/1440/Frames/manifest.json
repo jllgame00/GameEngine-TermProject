@@ -1,0 +1,218 @@
+{
+  "title": {
+    "before": {
+      "source_sha256": "4e585dd4e6da39ce929d56f1eee802df4ec147b24ad183475b19c2ce7035f34b",
+      "source": "Saved/Phase8B/VisualWork/Runs/before-1440/result-title-cold.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    },
+    "after": {
+      "source_sha256": "abaf47ac3cca994e56e12e349cc71d7c1bfd072075ef726b94a41a484f921c39",
+      "source": "Saved/Phase8B/VisualWork/Runs/after-1440/result-title-cold.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    }
+  },
+  "prologue": {
+    "before": {
+      "source_sha256": "d06d8ad0367157d6096c6c28bf250765530949feb8a93ccb05b541b487512809",
+      "source": "Saved/Phase8B/VisualWork/Runs/before-1440/result-prologue-1.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    },
+    "after": {
+      "source_sha256": "12da692d62738f15cce46d1e8d723e36c58bea2269a2f1b579561e2c5bbea4f2",
+      "source": "Saved/Phase8B/VisualWork/Runs/after-1440/result-prologue-1.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    }
+  },
+  "hud": {
+    "before": {
+      "source_sha256": "45740b39607cbdc488ee7ba8b14497a63e3a4dd06f03fbcd7f72fe731fc0b904",
+      "source": "Saved/Phase8B/VisualWork/Runs/before-1440/result-explore-A1.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    },
+    "after": {
+      "source_sha256": "1afeb2aa695280f4172a0a0c8fd15b793572f1003d0d699f87d3eb6fea101608",
+      "source": "Saved/Phase8B/VisualWork/Runs/after-1440/result-explore-A1.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    }
+  },
+  "dialogue": {
+    "before": {
+      "source_sha256": "0a02fb192e0f95947af9caf73ad5c28098feb8c345e17d2d8ce0cea238eb9279",
+      "source": "Saved/Phase8B/VisualWork/Runs/before-1440/result-A-first-dialogue.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    },
+    "after": {
+      "source_sha256": "9da7329bbbf45ce84a24260302e4e59109fcf32bd3be6fdd165315181edf783b",
+      "source": "Saved/Phase8B/VisualWork/Runs/after-1440/result-A-first-dialogue.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    }
+  },
+  "shelf": {
+    "before": {
+      "source_sha256": "319391e5cd887183ab6af9b69b5f7c537c9a97e0c36708506c106711a14d2dd0",
+      "source": "Saved/Phase8B/VisualWork/Runs/before-1440/result-A1-candidates.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    },
+    "after": {
+      "source_sha256": "4adf6415d8b59d7ca46184b8ed72e722459472d221a26a5e00294a945bf686c0",
+      "source": "Saved/Phase8B/VisualWork/Runs/after-1440/result-A1-candidates.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    }
+  },
+  "record-detail": {
+    "before": {
+      "source_sha256": "8d0d9638b1ed46d9118f937aa0e9dbaf2a620b72cd1d0ea494040d9a7fded389",
+      "source": "Saved/Phase8B/VisualWork/Runs/before-1440/result-A1-detail-RS002.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    },
+    "after": {
+      "source_sha256": "80b3f11184fca5b461bd17d96a37fd1b0e6b419794d46fd80f409517811943d7",
+      "source": "Saved/Phase8B/VisualWork/Runs/after-1440/result-A1-detail-RS002.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    }
+  },
+  "turntable": {
+    "before": {
+      "source_sha256": "3a56b74f367859f0d915a4d4378d7cb174c37a662654512b4d8fe2c923fd1c06",
+      "source": "Saved/Phase8B/VisualWork/Runs/before-1440/result-B1-physical-3-Tonearm.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    },
+    "after": {
+      "source_sha256": "e53b2151015d9ad0149c0506884f50be2e65051bb9ef6b1bddb371f30e7ab338",
+      "source": "Saved/Phase8B/VisualWork/Runs/after-1440/result-B1-physical-3-Tonearm.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    }
+  },
+  "listening": {
+    "before": {
+      "source_sha256": "208678d7f8f4fb761d304ba2e0c29a997eb29fdf9c31f133963bbd85b476bcdf",
+      "source": "Saved/Phase8B/VisualWork/Runs/before-1440/result-A1-customer-listening.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    },
+    "after": {
+      "source_sha256": "d195c4be10c0c334811f94d8d7b18f3d734c4708c8329f52616df37acfc029f6",
+      "source": "Saved/Phase8B/VisualWork/Runs/after-1440/result-A1-customer-listening.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    }
+  },
+  "result": {
+    "before": {
+      "source_sha256": "d865029805e3d2df6be3acb285a634c21e69aac0df6a73e1e424a004d0c03b4b",
+      "source": "Saved/Phase8B/VisualWork/Runs/before-1440/result-A1-reaction.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    },
+    "after": {
+      "source_sha256": "53a4be8d8f95ed2355aabb8a38e3f8e47595bc9ccb28daaa8221b80796a9eb37",
+      "source": "Saved/Phase8B/VisualWork/Runs/final-1440-offline/result-A1-reaction.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    }
+  },
+  "day-review": {
+    "before": {
+      "source_sha256": "d5a434337dc0af004e1683f0d8ba42414f1dfdd0c30d5703f6cd19a201da9494",
+      "source": "Saved/Phase8B/VisualWork/Runs/before-1440/result-day-1-closing.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    },
+    "after": {
+      "source_sha256": "b6aa162cdffbb77ce94b67979c4e0c3ba26941df4c516ce4a10d23d047023e53",
+      "source": "Saved/Phase8B/VisualWork/Runs/after-1440/result-day-1-closing.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    }
+  },
+  "ending": {
+    "before": {
+      "source_sha256": "9d40dbeff20b8162e9161b192f081f9c4ae3b2cc163b69fd839940c3d22e705b",
+      "source": "Saved/Phase8B/VisualWork/Runs/before-1440/result-ending-0.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    },
+    "after": {
+      "source_sha256": "dbe7ff9e8c7e7d51ea56cd0398d62651ff8233a699423fa6cc9829c3b4b8fb89",
+      "source": "Saved/Phase8B/VisualWork/Runs/settled-credits-1440/result-ending-0.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    }
+  },
+  "credits": {
+    "before": {
+      "source_sha256": "f4b8d83344c50711932f171e23652d0abd091ab3478a9dc8b1144fa5f7be3f93",
+      "source": "Saved/Phase8B/VisualWork/Runs/before-1440/result-ending-4.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    },
+    "after": {
+      "source_sha256": "47a8ec89776bcbeb0f45c8a8b6b71190063c06a5fda65f2ce4758b4013f2ded0",
+      "source": "Saved/Phase8B/VisualWork/Runs/settled-credits-1440/result-ending-4.png",
+      "viewport": [
+        2560,
+        1440
+      ]
+    }
+  }
+}
