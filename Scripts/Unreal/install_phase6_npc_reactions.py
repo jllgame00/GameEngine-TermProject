@@ -10,7 +10,7 @@ import unreal
 
 ROOT = Path(unreal.Paths.project_dir())
 sys.path.insert(0, str(ROOT / "Scripts/Unreal"))
-from narrative_graph_helpers import G, L, action, branch, calc, call, field, get, link
+from narrative_graph_helpers import G, L, action, branch, byname, calc, call, field, get, link
 from narrative_graph_helpers import pin, selfref, splice, struct_field, val, valid
 from narrative_validation_support import text_literal
 from phase5a_reaction_content import CATALOGUE, VISITS
@@ -20,11 +20,17 @@ SHOP = "/Game/RecordShop/"
 FLOW = SHOP + "Core/Flow/BP_GameFlowManager"
 UI = SHOP + "UI/Result/WBP_Result_IntegrationFallback"
 TITLE = SHOP + "UI/Title/WBP_Title"
+CUSTOMER = SHOP + "Characters/Customers/Common/BP_Customer"
 TABLE = SHOP + "Interaction/Actors/BP_Turntable"
 NARRATIVE = SHOP + "Data/Narrative/BP_VisitNarrativeDefinition"
 VISIT = SHOP + "Data/Schedule/BP_CustomerVisitDefinition"
 NATIVE = "/Script/RecordShop.RecordShopNpcReaction:"
 GRADES = ("BEST", "GOOD", "POOR")
+MONTAGE_ACTIONS = {
+    "AM_HappyHandGesture": "Happy", "AM_ThoughtfulHeadNod": "Nod",
+    "AM_ThoughtfulHeadShake": "HeadShake", "AM_Thankful": "Thankful",
+    "AM_FistPump": "FistPump", "AM_Angry": "Dissatisfied",
+}
 NOTICE = "AI 고객 반응에 선곡과 게임 속 방문 기록이 쓰이며, 이 정보는 외부 서비스로 전송될 수 있습니다."
 VOICE = {
     "A": "오래된 친구와의 대화를 생각하는 단골. 짧은 하게체.",
@@ -70,11 +76,16 @@ def export_catalog(flow, result_ui):
         assert (*metadata, description) == tuple(approved), record_id
         records[record_id] = dict(zip([key.lower() for key in keys] + ["description"], [*metadata, description], strict=True))
 
-    visits, previous, alternates = {}, {}, {}
+    visits, previous, alternates, tails, actions = {}, {}, {}, {}, {}
     approved = dict(result_ui.get_editor_property("RecordAwareReactions"))
     for day in flow.get_editor_property("WeekSchedule").get_editor_property("Days"):
         for visit in day.get_editor_property("Visits"):
             customer = str(visit.get_editor_property("CustomerID"))
+            actor = unreal.get_default_object(visit.get_editor_property("CustomerClass"))
+            slots = {grade: MONTAGE_ACTIONS[actor.get_editor_property(prop).get_name()]
+                     for grade, prop in zip(GRADES, ("BestReactionMontage", "GoodReactionMontage",
+                                                     "PoorReactionMontage"), strict=True)}
+            assert actions.setdefault(customer, slots) == slots, customer
             number = visit.get_editor_property("VisitNumber")
             request, *next_actions = VISITS[customer + str(number)]
             narrative = visit.get_editor_property("Narrative")
@@ -93,7 +104,9 @@ def export_catalog(flow, result_ui):
                 key, = [key for key in keys if key in approved]
                 grade = key.rsplit("|", 1)[1]
                 original = approved[key]
-                alternate = authored_alternate(original, next_actions[GRADES.index(grade)])
+                tail = next_actions[GRADES.index(grade)]
+                alternate = authored_alternate(original, tail)
+                tails[key + "|NARRATIVE_TAIL"] = tail
                 assert original != alternate
                 results[record_id] = dict(grade=grade, music_first=original, action_first=alternate)
                 if key + "|POOR" in approved:
@@ -106,7 +119,7 @@ def export_catalog(flow, result_ui):
             prior.append(visit_id)
     assert len(visits) == 16 and sum(len(visit["results"]) for visit in visits.values()) == 192
     assert len(alternates) == 120
-    return dict(records=records, visits=visits), alternates
+    return dict(records=records, visits=visits, generative_actions=actions), alternates, tails
 
 
 def insert(g, after, method, **values):
@@ -216,6 +229,102 @@ def install_result(widget):
     assert L.compile_blueprint(widget)
 
 
+def install_generative_flow(flow):
+    graph = G.get_graph_editor_by_name(flow, "StartListeningWindow")
+    old_request = node_named(graph, "BeginNpcReaction")
+    animation = node_named(graph, "StartCustomerListening")
+    gate = byname(graph, "K2Node_MacroInstance_0")
+    old_gate, = pin(gate, "Is Valid", True).list_connected_pins()
+    assert old_gate.get_owning_node().get_name() == "K2Node_MacroInstance_1"
+    added = graph.list_all_nodes()
+    discard = [node for node in added if node.get_name() in {
+        "K2Node_MacroInstance_1", "K2Node_MacroInstance_2", "K2Node_MacroInstance_3",
+        "K2Node_IfThenElse_1", "K2Node_CommutativeAssociativeBinaryOperator_0",
+        "K2Node_CommutativeAssociativeBinaryOperator_1", "K2Node_BreakStruct_0", "K2Node_Self_1",
+        *(f"K2Node_VariableGet_{index}" for index in range(2, 13)),
+        "K2Node_CallFunction_5", "K2Node_CallFunction_6", old_request.get_name(),
+    }]
+    assert len(discard) == 22, len(discard)
+    graph.remove_nodes(discard)
+    link(pin(gate, "Is Valid", True), animation.find_execute_pin())
+
+    graph = G.get_graph_editor_by_name(flow, "EventGraph")
+    turntable = get(graph, "TurntableRef")
+    current = field(graph, turntable, "CurrentRecord", generated(TABLE))
+    split = action(graph, "Break ST Record Data", [current])
+    link(current, pin(split, "ST_RecordData"))
+    record_id = struct_field(split, "RecordID")
+    insert(graph, node_named(graph, "SetRecord").find_then_pin(), "InvalidateNpcSelection",
+           Flow=selfref(graph), RecordId=record_id)
+
+    active = get(graph, "ActiveVisit")
+    end, _ = valid(graph, active, node_named(graph, "SetRawScoreAvailable").find_then_pin())
+    end, _ = branch(graph, end, get(graph, "TutorialComplete"))
+    narrative = call(graph, generated(FLOW) + ":GetActiveNarrativeDefinition")
+    definition = pin(narrative, "Narrative", True)
+    end, _ = valid(graph, definition, end)
+    classifier = call(graph, generated(FLOW) + ":ClassifyRecommendationScore")
+    link(get(graph, "RawRecommendationScore"), pin(classifier, "Score"))
+    begin = call(graph, NATIVE + "BeginNpcReaction")
+    for name, value in dict(
+        Flow=selfref(graph), VisitId=field(graph, definition, "SequenceID", generated(NARRATIVE)),
+        CustomerId=field(graph, active, "CustomerID", generated(VISIT)),
+        VisitNumber=field(graph, active, "VisitNumber", generated(VISIT)), RecordId=record_id,
+        Grade=pin(classifier, "Result", True), RecordTitles=get(graph, "NpcRecordTitles"),
+    ).items():
+        link(value, pin(begin, name))
+    link(end, begin.find_execute_pin())
+    assert L.compile_blueprint(flow)
+
+
+def install_generative_result(widget):
+    graph = G.get_graph_editor_by_name(widget, "RecordAwareReaction")
+    previous = [node for node in graph.list_all_nodes() if str(node.get_node_title()).replace(" ", "") == "ResolveNpcReaction"]
+    assert len(previous) == 4
+    alternate, = pin(previous[0], "ActionFirst").list_connected_pins()
+    suffix, = pin(alternate.get_owning_node(), "Key").list_connected_pins()
+    key, = pin(suffix.get_owning_node(), "A").list_connected_pins()
+    tails = call(graph, "/Script/Engine.BlueprintMapLibrary.Map_Find")
+    link(get(graph, "RecordAwareReactions"), pin(tails, "TargetMap"))
+    link(calc(graph, "Concat_StrStr", A=key, B="|NARRATIVE_TAIL"), pin(tails, "Key"))
+    for node in previous:
+        replacement = call(graph, NATIVE + "ResolveNpcResult")
+        replacement.set_node_pos(node.get_node_pos())
+        for name in ("VisitId", "RecordId", "Grade", "Fallback", "Heading", "ActionFirst"):
+            source, = pin(node, name).list_connected_pins()
+            link(source, pin(replacement, name))
+        link(pin(tails, "Value", True), pin(replacement, "NarrativeTail"))
+        old = pin(node, "ReturnValue", True)
+        destination, = old.list_connected_pins()
+        old.break_pin_links()
+        link(pin(replacement, "ReturnValue", True), destination)
+    graph.remove_nodes(previous)
+    assert L.compile_blueprint(widget)
+
+
+def install_generative_animation(customer):
+    graph = G.get_graph_editor_by_name(customer, "PlayCustomerReaction")
+    grade = pin(graph.find_graph_entry_pin().get_owning_node(), "ResultType", True)
+    for label in ("Best", "Good", "Poor"):
+        original = get_reaction_montage(graph, label)
+        consumers = original.list_connected_pins()
+        selected = call(graph, NATIVE + "ResolveNpcMontage")
+        original.break_pin_links()
+        link(original, pin(selected, "Fallback"))
+        link(grade, pin(selected, "Grade"))
+        link(selfref(graph), pin(selected, "Customer"))
+        result = pin(selected, "ReturnValue", True)
+        for dest in consumers:
+            link(result, dest)
+    assert L.compile_blueprint(customer)
+
+
+def get_reaction_montage(graph, label):
+    name = label + "ReactionMontage"
+    node, = [node for node in graph.list_all_nodes() if node.find_output_pin(name).is_valid()]
+    return pin(node, name, True)
+
+
 def title_notice_widget(title):
     tree, = [obj for obj in unreal.ObjectIterator(unreal.WidgetTree) if obj.get_outer() == title]
     status, = [obj for obj in unreal.ObjectIterator(unreal.RichTextBlock)
@@ -244,8 +353,12 @@ def sync_default(bp, variable, expected):
 def main(result):
     unreal.InternationalizationLibrary.set_current_language("en", False)
     flow, widget, title = (unreal.load_asset(path) for path in (FLOW, UI, TITLE))
-    data, alternates = export_catalog(unreal.get_default_object(flow.generated_class()),
-                                      unreal.get_default_object(widget.generated_class()))
+    customer_asset = unreal.load_asset(CUSTOMER)
+    data, alternates, tails = export_catalog(unreal.get_default_object(flow.generated_class()),
+                                             unreal.get_default_object(widget.generated_class()))
+    output = ROOT / "Scripts/LLM/catalog.json"
+    existing = json.loads(output.read_text(encoding="utf-8-sig"))
+    assert set(data["visits"]) == set(existing["generative_situations"])
     dirty = set()
     if "NpcRecordTitles" not in list(map(str, L.list_member_variable_names(flow, False))):
         install_flow(flow)
@@ -254,6 +367,18 @@ def main(result):
     if not any(node.find_input_pin("ActionFirst").is_valid() for node in graph.list_all_nodes()):
         install_result(widget)
         dirty.add(UI)
+    graph = G.get_graph_editor_by_name(flow, "StartListeningWindow")
+    if any(str(node.get_node_title()).replace(" ", "") == "BeginNpcReaction" for node in graph.list_all_nodes()):
+        install_generative_flow(flow)
+        dirty.add(FLOW)
+    graph = G.get_graph_editor_by_name(widget, "RecordAwareReaction")
+    if not any(node.find_input_pin("NarrativeTail").is_valid() for node in graph.list_all_nodes()):
+        install_generative_result(widget)
+        dirty.add(UI)
+    graph = G.get_graph_editor_by_name(customer_asset, "PlayCustomerReaction")
+    if not any(node.find_input_pin("Fallback").is_valid() for node in graph.list_all_nodes()):
+        install_generative_animation(customer_asset)
+        dirty.add(CUSTOMER)
     status = title_notice_widget(title)
     if str(status.get_text()) != NOTICE:
         add_title_notice(title, status)
@@ -262,20 +387,23 @@ def main(result):
     titles = {key: record["title"] for key, record in data["records"].items()}
     defaults = unreal.get_default_object(widget.generated_class())
     copy = {key: body for key, body in dict(defaults.get_editor_property("RecordAwareReactions")).items()
-            if not key.endswith("|ACTION_FIRST")}
+            if not key.endswith(("|ACTION_FIRST", "|NARRATIVE_TAIL"))}
     copy.update({key + "|ACTION_FIRST": body for key, body in alternates.items()})
+    copy.update(tails)
     if sync_default(flow, "NpcRecordTitles", titles):
         dirty.add(FLOW)
     if sync_default(widget, "RecordAwareReactions", copy):
         dirty.add(UI)
-    for path, asset in ((UI, widget), (TITLE, title), (FLOW, flow)):
+    for path, asset in ((UI, widget), (TITLE, title), (FLOW, flow), (CUSTOMER, customer_asset)):
         if path not in dirty:
             continue
         assert unreal.EditorAssetLibrary.save_loaded_asset(asset, False), asset.get_path_name()
         result["saved"].append(asset.get_path_name())
-    output = ROOT / "Scripts/LLM/catalog.json"
-    output.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    exported = existing | data
+    if exported != existing:
+        output.write_text(json.dumps(exported, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     result["catalogue"] = dict(records=len(data["records"]), visits=len(data["visits"]), decisions=192)
+    result["montage_actions"] = data["generative_actions"]
 
 
 result = {"complete": False, "pass": False, "saved": []}

@@ -1,4 +1,34 @@
 {
+  "generative_actions": {
+    "A": {"BEST": "Happy", "GOOD": "Nod", "POOR": "Dissatisfied"},
+    "B": {"BEST": "FistPump", "GOOD": "Happy", "POOR": "HeadShake"},
+    "C": {"BEST": "Thankful", "GOOD": "Nod", "POOR": "HeadShake"},
+    "D": {"BEST": "Happy", "GOOD": "Nod", "POOR": "Dissatisfied"},
+    "E": {"BEST": "Happy", "GOOD": "Nod", "POOR": "Dissatisfied"},
+    "F": {"BEST": "Happy", "GOOD": "Nod", "POOR": "Dissatisfied"},
+    "G": {"BEST": "Happy", "GOOD": "Nod", "POOR": "Dissatisfied"},
+    "H": {"BEST": "Happy", "GOOD": "Nod", "POOR": "Dissatisfied"},
+    "I": {"BEST": "Happy", "GOOD": "Nod", "POOR": "Dissatisfied"},
+    "J": {"BEST": "Happy", "GOOD": "Nod", "POOR": "Dissatisfied"}
+  },
+  "generative_situations": {
+    "A_Visit1": "요즘 젊은 사람들 이야기를 듣고 생각이 많아져 잠깐 쉬러 왔다.",
+    "A_Visit2": "가까운 젊은 사람과 말이 어긋났다. 다음에는 무슨 말부터 할지 생각 중이다.",
+    "A_Visit3": "아는 사람과 다시 이야기할 약속을 앞두고 잠시 마음을 가라앉히려 한다.",
+    "B_V1": "짧은 영상 의뢰가 겹쳤고 첫 개인 영상의 시작 장면도 고르지 못했다.",
+    "B_V2": "첫 개인 영상을 공개했다. 들어온 의견이 갈려 무엇을 고칠지 고민 중이다.",
+    "B_V3": "의견을 계속 받고 있다. 이번에는 자신이 고른 한 부분에 집중하려 한다.",
+    "C_V1": "새 동네 공유공방에서 첫 목공 수업을 맡아 의자와 자리를 준비하고 있다.",
+    "C_V2": "큰 수업보다 두세 분을 작은 탁자에 초대할 생각을 하니 긴장이 풀린다.",
+    "D_V1": "시설관리 야간 근무에서 주간으로 옮겼다. 퇴근 뒤 새로 생긴 시간에 잠깐 쉬려 한다.",
+    "D_V2": "새 일정을 채우기보다 퇴근 뒤 몇 곡 들을 시간을 남겨 두려 한다.",
+    "E_V1": "카페 교대 후 친구를 기다린다. 여분 연필 한 자루를 계산대에 두었다.",
+    "F_V1": "비 오는 날 수업이 끝났다. 우산 없이 다음 버스를 기다리며 잠깐 들렀다.",
+    "G_V1": "수리 외근을 마친 뒤 멀리 사는 친구에게 보낼 엽서를 쓰려 한다.",
+    "H_V1": "신문 낱말퍼즐이 한 칸 남았다. 계산대의 연필을 빌리고 잠시 음악을 듣고 싶다.",
+    "I_V1": "수영을 마치고 돌아가는 길에 조용히 한 장 듣고 가려 한다.",
+    "J_V1": "장을 일찍 마쳐 저녁을 앞두고 잠깐 앉아 음악을 듣고 가려 한다."
+  },
   "records": {
     "RS001": {
       "title": "비 갠 오후",
