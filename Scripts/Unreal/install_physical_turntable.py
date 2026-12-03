@@ -27,7 +27,7 @@ BT = L.get_basic_type_by_name('bool')
 PARTS = (
     ('Lid', (0, -20, 35), '덮개를 누르세요.', 'OpenLid'),
     ('Base', (-6, 0, 31), '플래터에 음반을 올리세요.', 'PlaceRecord'),
-    ('RPMKnob', (34, -27, 34), '속도 노브를 좌우로 끄세요.  33 · 45 · 78', 'BeginRPMGrab'),
+    ('RPMKnob', (34, -27, 34), '속도 노브를 좌우로 끄세요.', 'BeginRPMGrab'),
     ('Tonearm', (28, -5, 28), '톤암을 누르세요.', 'MoveTonearm'),
     ('PlaySwitch', (33, 24, 26), '재생 버튼을 누르세요.', 'PressPhysicalPlay'),
 )
@@ -104,16 +104,17 @@ def make_components(bp):
             mark.set_world_size(1.9)
             mark.set_text_render_color(unreal.Color(240, 224, 187, 255))
 
-    # An already authored table can receive the dial without rebuilding its event graph.
+    # A side view keeps the operator's silhouette clear of the platter and dial.
+    camera = objects.get('PhysicalCamera') or component('PhysicalCamera', unreal.CameraComponent, (0, 0, 0))
+    location = unreal.Vector(150, -103, 102)
+    camera.set_editor_property('relative_location', location)
+    camera.set_editor_property('relative_rotation', unreal.MathLibrary.find_look_at_rotation(location, unreal.Vector(0, -35, 20)))
+    camera.set_editor_property('field_of_view', 60.0)
     if 'RPMKnob' in objects:
         objects['RPMKnob'].set_material(0, unreal.load_asset(art + 'Exterior/Materials/MI_Ext_DarkMetal'))
         objects['PlaySwitch'].set_material(0, unreal.load_asset(art + 'ListeningBar/Materials/M_Shop_Brass'))
         return objects
 
-    camera = component('PhysicalCamera', unreal.CameraComponent, (0, -100, 119))
-    aim = unreal.MathLibrary.find_look_at_rotation(unreal.Vector(0, -100, 119), unreal.Vector(0, 0, 25))
-    camera.set_editor_property('relative_rotation', aim)
-    camera.set_editor_property('field_of_view', 62.0)
     rpm_camera = component('RPMCloseupCamera', unreal.CameraComponent, (16, -59, 76))
     aim = unreal.MathLibrary.find_look_at_rotation(unreal.Vector(16, -59, 76), unreal.Vector(33, -25, 24))
     rpm_camera.set_editor_property('relative_rotation', aim)
@@ -195,17 +196,6 @@ def show_blocked_approach(graph, end):
     text(graph, end, '조작 위치에 닿지 않습니다.  Esc로 닫고 앞에서 다시 시도하세요.')
 
 
-def owner_head(graph, end, hidden):
-    character = pin(call(graph, GS + 'GetPlayerCharacter'), 'ReturnValue', True)
-    end, _ = valid(graph, character, end)
-    mesh = field(graph, character, 'Mesh', '/Script/Engine.Character')
-    method = 'HideBoneByName' if hidden else 'UnHideBoneByName'
-    args = {'BoneName': 'Head'}
-    if hidden:
-        args['PhysBodyOption'] = 'PBO_None'
-    return invoke(graph, end, '/Script/Engine.SkinnedMeshComponent.' + method, self=mesh, **args)[0]
-
-
 def when_gesture_done(graph, end):
     return check(graph, end, calc(graph, 'LessEqual_DoubleDouble',
                                   A=get(graph, 'OwnerMontageRemaining'), B=.001))
@@ -214,7 +204,6 @@ def when_gesture_done(graph, end):
 def build_part_controls(bp):
     g = fn(bp, 'SetPhysicalStep')
     end = when_gesture_done(g, assert_owner(g, g.find_graph_entry_pin()))
-    end = owner_head(g, end, True)
     step = get(g, 'TurntableStep')
     end = assign(g, end, 'ShownPhysicalStep', step)
     end = set_marker(g, end, False)
@@ -303,8 +292,6 @@ def build_graphs(bp, components):
     end = camera(g, set_marker(g, end, False), False)
     for part, *_ in PARTS:
         end = set_collision(g, end, part, False)
-
-    owner_head(g, end, False)
 
     build_part_controls(bp)
 
@@ -431,12 +418,10 @@ try:
         build_part_controls(bp)
         build_session_start(bp, L.get_object_reference_type(unreal.load_class(None, PANEL)))
         graph = G.get_graph_editor_by_name(bp, 'EndPhysicalSession')
-        if not any('unhidebonebyname' in str(n.get_node_title()).replace(' ', '').lower()
-                   for n in graph.list_all_nodes()):
-            endpoint, = [n.find_then_pin() for n in graph.list_all_nodes() if n.find_then_pin().is_valid()
-                         and 'SetCollisionEnabled' == str(n.get_node_title()).replace(' ', '') and not n.find_then_pin().list_connected_pins()]
-            owner_head(graph, endpoint, False)
-            layout(graph)
+        for node in graph.list_all_nodes():
+            if str(node.get_node_title()).replace(' ', '').lower() == 'unhidebonebyname':
+                assert not node.find_then_pin().list_connected_pins()
+                graph.remove_nodes([node])
         release = G.get_graph_editor_by_name(bp, 'ReleasePhysicalRPM')
         if not any('SetPhysicalHint' in str(n.get_node_title()).replace(' ', '') for n in release.list_all_nodes()):
             for rpm in (33, 45, 78):

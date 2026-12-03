@@ -30,6 +30,28 @@ def mouse_key():
     return key
 
 
+def owner_frame(pc, in_motion=False):
+    pawn = unreal.GameplayStatics.get_player_pawn(pc, 0)
+    mesh = pawn.get_component_by_class(unreal.SkeletalMeshComponent)
+    assert not pawn.get_editor_property('hidden') and mesh.is_visible()
+    assert not mesh.get_editor_property('hidden_in_game')
+    width, height = pc.get_viewport_size()
+    pixels = {}
+    for bone in ('Head', 'Neck', 'LeftHand', 'RightHand'):
+        assert mesh.get_bone_index(bone) >= 0 and not mesh.is_bone_hidden_by_name(bone), bone
+        point = pc.project_world_location_to_screen(mesh.get_socket_location(bone), False)
+        if point is None and not in_motion and bone.endswith('Hand'):
+            pixels[bone] = None
+            continue
+        assert point is not None, bone
+        if isinstance(point, tuple):
+            point = next(value for value in point if isinstance(value, unreal.Vector2D))
+        if in_motion or not bone.endswith('Hand'):
+            assert 0 < point.x < width and 0 < point.y < height, (bone, point, width, height)
+        pixels[bone] = [round(point.x, 1), round(point.y, 1)]
+    return pixels
+
+
 def component_hit(pc, component, local):
     transform = component.get_world_transform()
     for dx, dy in [(0, 0), (2, 0), (-2, 0), (0, 2), (0, -2), (5, 0), (-5, 0),
@@ -41,6 +63,9 @@ def component_hit(pc, component, local):
         if isinstance(projected, tuple):
             projected = next(value for value in projected if isinstance(value, unreal.Vector2D))
         pixel = (round(projected.x), round(projected.y))
+        width, height = pc.get_viewport_size()
+        if not (0 <= pixel[0] < width and 0 <= pixel[1] < height):
+            continue
         pc.set_mouse_location(*pixel)
         result = pc.get_hit_result_under_cursor_by_channel(VISIBILITY, True)
         if isinstance(result, tuple):
@@ -70,6 +95,7 @@ def use_physical_part(world, pc, table, index, rpm=33, capture=None):
                 yield
 
     yield from stable_prompt()
+    prompt_pose = owner_frame(pc)
     pixel = component_hit(pc, part, target)
     key = mouse_key()
     if index == 0:
@@ -83,6 +109,7 @@ def use_physical_part(world, pc, table, index, rpm=33, capture=None):
         yield from stable_prompt()
         pixel = component_hit(pc, part, target)
     input_at = time.perf_counter()
+    press_pose = owner_frame(pc)
     part.get_editor_property('on_clicked').broadcast(part, key)
     if name == 'RPMKnob':
         assert table.get_editor_property('RPMGrabbed')
@@ -93,6 +120,11 @@ def use_physical_part(world, pc, table, index, rpm=33, capture=None):
         assert table.get_editor_property('PhysicalCamera').is_active()
         assert abs(part.get_editor_property('relative_rotation').yaw - {33:-70,45:0,78:70}[rpm]) < .5
     next_step = index + 1
+    if table.get_editor_property('PhysicalSession'):
+        yield
+        action_pose = owner_frame(pc, in_motion=True) if table.get_editor_property('PhysicalSession') else None
+    else:
+        action_pose = None
     def snapshot():
         result = {attribute: table.get_editor_property(attribute)
                   for attribute in ('PhysicalSession', 'HasRecord', 'OwnerContactReady',
@@ -118,6 +150,7 @@ def use_physical_part(world, pc, table, index, rpm=33, capture=None):
     if index < len(PARTS) - 1:
         yield from wait_for(lambda: table.get_editor_property('ShownPhysicalStep') == next_step, name)
     return {'part': name, 'pixel': list(pixel), 'next_step': next_step,
+            'owner_prompt_pixels': prompt_pose, 'owner_press_pixels': press_pose, 'owner_action_pixels': action_pose,
             'input_to_advance_seconds': state_advanced - input_at,
             'input_to_next_hint_seconds': time.perf_counter() - input_at}
 
@@ -130,7 +163,6 @@ def play_physical(world, pc, table, panel, rpm=33, capture=None):
     assert pc.get_editor_property('enable_click_events')
     mesh = unreal.GameplayStatics.get_player_pawn(world, 0).get_component_by_class(unreal.SkeletalMeshComponent)
     yield from wait_for(lambda: table.get_editor_property('ShownPhysicalStep') >= 0, 'First mesh prompt')
-    assert mesh.get_bone_index('Head') >= 0 and mesh.is_bone_hidden_by_name('Head')
     steps = []
     for index in range(len(PARTS)):
         steps.append((yield from use_physical_part(world, pc, table, index, rpm, capture)))
