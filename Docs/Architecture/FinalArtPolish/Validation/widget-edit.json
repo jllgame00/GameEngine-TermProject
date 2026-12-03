@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "pass": true,
+  "widgets": {
+    "Dialogue/WBP_Dialogue": {
+      "graph_sha256": "6c7550555f2deaabebd3bb02357e104a18aac6f369715b49fb4c79ac0b986e89",
+      "preserved_widgets": 9
+    },
+    "Result/WBP_Result_IntegrationFallback": {
+      "graph_sha256": "2fc5b04323fc6dca809642b088a8b19f8c4af84ae751d2123fb880cbb50d29c8",
+      "preserved_widgets": 15
+    }
+  }
+}

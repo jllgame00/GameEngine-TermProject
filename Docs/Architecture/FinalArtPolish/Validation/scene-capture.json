@@ -1,0 +1,794 @@
+{
+  "Morning-center-diagonal": {
+    "camera": {
+      "png": "Morning-center-diagonal.png",
+      "eye": [
+        304.0,
+        -396.0,
+        177.0
+      ],
+      "rotation": [
+        -3.1396477512619736,
+        126.70872850830891,
+        5.375829879898043e-08
+      ],
+      "target": [
+        -121,
+        174,
+        138
+      ],
+      "fov": 78.0,
+      "visible_lighting": [
+        "Morning"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Morning-center-diagonal.jpg",
+      "sha256": "9267b9fb0f59f6781718f87eab2397831139b23485871fdb5214ad5d80a6908e"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Morning-center-diagonal.png",
+      "source_sha256": "76b38c0e8c77a8fd212fcfd0c7857b03572d5318f21e7b5fed0c29b4309f0545",
+      "jpg_sha256": "215b4a1028651dfd1ec0e7a484acceaa8ffee7f10c55ae604c32200e3f1ed647"
+    }
+  },
+  "Morning-counter-turntable": {
+    "camera": {
+      "png": "Morning-counter-turntable.png",
+      "eye": [
+        -221.0,
+        87.0,
+        178.0
+      ],
+      "rotation": [
+        -7.946442124260041,
+        44.629158709171925,
+        4.779403162821527e-08
+      ],
+      "target": [
+        90,
+        394,
+        117
+      ],
+      "fov": 67.0,
+      "visible_lighting": [
+        "Morning"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Morning-counter-turntable.jpg",
+      "sha256": "af8aa204bd6c4844da538a5042f4d5a60d604737461fc11c403d1228cf4cb6fa"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Morning-counter-turntable.png",
+      "source_sha256": "f46c21e2786958bc246527044640323180620d1f048c9c1b25990d4e001b7872",
+      "jpg_sha256": "f076987dc016a1328bab631791e33e505e4aee14796b1eb0a2f709a32f38061c"
+    }
+  },
+  "Morning-reading-nook": {
+    "camera": {
+      "png": "Morning-reading-nook.png",
+      "eye": [
+        108.0,
+        -83.0,
+        146.0
+      ],
+      "rotation": [
+        -10.351359101360284,
+        -37.24478289265948,
+        -5.184097067892488e-08
+      ],
+      "target": [
+        400,
+        -305,
+        79
+      ],
+      "fov": 60.0,
+      "visible_lighting": [
+        "Morning"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Details/Morning-reading-nook.jpg",
+      "sha256": "2c141850ad31caf2e0ddf3fed1e11357af92627be9e5b07780223c992a534a20"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Morning-reading-nook.png",
+      "source_sha256": "73db49638ede27b7913601d789b032e93ab42fe25e168e19b0d3549c3f580254",
+      "jpg_sha256": "db804717ef2585338967a99ca69f8dfc23fed8d68e92ddb0454f8dfdd000808b"
+    }
+  },
+  "Morning-street-wide": {
+    "camera": {
+      "png": "Morning-street-wide.png",
+      "eye": [
+        196.0,
+        -1655.0,
+        199.0
+      ],
+      "rotation": [
+        0.6916400159642778,
+        101.29949798506021,
+        -9.472216682595091e-09
+      ],
+      "target": [
+        -15,
+        -599,
+        212
+      ],
+      "fov": 74.0,
+      "visible_lighting": [
+        "Morning"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Morning-street-wide.jpg",
+      "sha256": "0259e76547d69034041255512958f42a6cdfe35fc2a24091abdfb4701a99475d"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Morning-street-wide.png",
+      "source_sha256": "aa7c59ab2ad79889b35947e630218ea9888100ad07ef217d11ecf36359222daa",
+      "jpg_sha256": "443f1cfec85d1a2b507f57645f5a8984c34fe486c4c54aeb221f0b5094527396"
+    }
+  },
+  "Morning-street-frontage": {
+    "camera": {
+      "png": "Morning-street-frontage.png",
+      "eye": [
+        190.0,
+        -1125.0,
+        180.0
+      ],
+      "rotation": [
+        -2.9500477331930024,
+        110.81821209817723,
+        4.417979491768515e-08
+      ],
+      "target": [
+        -10,
+        -599,
+        151
+      ],
+      "fov": 72.0,
+      "visible_lighting": [
+        "Morning"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Morning-street-frontage.jpg",
+      "sha256": "b405e16fa214d3c76cbf197921326fe470391ac6a903074f3dc9b925d762a63e"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Morning-street-frontage.png",
+      "source_sha256": "f2a6577383a0018d6cc77a401a6feecd6a6f27c630133030cd4e50f7029f9784",
+      "jpg_sha256": "408cabff8f7fafb1fd1dbee5092350c9ff6c4e53b0363701ca1ca8f07197fe44"
+    }
+  },
+  "Morning-entrance-inward": {
+    "camera": {
+      "png": "Morning-entrance-inward.png",
+      "eye": [
+        -20.0,
+        -519.0,
+        163.0
+      ],
+      "rotation": [
+        -1.4049272861748254,
+        87.558635274808,
+        1.6629711746716868e-08
+      ],
+      "target": [
+        13,
+        255,
+        144
+      ],
+      "fov": 78.0,
+      "visible_lighting": [
+        "Morning"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Morning-entrance-inward.jpg",
+      "sha256": "a9da11e011b1a12be38f13b335bba37a79cabc9f52cf3f2a46fc2a4bb28fdeb0"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Morning-entrance-inward.png",
+      "source_sha256": "4a58d56e35c20ce812f7bd447de87ea549f0f6fd4e6df55b0da6e6d80c32512b",
+      "jpg_sha256": "3bd4d61de1afc4144d9833ece109f12dad47788593fbf687276c91102f3ce3a3"
+    }
+  },
+  "Rain-center-diagonal": {
+    "camera": {
+      "png": "Rain-center-diagonal.png",
+      "eye": [
+        304.0,
+        -396.0,
+        177.0
+      ],
+      "rotation": [
+        -3.1396477512619736,
+        126.70872850830891,
+        5.375829879898043e-08
+      ],
+      "target": [
+        -121,
+        174,
+        138
+      ],
+      "fov": 78.0,
+      "visible_lighting": [
+        "Rain"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Rain-center-diagonal.jpg",
+      "sha256": "b66d83d8b26cc3c48f39d2578804766d5dd7b686fc56a08ccc3fc8a4ea6720fb"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Rain-center-diagonal.png",
+      "source_sha256": "ec6520d60d5a4b04565d2a177148b49aeca80702adc342c1176919c60358160a",
+      "jpg_sha256": "aed1928eba8e8190a8ab80b4798cbfe3b3f033c885d54f191ebd5aec5308fee3"
+    }
+  },
+  "Rain-counter-turntable": {
+    "camera": {
+      "png": "Rain-counter-turntable.png",
+      "eye": [
+        -221.0,
+        87.0,
+        178.0
+      ],
+      "rotation": [
+        -7.946442124260041,
+        44.629158709171925,
+        4.779403162821527e-08
+      ],
+      "target": [
+        90,
+        394,
+        117
+      ],
+      "fov": 67.0,
+      "visible_lighting": [
+        "Rain"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Rain-counter-turntable.jpg",
+      "sha256": "33adbc1ca533fba520bf372c2f60a3e6b27d5854f1d47318c5978191e6579a5b"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Rain-counter-turntable.png",
+      "source_sha256": "639a64fa0e5ef2307e16292179457888b62fc8a7cd394a7c329f03167007d946",
+      "jpg_sha256": "e1a16f96b964dc5433718988ea2b43ea1d430b9cb4ea7b3130a03b16a8a8b7fd"
+    }
+  },
+  "Rain-reading-nook": {
+    "camera": {
+      "png": "Rain-reading-nook.png",
+      "eye": [
+        108.0,
+        -83.0,
+        146.0
+      ],
+      "rotation": [
+        -10.351359101360284,
+        -37.24478289265948,
+        -5.184097067892488e-08
+      ],
+      "target": [
+        400,
+        -305,
+        79
+      ],
+      "fov": 60.0,
+      "visible_lighting": [
+        "Rain"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Details/Rain-reading-nook.jpg",
+      "sha256": "a8ad10934c87f8238b2afd00403dfc836182af49c2784109ad1b6cab5ca6d301"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Rain-reading-nook.png",
+      "source_sha256": "f4835fd3ec78e4be07981564055a47aa4e851aed65ea264a9c01e85b08394c55",
+      "jpg_sha256": "0ff6b9c511262510aaf11df363085fe13075e133e92c9e925dd2e2a9c41ae997"
+    }
+  },
+  "Rain-street-wide": {
+    "camera": {
+      "png": "Rain-street-wide.png",
+      "eye": [
+        196.0,
+        -1655.0,
+        199.0
+      ],
+      "rotation": [
+        0.6916400159642778,
+        101.29949798506021,
+        -9.472216682595091e-09
+      ],
+      "target": [
+        -15,
+        -599,
+        212
+      ],
+      "fov": 74.0,
+      "visible_lighting": [
+        "Rain"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Rain-street-wide.jpg",
+      "sha256": "d18d1913410741ddafb8dd869e8770d6ec38e78db6b1273739490ba70597159f"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Rain-street-wide.png",
+      "source_sha256": "985d369938b7bf056db7459b681dea7d14067c3756ac74575eaa5620c36d8d5a",
+      "jpg_sha256": "d0ffce60b6ef26651301a78714a159ea9d8efa30221a057ab952b8306357823e"
+    }
+  },
+  "Rain-street-frontage": {
+    "camera": {
+      "png": "Rain-street-frontage.png",
+      "eye": [
+        190.0,
+        -1125.0,
+        180.0
+      ],
+      "rotation": [
+        -2.9500477331930024,
+        110.81821209817723,
+        4.417979491768515e-08
+      ],
+      "target": [
+        -10,
+        -599,
+        151
+      ],
+      "fov": 72.0,
+      "visible_lighting": [
+        "Rain"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Rain-street-frontage.jpg",
+      "sha256": "eef37cb12a49fcf5ff1ed1a87ee0e72d71736d46cf9634ed76a71003725ecf4d"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Rain-street-frontage.png",
+      "source_sha256": "45f34200b79b0e77530ab68849a4dec1571b1c70555d223dc22387e65e60433f",
+      "jpg_sha256": "fbab3c8ed8ebee8bf0042c9c3635fb9165f3598220e0720aab2a8482a6078e01"
+    }
+  },
+  "Rain-entrance-inward": {
+    "camera": {
+      "png": "Rain-entrance-inward.png",
+      "eye": [
+        -20.0,
+        -519.0,
+        163.0
+      ],
+      "rotation": [
+        -1.4049272861748254,
+        87.558635274808,
+        1.6629711746716868e-08
+      ],
+      "target": [
+        13,
+        255,
+        144
+      ],
+      "fov": 78.0,
+      "visible_lighting": [
+        "Rain"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Rain-entrance-inward.jpg",
+      "sha256": "3fe81ab803b0e6f8d966d6d50b0f3b32e26690f24f8c80a77484296f8d57994a"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Rain-entrance-inward.png",
+      "source_sha256": "8b13f7c76d4ab4ab3f53c81d497cab527675e931b140923fc63ec8670cf855d2",
+      "jpg_sha256": "15c3165aebae2576dce7b645b55bb2a10ed32c704dd8029c0e201bff10acedf0"
+    }
+  },
+  "Sunset-center-diagonal": {
+    "camera": {
+      "png": "Sunset-center-diagonal.png",
+      "eye": [
+        304.0,
+        -396.0,
+        177.0
+      ],
+      "rotation": [
+        -3.1396477512619736,
+        126.70872850830891,
+        5.375829879898043e-08
+      ],
+      "target": [
+        -121,
+        174,
+        138
+      ],
+      "fov": 78.0,
+      "visible_lighting": [
+        "Sunset"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Sunset-center-diagonal.jpg",
+      "sha256": "13f65d6200f784d0c439a87f399bd43713e63c2e915e1856663b04520eae36ab"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Sunset-center-diagonal.png",
+      "source_sha256": "dcce9652f556e2ed6e16030e32a539ec0b9e7b3114cb1e15331cfc6ad188e729",
+      "jpg_sha256": "c4c8a4d628edeaf0ffa853527a02e41dbaa97bb525ebe8d0af52bc4a1ca95434"
+    }
+  },
+  "Sunset-counter-turntable": {
+    "camera": {
+      "png": "Sunset-counter-turntable.png",
+      "eye": [
+        -221.0,
+        87.0,
+        178.0
+      ],
+      "rotation": [
+        -7.946442124260041,
+        44.629158709171925,
+        4.779403162821527e-08
+      ],
+      "target": [
+        90,
+        394,
+        117
+      ],
+      "fov": 67.0,
+      "visible_lighting": [
+        "Sunset"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Sunset-counter-turntable.jpg",
+      "sha256": "b1359bd32bbcfe3197560f7f20e1ec21e9c6e93b3072486b1803dfd1672e70b6"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Sunset-counter-turntable.png",
+      "source_sha256": "c622b297d1695617f8058707a41ebf4738130a2e3978d215a88109a2dcc7fdb9",
+      "jpg_sha256": "14deb43d569952342ee9e343bcf2a4d3867054265a88962c7b9eddd7a3fb571c"
+    }
+  },
+  "Sunset-reading-nook": {
+    "camera": {
+      "png": "Sunset-reading-nook.png",
+      "eye": [
+        108.0,
+        -83.0,
+        146.0
+      ],
+      "rotation": [
+        -10.351359101360284,
+        -37.24478289265948,
+        -5.184097067892488e-08
+      ],
+      "target": [
+        400,
+        -305,
+        79
+      ],
+      "fov": 60.0,
+      "visible_lighting": [
+        "Sunset"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Details/Sunset-reading-nook.jpg",
+      "sha256": "ff601355b528f69862762018bb135792c720dfcb337174ceeedbe0176fd7e684"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Sunset-reading-nook.png",
+      "source_sha256": "29280750a971585183711be2eebba8dcd4d0deb6f0d43f732cce1fa9e55f59f9",
+      "jpg_sha256": "ebdeabe39d63aeb333e5f8cea0a4d52698ec0f28eb61cd2b53a705c9e6d721bd"
+    }
+  },
+  "Sunset-street-wide": {
+    "camera": {
+      "png": "Sunset-street-wide.png",
+      "eye": [
+        196.0,
+        -1655.0,
+        199.0
+      ],
+      "rotation": [
+        0.6916400159642778,
+        101.29949798506021,
+        -9.472216682595091e-09
+      ],
+      "target": [
+        -15,
+        -599,
+        212
+      ],
+      "fov": 74.0,
+      "visible_lighting": [
+        "Sunset"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Sunset-street-wide.jpg",
+      "sha256": "31ffa78f5ba1b7c3c12eaaa0e437137f5bfcfc5eff8ef72535bce06cbbeee4f6"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Sunset-street-wide.png",
+      "source_sha256": "d054912202a35ff83d38a825378c5add24ec6e9ca984d2a95a29c74a5d4b6dba",
+      "jpg_sha256": "67ff3ae553651eaeea4775f75f8dbcd0f70d627f039f6412780d70d9fb62286b"
+    }
+  },
+  "Sunset-street-frontage": {
+    "camera": {
+      "png": "Sunset-street-frontage.png",
+      "eye": [
+        190.0,
+        -1125.0,
+        180.0
+      ],
+      "rotation": [
+        -2.9500477331930024,
+        110.81821209817723,
+        4.417979491768515e-08
+      ],
+      "target": [
+        -10,
+        -599,
+        151
+      ],
+      "fov": 72.0,
+      "visible_lighting": [
+        "Sunset"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Sunset-street-frontage.jpg",
+      "sha256": "4bb71cff6957a08e0a937c4c22f8c0dc9628f770ae4cecf9aed03034ec0511da"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Sunset-street-frontage.png",
+      "source_sha256": "9e039e73b8b8eea3b5cdb522fa54ffef733e5b3c27fa61ad63e78e350047bf64",
+      "jpg_sha256": "45599c15f0e557cdcc696ac7eb99b3a8b580de185ad6ae7c86520cb47deeb52c"
+    }
+  },
+  "Sunset-entrance-inward": {
+    "camera": {
+      "png": "Sunset-entrance-inward.png",
+      "eye": [
+        -20.0,
+        -519.0,
+        163.0
+      ],
+      "rotation": [
+        -1.4049272861748254,
+        87.558635274808,
+        1.6629711746716868e-08
+      ],
+      "target": [
+        13,
+        255,
+        144
+      ],
+      "fov": 78.0,
+      "visible_lighting": [
+        "Sunset"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Sunset-entrance-inward.jpg",
+      "sha256": "372c09b7dd963860292eaddbd7cf57ae79f8688aadc72efe2d8ca7ab783e1b8c"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Sunset-entrance-inward.png",
+      "source_sha256": "2275c9c8d7294abb7a78b056a90fe7b3cb2f3c34953e9b6a3a61f8eacac8ce33",
+      "jpg_sha256": "2e3e56ee7a374a8983c8329e8d5b858a8c4193eff5ad112cd6099f146137cd2a"
+    }
+  },
+  "Closing-center-diagonal": {
+    "camera": {
+      "png": "Closing-center-diagonal.png",
+      "eye": [
+        304.0,
+        -396.0,
+        177.0
+      ],
+      "rotation": [
+        -3.1396477512619736,
+        126.70872850830891,
+        5.375829879898043e-08
+      ],
+      "target": [
+        -121,
+        174,
+        138
+      ],
+      "fov": 78.0,
+      "visible_lighting": [
+        "Closing"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Closing-center-diagonal.jpg",
+      "sha256": "b4956e5db09b6274f73b13bcb5f499eb0618fdb7c803529ca8e7d74cc81e2714"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Closing-center-diagonal.png",
+      "source_sha256": "77e57ef75c94f5039c89daad68d9bb8e0001aea0b7027745bae43f877e636630",
+      "jpg_sha256": "c434365ac732a8896368031cd9d2dca3727bf129977b79bf24078b053fb41c35"
+    }
+  },
+  "Closing-counter-turntable": {
+    "camera": {
+      "png": "Closing-counter-turntable.png",
+      "eye": [
+        -221.0,
+        87.0,
+        178.0
+      ],
+      "rotation": [
+        -7.946442124260041,
+        44.629158709171925,
+        4.779403162821527e-08
+      ],
+      "target": [
+        90,
+        394,
+        117
+      ],
+      "fov": 67.0,
+      "visible_lighting": [
+        "Closing"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Closing-counter-turntable.jpg",
+      "sha256": "2848c7863c940bd6fa6d4794c1c8419a091aa0e331ebe94093320143cfb6e8aa"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Closing-counter-turntable.png",
+      "source_sha256": "e181d64221dffaaba12944e5a30289966b37eda09c617592486cafb09fe69bc7",
+      "jpg_sha256": "5de2be28c75c5befef5a24632b987a2cbb31b4c3d6a790eedd645e47d633403d"
+    }
+  },
+  "Closing-reading-nook": {
+    "camera": {
+      "png": "Closing-reading-nook.png",
+      "eye": [
+        108.0,
+        -83.0,
+        146.0
+      ],
+      "rotation": [
+        -10.351359101360284,
+        -37.24478289265948,
+        -5.184097067892488e-08
+      ],
+      "target": [
+        400,
+        -305,
+        79
+      ],
+      "fov": 60.0,
+      "visible_lighting": [
+        "Closing"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Details/Closing-reading-nook.jpg",
+      "sha256": "d4df1e0803af5695b144f030fd0cac22074277aa68345c77c5722866436cccf4"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Closing-reading-nook.png",
+      "source_sha256": "2900de9b66863df1bcc865ba3b8f376cc89dac95d325b63ef5c7e5444cbc67d8",
+      "jpg_sha256": "bf7969a651c2bc47159a2aabf5b4c578bb6aab04dcd574c83e4670d5d991dab9"
+    }
+  },
+  "Closing-street-wide": {
+    "camera": {
+      "png": "Closing-street-wide.png",
+      "eye": [
+        196.0,
+        -1655.0,
+        199.0
+      ],
+      "rotation": [
+        0.6916400159642778,
+        101.29949798506021,
+        -9.472216682595091e-09
+      ],
+      "target": [
+        -15,
+        -599,
+        212
+      ],
+      "fov": 74.0,
+      "visible_lighting": [
+        "Closing"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Closing-street-wide.jpg",
+      "sha256": "ffd18f443a25ec4172bb6c1029b39441feead9b82fb9a5f9e012e5d961876531"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Closing-street-wide.png",
+      "source_sha256": "34e9417b55c25ad3d11bf87cfd9c1c6c618a2c810f229876157a97c19f6925be",
+      "jpg_sha256": "f3a87df8d67de063ca4559cd832a949b4b9321e7d12dd3610c6799e52f0eb4fe"
+    }
+  },
+  "Closing-street-frontage": {
+    "camera": {
+      "png": "Closing-street-frontage.png",
+      "eye": [
+        190.0,
+        -1125.0,
+        180.0
+      ],
+      "rotation": [
+        -2.9500477331930024,
+        110.81821209817723,
+        4.417979491768515e-08
+      ],
+      "target": [
+        -10,
+        -599,
+        151
+      ],
+      "fov": 72.0,
+      "visible_lighting": [
+        "Closing"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Closing-street-frontage.jpg",
+      "sha256": "5abf41a175e5f882da535f5f9d2ee2a7235ecc0ec3f70f62fc19a8c83c32ed8f"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Closing-street-frontage.png",
+      "source_sha256": "124b160d25175fa14700f0eea9660908d4e749442ee43772005530592c770a3c",
+      "jpg_sha256": "c8aea5c3232c44ec3847ace9902721c0d7166c6699f8fcd5dad54b26be81cdfd"
+    }
+  },
+  "Closing-entrance-inward": {
+    "camera": {
+      "png": "Closing-entrance-inward.png",
+      "eye": [
+        -20.0,
+        -519.0,
+        163.0
+      ],
+      "rotation": [
+        -1.4049272861748254,
+        87.558635274808,
+        1.6629711746716868e-08
+      ],
+      "target": [
+        13,
+        255,
+        144
+      ],
+      "fov": 78.0,
+      "visible_lighting": [
+        "Closing"
+      ]
+    },
+    "before": {
+      "source": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Closing-entrance-inward.jpg",
+      "sha256": "7f59ae3618d8a8c8851af5a5fe2d27cd58f23ac8feebf45a25a8d0a6b81b6d45"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-frames/Closing-entrance-inward.png",
+      "source_sha256": "2db5ce85cf39f3edf138d7b2c35723f0204875b0fef0cc33819dc50bb1417b32",
+      "jpg_sha256": "f92548ee7cfee6038672711fb6d2f476bdad2c2e7455d7910d20bec66287a618"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "prologue": {
+    "before": {
+      "source": "Saved/Phase8C/VisualWork/Runs/final-route-1080/result-prologue-1.png",
+      "source_sha256": "5541dd89482d6403186c16bc9ac442a8af92ed7894536971385b7ff9c72cdd87",
+      "jpg_sha256": "ced2d0060c8cc51a7557185c17781b7349432e6bfc7c505621431bd2a5562598"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-play/result-prologue-1.png",
+      "source_sha256": "5eb04ac7fb171651d961d99910af71d6f9460ff4d3adffdcb9b3e63812d3471f",
+      "jpg_sha256": "80284f20ff2504942a24b6a6f6582e43f00a95bd27c0d5151dc511d6e7de154f"
+    }
+  },
+  "dialogue": {
+    "before": {
+      "source": "Saved/Phase8C/VisualWork/Runs/final-route-1080/result-A-first-dialogue.png",
+      "source_sha256": "0cd12efe15a37d0f8bb8dde0e00fdb161072ae4755def7dfd4ec87434e8b2ddf",
+      "jpg_sha256": "642e0ed322487ef783bc5eb344ae89d44697f9fb1000fd8242f13ade79493a15"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-play/result-A-first-dialogue.png",
+      "source_sha256": "8ef830b2828fffeb6f29bcd3695544a1f0ea18778de1f4589d72eac48e8af22d",
+      "jpg_sha256": "7e6e849f63cd0cca3d246b2a50640a6cf92267e76f96978355e0a3e3be3ba4af"
+    }
+  },
+  "recommendation": {
+    "before": {
+      "source": "Saved/Phase8C/VisualWork/Runs/final-route-1080/result-A1-reaction.png",
+      "source_sha256": "fffcb662826362dace8fc0e42a2c71d02154e8cd5ee834f19a90f90d26722f9c",
+      "jpg_sha256": "72171e931abcf186cd2c568980e595a605580b1d978f783ada8f8d4992e48101"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-play/result-A1-reaction.png",
+      "source_sha256": "26b0cf50f19e057e52989da4d2d558063ca4a56f65401eab1986c4b67d3c9c35",
+      "jpg_sha256": "18a525463cfe7f2617072360a38c174454beb631e9a17d412b64c01809446cbb"
+    }
+  },
+  "explore": {
+    "before": {
+      "source": "Saved/Phase8C/VisualWork/Runs/final-route-1080/result-explore-A1.png",
+      "source_sha256": "4432b576a0a46b01ebd2a5b002fd83a89e3d714f472a7d47fe199332fb5ac619",
+      "jpg_sha256": "fa80edcf43a17714a26de64f1a46e965ec153bdd3b0f48e9fcfa25e17b3df744"
+    },
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-play/result-explore-A1.png",
+      "source_sha256": "2274687e1a115a0fbbc01dfec092222b7ceac3572f783c746df15c6bbf3dc07c",
+      "jpg_sha256": "85d770ec874616cc2c1d5b09b8a37cfb305cb2da38e7ef8924c1c16f21bec46f"
+    }
+  },
+  "fixture-result-top": {
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-mock-scroll/result-A1-reaction.png",
+      "source_sha256": "2dce088d7e4af04746da2fb007f3ef7cc02e966ec263e36a1a51e98af939a675",
+      "jpg_sha256": "5f00f6ea9f25f5c8c7c3191c8b98b904f96b74e8b75e01d9e7754b312fbb1c39"
+    }
+  },
+  "fixture-result-scrolled": {
+    "after": {
+      "source": "Saved/Phase8D/Runs/release-mock-scroll/result-mock-scroll-end.png",
+      "source_sha256": "5f2253640b14d6b68f4d85ee3e60c1debb2b2a5dd51316e730c7390897d17b58",
+      "jpg_sha256": "553661c8590a66ae797a083bff4478ce5be7cc7c0415842689b43985e6104cc5"
+    }
+  }
+}
