@@ -151,18 +151,55 @@ try {
         Start-Sleep -Milliseconds 250
     }
     if ($Public) {
-        $tunnelLog = Join-Path $homePath 'tunnel.stderr'
-        $tunnel = Start-Process $Cloudflared -ArgumentList @('tunnel','--no-autoupdate','--url',$origin) -WindowStyle Hidden -PassThru `
-            -RedirectStandardOutput (Join-Path $homePath 'tunnel.stdout') -RedirectStandardError $tunnelLog
-        $deadline = [DateTime]::UtcNow.AddSeconds(45)
+        for ($attempt = 1; $attempt -le 3; $attempt++) {
+            $logName = if ($attempt -eq 1) { 'tunnel' } else { "tunnel-attempt-$attempt" }
+            $tunnelLog = Join-Path $homePath "$logName.stderr"
+            $tunnel = Start-Process $Cloudflared -ArgumentList @('tunnel','--no-autoupdate','--url',$origin) -WindowStyle Hidden -PassThru `
+                -RedirectStandardOutput (Join-Path $homePath "$logName.stdout") -RedirectStandardError $tunnelLog
+            $deadline = [DateTime]::UtcNow.AddSeconds(45)
+            do {
+                if (Test-Path -LiteralPath $stopFile) { return }
+                $tunnelText = '' + (Get-Content -LiteralPath $tunnelLog -Raw)
+                $urlMatch = [regex]::Match($tunnelText, 'https://[a-z0-9-]+\.trycloudflare\.com')
+                if ($tunnel.HasExited -or [DateTime]::UtcNow -ge $deadline) { break }
+                if ($urlMatch.Success -and $tunnelText -match 'Registered tunnel connection') { break }
+                Start-Sleep -Milliseconds 500
+            } while ($true)
+            if (-not $urlMatch.Success -and $tunnel.HasExited) {
+                # Read again after exit so a just-written provisioning failure is included.
+                $tunnelText = '' + (Get-Content -LiteralPath $tunnelLog -Raw)
+                if ($tunnelText -match 'quick tunnel provisioning failed with status 429\b') {
+                    if ($attempt -eq 3) { throw "Cloudflare Quick Tunnel provisioning returned HTTP 429 on all 3 attempts. See $logName.stderr." }
+                    Write-Warning "Cloudflare Quick Tunnel provisioning returned HTTP 429. Retrying in $(5 * $attempt) seconds. See $logName.stderr."
+                    for ($tick = 0; $tick -lt (10 * $attempt); $tick++) {
+                        if (Test-Path -LiteralPath $stopFile) { return }
+                        Start-Sleep -Milliseconds 500
+                    }
+                    continue
+                }
+            }
+            if (-not $urlMatch.Success) { throw "Quick Tunnel did not allocate a public URL. See $logName.stderr." }
+            if ($tunnel.HasExited -or $tunnelText -notmatch 'Registered tunnel connection') {
+                throw "Quick Tunnel received a public URL but did not register a running connector. See $logName.stderr."
+            }
+            break
+        }
+        $endpoint = "$($urlMatch.Value)$route"
+        $deadline = [DateTime]::UtcNow.AddSeconds(60)
         do {
-            $urlMatch = [regex]::Match(('' + (Get-Content -LiteralPath $tunnelLog -Raw)), 'https://[a-z0-9-]+\.trycloudflare\.com')
-            if ($urlMatch.Success -and (Probe "$($urlMatch.Value)$route") -eq 401) { break }
             if (Test-Path -LiteralPath $stopFile) { return }
-            if ($tunnel.HasExited -or [DateTime]::UtcNow -ge $deadline) { throw 'Quick Tunnel did not return 401 over verified HTTPS. See tunnel.stderr.' }
+            if ($backend.HasExited -or $proxy.HasExited -or $tunnel.HasExited) {
+                throw "A deployment process exited during the public HTTPS check. See backend.stderr and $logName.stderr."
+            }
+            $check = & $python -B (Join-Path $PSScriptRoot 'playtest-metrics.py') --probe-detail $endpoint | ConvertFrom-Json
+            if ($LASTEXITCODE -ne 0 -or -not $check) { throw 'Public HTTPS probe failed to run.' }
+            if ($check.tls -and $check.status -eq 401 -and $check.invite_required) { break }
+            if ($check.stage -in @('certificate','tls') -or
+                $check.status -notin @(0,502,503,504,530) -or [DateTime]::UtcNow -ge $deadline) {
+                throw "Public HTTPS probe failed (stage: $($check.stage), status: $($check.status), TLS: $($check.tls)). Expected verified HTTP 401 invite_required. See $logName.stderr."
+            }
             Start-Sleep -Milliseconds 500
         } while ($true)
-        $endpoint = "$($urlMatch.Value)$route"
         [IO.File]::WriteAllText($endpointFile, "$endpoint`r`n")
     } else { $endpoint = "$origin$route" }
     "Endpoint: $endpoint"

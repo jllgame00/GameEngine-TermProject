@@ -5,7 +5,9 @@ from http.client import HTTPSConnection, HTTPException
 from urllib.parse import urlsplit
 from pathlib import Path
 import re
+import socket
 import sqlite3
+import ssl
 import sys
 from contextlib import closing
 
@@ -50,14 +52,39 @@ def main(directory, client_logs):
     print(json.dumps(report, indent=2))
 
 
+def probe(target):
+    url = urlsplit(target)
+    result = {'stage': 'connect', 'status': 0, 'tls': None, 'invite_required': False}
+    try:
+        with closing(HTTPSConnection(url.hostname, port=url.port, timeout=5,
+                                     context=ssl.create_default_context())) as connection:
+            connection.connect()
+            result.update(stage='http', tls=connection.sock.version())
+            connection.request('POST', url.path, headers={'Content-Type': 'application/json'}, body=b'')
+            response = connection.getresponse()
+            result['status'] = response.status
+            if response.status == 401 and not response.getheader('Location'):
+                try:
+                    body = json.loads(response.read(1024))
+                    result['invite_required'] = isinstance(body, dict) and body.get('error') == 'invite_required'
+                except ValueError:
+                    pass
+    except socket.gaierror:
+        result['stage'] = 'dns'
+    except ssl.SSLCertVerificationError:
+        result['stage'] = 'certificate'
+    except ssl.SSLError:
+        result['stage'] = 'tls'
+    except TimeoutError:
+        result['stage'] += ' timeout'
+    except (OSError, HTTPException):
+        result['stage'] += ' error'
+    return result
+
+
 if __name__ == '__main__':
-    if sys.argv[1] == '--probe':
-        url = urlsplit(sys.argv[2])
-        try:
-            with closing(HTTPSConnection(url.hostname, timeout=5)) as connection:
-                connection.request('POST', url.path, headers={'Content-Type': 'application/json'}, body=b'')
-                print(connection.getresponse().status)
-        except (OSError, HTTPException):
-            print(0)
+    if sys.argv[1] in ('--probe', '--probe-detail'):
+        result = probe(sys.argv[2])
+        print(json.dumps(result) if sys.argv[1] == '--probe-detail' else result['status'])
     else:
         main(Path(sys.argv[1]).resolve(), sys.argv[2:])
