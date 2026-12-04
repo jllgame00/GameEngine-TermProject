@@ -104,12 +104,12 @@ def make_components(bp):
             mark.set_world_size(1.9)
             mark.set_text_render_color(unreal.Color(240, 224, 187, 255))
 
-    # A side view keeps the operator's silhouette clear of the platter and dial.
+    # Keep the original viewing direction and frame the table ahead of the operator.
     camera = objects.get('PhysicalCamera') or component('PhysicalCamera', unreal.CameraComponent, (0, 0, 0))
-    location = unreal.Vector(150, -103, 102)
-    camera.set_editor_property('relative_location', location)
-    camera.set_editor_property('relative_rotation', unreal.MathLibrary.find_look_at_rotation(location, unreal.Vector(0, -35, 20)))
-    camera.set_editor_property('field_of_view', 60.0)
+    camera.set_editor_property('relative_location', unreal.Vector(0, -74, 94))
+    camera.set_editor_property('relative_rotation', unreal.MathLibrary.find_look_at_rotation(
+        unreal.Vector(0, -100, 119), unreal.Vector(0, 0, 25)))
+    camera.set_editor_property('field_of_view', 75.0)
     if 'RPMKnob' in objects:
         objects['RPMKnob'].set_material(0, unreal.load_asset(art + 'Exterior/Materials/MI_Ext_DarkMetal'))
         objects['PlaySwitch'].set_material(0, unreal.load_asset(art + 'ListeningBar/Materials/M_Shop_Brass'))

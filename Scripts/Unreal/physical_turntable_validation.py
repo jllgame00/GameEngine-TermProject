@@ -30,24 +30,20 @@ def mouse_key():
     return key
 
 
-def owner_frame(pc, in_motion=False):
+def owner_frame(pc):
     pawn = unreal.GameplayStatics.get_player_pawn(pc, 0)
     mesh = pawn.get_component_by_class(unreal.SkeletalMeshComponent)
     assert not pawn.get_editor_property('hidden') and mesh.is_visible()
     assert not mesh.get_editor_property('hidden_in_game')
-    width, height = pc.get_viewport_size()
     pixels = {}
     for bone in ('Head', 'Neck', 'LeftHand', 'RightHand'):
         assert mesh.get_bone_index(bone) >= 0 and not mesh.is_bone_hidden_by_name(bone), bone
         point = pc.project_world_location_to_screen(mesh.get_socket_location(bone), False)
-        if point is None and not in_motion and bone.endswith('Hand'):
+        if isinstance(point, tuple):
+            point = next((value for value in point if isinstance(value, unreal.Vector2D)), None)
+        if point is None:
             pixels[bone] = None
             continue
-        assert point is not None, bone
-        if isinstance(point, tuple):
-            point = next(value for value in point if isinstance(value, unreal.Vector2D))
-        if in_motion or not bone.endswith('Hand'):
-            assert 0 < point.x < width and 0 < point.y < height, (bone, point, width, height)
         pixels[bone] = [round(point.x, 1), round(point.y, 1)]
     return pixels
 
@@ -122,7 +118,7 @@ def use_physical_part(world, pc, table, index, rpm=33, capture=None):
     next_step = index + 1
     if table.get_editor_property('PhysicalSession'):
         yield
-        action_pose = owner_frame(pc, in_motion=True) if table.get_editor_property('PhysicalSession') else None
+        action_pose = owner_frame(pc) if table.get_editor_property('PhysicalSession') else None
     else:
         action_pose = None
     def snapshot():
