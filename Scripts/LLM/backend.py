@@ -2,6 +2,7 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor, TimeoutError as FutureTimeout
 from contextlib import closing
+from datetime import datetime, timezone
 from hashlib import sha256
 from hmac import compare_digest
 from http.client import HTTPException, HTTPSConnection
@@ -32,6 +33,7 @@ GENERATIVE_TIMEOUT = 38
 DIAGNOSTIC_TIMEOUT = 25
 MAX_WORKERS = 4
 TOTAL_CALLS = 320
+PLAYTEST_LIMITS = dict(total_calls=220, invite_calls=11, session_calls=11, token_budget=220 * 4608)
 DEV_LIVE_CALLS = 20
 INVITE = re.compile(r'[A-Za-z0-9_-]{24,128}')
 SESSION = re.compile(r'[0-9a-f]{32}')
@@ -422,7 +424,7 @@ def generate_mock(observation):
 class ReactionService:
     def __init__(self, catalog, database, invites, provider, *, total_calls=TOTAL_CALLS, invite_calls=16,
                  session_calls=16, calls_per_second=1, calls_per_minute=20, calls_per_day=None,
-                 token_budget=TOTAL_CALLS * 4608, dev_live=False, generative_provider=None):
+                 token_budget=TOTAL_CALLS * 4608, dev_live=False, generative_provider=None, expires_at=None):
         if not invites or len(set(invites)) != len(invites) or any(not matches(INVITE, code) for code in invites):
             raise ValueError('configure unique invite codes of 24–128 URL-safe characters')
         self.invites = [sha256(code.encode()).digest() for code in invites]
@@ -440,6 +442,7 @@ class ReactionService:
         self.calls_per_day = calls_per_day
         self.token_budget = token_budget
         self.dev_live = dev_live
+        self.expires_at = expires_at
         with closing(self.connect()) as ledger, ledger:
             ledger.execute('''CREATE TABLE IF NOT EXISTS attempts (
                 session TEXT NOT NULL, visit TEXT NOT NULL, invite BLOB NOT NULL,
@@ -467,6 +470,8 @@ class ReactionService:
         # SQLite keeps the shared ledger atomic across process restarts. Serialize local writers to avoid busy races.
         with self.ledger_lock, closing(self.connect()) as ledger, ledger:
             now = time.time()
+            if self.expires_at is not None and now >= self.expires_at:
+                raise BackendError(403, 'playtest_expired')
             ledger.execute('BEGIN IMMEDIATE')
             if ledger.execute('SELECT 1 FROM attempts WHERE session=? AND visit=?', (session, visit)).fetchone():
                 raise BackendError(409, 'duplicate_request')
@@ -660,6 +665,15 @@ def verify_catalog(catalog):
             provider_payload(build_generative_observation(catalog, body), generative=True)
 
 
+def playtest_expiry(raw):
+    if not re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z', raw):
+        raise ValueError('set RECORDSHOP_PLAYTEST_EXPIRES_UTC to an explicit UTC deadline')
+    timestamp = datetime.strptime(raw, '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=timezone.utc).timestamp()
+    if timestamp <= time.time():
+        raise ValueError('playtest window has expired')
+    return timestamp
+
+
 def live_daily_limit(raw, external):
     if not raw and not external:
         return 100
@@ -741,6 +755,7 @@ def main():
     parser.add_argument('--catalog', type=Path, default=Path(__file__).with_name('catalog.json'))
     parser.add_argument('--database', type=Path, required=True)
     parser.add_argument('--port', type=int, default=8765)
+    parser.add_argument('--playtest', action='store_true', help='Apply the five-day external playtest budget.')
     parser.add_argument('--mock-fast', action='store_true', help='Relax per-second and per-minute limits for local Mock regression.')
     diagnostic = parser.add_mutually_exclusive_group()
     diagnostic.add_argument('--diagnose', nargs=2, metavar=('RECORD_ID', 'PRIOR_RECORD_ID'),
@@ -756,14 +771,24 @@ def main():
     if (mode not in ('mock', 'live') or (mode == 'live' and (external == dev_live or args.mock_fast))
             or dev_live and len(invites) != 1 or len(invites) > 20):
         parser.error('choose mock, developer-only live with one invite, or provider-approved external live')
+    if (args.playtest and (dev_live or args.mock_fast or args.port != 8765)
+            or mode == 'live' and external and not args.playtest):
+        parser.error('external Live requires --playtest; the profile uses port 8765 and normal limits')
     key = os.environ.get('EXAONE_API_KEY', '')
+    if mode == 'live' and external and not key:
+        parser.error('external Live requires a server-side EXAONE key')
     if args.diagnose or args.sample_generative:
         if mode != 'live' or not dev_live or not key or not args.database.is_file():
             parser.error('diagnosis requires developer Live, EXAONE_API_KEY and the existing developer ledger')
     rate_limits = {'calls_per_second': TOTAL_CALLS, 'calls_per_minute': TOTAL_CALLS} if args.mock_fast else {}
+    if args.playtest:
+        rate_limits.update(PLAYTEST_LIMITS)
     if mode == 'live':
         try:
             rate_limits['calls_per_day'] = live_daily_limit(os.environ.get('RECORDSHOP_EXAONE_DAILY_LIMIT', ''), external)
+            if external:
+                rate_limits['calls_per_day'] = min(rate_limits['calls_per_day'], PLAYTEST_LIMITS['total_calls'])
+                rate_limits['expires_at'] = playtest_expiry(os.environ.get('RECORDSHOP_PLAYTEST_EXPIRES_UTC', ''))
         except ValueError as error:
             parser.error(str(error))
     try:
