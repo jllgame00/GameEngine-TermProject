@@ -13,9 +13,8 @@ def result_text(panel, score):
 
 def check_reaction_evidence(report):
     results = {case['customer'] + str(case['visit']): case['reactions'] for case in report['cases']}
-    assert not report['fixture'] and len(results) == 16
-    assert sum(map(len, results.values())) == 192
-    assert '기타' in results['D2']['RS011'] and '피아노' not in results['D2']['RS011'], results['D2']['RS011']
+    assert not report['fixture'] and len(results) == 11
+    assert sum(map(len, results.values())) == 132
     assert '스윙' in results['A1']['RS007'] and '조용' not in results['A1']['RS007']
     assert '포크' in results['B2']['RS010'] and '두 번' in results['B2']['RS010']
     assert '지우려던 컷' in results['B3']['RS004']
@@ -106,7 +105,7 @@ for anchor, edit in (
                 assert str(struct_value(actual_record, 'RecordID')) == rid
                 reactions[rid] = result_text(result_panel, flow.get_editor_property('RawRecommendationScore'))
                 sample = {('A', 1, 'RS007'), ('B', 2, 'RS010'), ('C', 2, 'RS011'),
-                          ('B', 3, 'RS004'), ('D', 2, 'RS011')}
+                          ('B', 3, 'RS004')}
                 if rendered and (person, number, rid) in sample:
                     result_panel.add_to_viewport(80)
                     result_panel.get_editor_property('RecordTitle').set_text(struct_value(record, 'Title'))
@@ -129,7 +128,7 @@ for anchor, edit in (
                 R.setdefault('memory_cases', []).extend(check_memories(
                     flow, dm, observer, visit, profile, prior, result_panel, scores, state))'''),
     ("    R.update(complete=True, **{'pass': True}", """    check_reaction_evidence(dict(R, fixture=fixture))
-    assert len(R['memory_cases']) == 72
+    assert len(R['memory_cases']) == 60
     R.update(complete=True, **{'pass': True}"""),
 ):
     assert source.count(anchor) == 1, anchor

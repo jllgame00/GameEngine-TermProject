@@ -626,21 +626,27 @@ class HttpServer(ThreadingHTTPServer):
 
 def verify_catalog(catalog):
     records, visits = catalog['records'], catalog['visits']
-    if set(records) != {f'RS{index:03}' for index in range(1, 13)} or len(visits) != 16:
-        raise ValueError('the production catalog must contain 12 records and 16 visits')
+    if set(records) != {f'RS{index:03}' for index in range(1, 13)} or len(visits) != 11:
+        raise ValueError('the production catalog must contain 12 records and 11 active visits')
+    if (len({visit['customer_id'] for visit in visits.values()}) != 6
+            or [sum(visit['day'] == day for visit in visits.values()) for day in range(1, 6)] != [2, 2, 2, 2, 3]):
+        raise ValueError('invalid five-day campaign roster')
     for record in records.values():
         if not all(isinstance(record[key], str) and record[key] for key in RECORD_FIELDS):
             raise ValueError('invalid record metadata')
     if (set(catalog['generative_situations']) != set(visits)
             or set(catalog['generative_actions']) != {visit['customer_id'] for visit in visits.values()}
-            or any(set(slots) != set(GRADES) for slots in catalog['generative_actions'].values())):
+            or any(set(slots) != set(GRADES)
+                   or not set(slots.values()) <= {'Happy', 'Nod', 'Dissatisfied', 'FistPump', 'HeadShake', 'Thankful'}
+                   for slots in catalog['generative_actions'].values())):
         raise ValueError('generative catalog does not cover the production schedule')
     for visit_id, visit in visits.items():
         prior_ids = visit['prior_visit_ids']
         if (set(visit['results']) != set(records) or len(prior_ids) > 2 or len(set(prior_ids)) != len(prior_ids)
                 or visit['visit_number'] != len(prior_ids) + 1
                 or any(visits[prior]['customer_id'] != visit['customer_id']
-                       or visits[prior]['visit_number'] != index for index, prior in enumerate(prior_ids, 1))):
+                       or visits[prior]['visit_number'] != index
+                       or visits[prior]['day'] >= visit['day'] for index, prior in enumerate(prior_ids, 1))):
             raise ValueError('invalid visit catalog')
         for record_id, result in visit['results'].items():
             if (not result['music_first'] or not result['action_first']
@@ -695,8 +701,8 @@ def sample_generative(catalog, database, invites, key, rate_limits, suite):
     service = ReactionService(catalog, database, invites, provider, dev_live=True,
                               generative_provider=provider, **rate_limits)
     identity = service.authenticate('Bearer ' + invites[0])
-    # First visits across the three grades, then two verified transitions and a late-week customer.
-    samples = (('D_V1', 'RS006', ()), ('A_Visit1', 'RS002', ()), ('E_V1', 'RS003', ()))
+    # First visits across the three grades, then two verified transitions and the final customer.
+    samples = (('H_V1', 'RS006', ()), ('A_Visit1', 'RS002', ()), ('E_V1', 'RS003', ()))
     if suite == 'revisits':
         samples = (('A_Visit2', 'RS001', ('RS003',)), ('A_Visit2', 'RS003', ('RS001',)), ('J_V1', 'RS001', ()))
     success = 0

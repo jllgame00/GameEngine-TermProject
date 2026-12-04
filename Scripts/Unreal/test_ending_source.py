@@ -6,9 +6,9 @@ class EndingSource(unittest.TestCase):
  def test_locked_copy(self):
   data=json.loads((ROOT/'Scripts/Unreal/ending_content.json').read_text(encoding='utf8'));p=data['pages']
   self.assertEqual(p[0]['body'],'마지막 손님이 가게를 나섰다.\n부모님에게서 짧은 연락이 왔다.')
-  self.assertEqual(p[1]['body'],'오늘이 마지막 날이네.\n일주일 동안 가게 맡아줘서 고마워.\n마감하면 편히 쉬렴.')
+  self.assertEqual(p[1]['body'],'오늘이 마지막 날이네.\n닷새 동안 가게 맡아줘서 고마워.\n마감하면 편히 쉬렴.')
   self.assertEqual(p[2]['body'],'오늘 손님도 다 다녀가셨어요.\n이제 마감할게요.')
-  self.assertEqual((p[3]['title'],p[3]['action']),('일주일의 운영을 마쳤습니다.','크레딧 보기'))
+  self.assertEqual((p[3]['title'],p[3]['action']),('닷새의 운영을 마쳤습니다.','크레딧 보기'))
   self.assertEqual((p[-1]['title'],p[-1]['action']),('함께해 주셔서 고맙습니다.','타이틀로'))
   self.assertEqual(len(p),9)
  def test_unknown_credits_do_not_invent_rights(self):

@@ -117,8 +117,8 @@ def export_catalog(flow, result_ui):
                                    voice=VOICE[customer], story=story, request=request,
                                    prior_visit_ids=prior.copy(), results=results)
             prior.append(visit_id)
-    assert len(visits) == 16 and sum(len(visit["results"]) for visit in visits.values()) == 192
-    assert len(alternates) == 120
+    assert len(visits) == 11 and sum(len(visit["results"]) for visit in visits.values()) == 132
+    assert len(alternates) == 72
     return dict(records=records, visits=visits, generative_actions=actions), alternates, tails
 
 
@@ -387,7 +387,8 @@ def main(result):
     titles = {key: record["title"] for key, record in data["records"].items()}
     defaults = unreal.get_default_object(widget.generated_class())
     copy = {key: body for key, body in dict(defaults.get_editor_property("RecordAwareReactions")).items()
-            if not key.endswith(("|ACTION_FIRST", "|NARRATIVE_TAIL"))}
+            if key.split("|", 1)[0] not in data["visits"]
+            or not key.endswith(("|ACTION_FIRST", "|NARRATIVE_TAIL"))}
     copy.update({key + "|ACTION_FIRST": body for key, body in alternates.items()})
     copy.update(tails)
     if sync_default(flow, "NpcRecordTitles", titles):
@@ -402,15 +403,16 @@ def main(result):
     exported = existing | data
     if exported != existing:
         output.write_text(json.dumps(exported, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    result["catalogue"] = dict(records=len(data["records"]), visits=len(data["visits"]), decisions=192)
+    result["catalogue"] = dict(records=len(data["records"]), visits=len(data["visits"]), decisions=sum(len(visit["results"]) for visit in data["visits"].values()))
     result["montage_actions"] = data["generative_actions"]
 
 
-result = {"complete": False, "pass": False, "saved": []}
-try:
-    main(result)
-    result["pass"] = True
-except Exception:
-    result["fatal"] = traceback.format_exc()
-result["complete"] = True
-Path(os.environ["MVP_RESULT"]).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+if __name__ == "__main__":
+    result = {"complete": False, "pass": False, "saved": []}
+    try:
+        main(result)
+        result["pass"] = True
+    except Exception:
+        result["fatal"] = traceback.format_exc()
+    result["complete"] = True
+    Path(os.environ["MVP_RESULT"]).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")

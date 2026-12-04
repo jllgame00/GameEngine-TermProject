@@ -1,4 +1,4 @@
-"""One continuous production week: actual navigation/exit, Slate UI, ten-second audio.
+"""One continuous five-day campaign: actual navigation/exit, Slate UI, ten-second audio.
 Only player approach geometry is a fixture. No day/index/exit/completion state writes.
 Direct calls only probe rejection of duplicates and premature day/exit transitions.
 """
@@ -15,24 +15,27 @@ from phase3_day_validation_support import check_customer_attire, check_day_card
 from customer_identity_support import BY_CLASS,TUTORIAL,integrated_lines,integrated_rows,memory_line,score_for_tags
 from physical_turntable_validation import play_physical
 from phase2_shelf_validation import browse_shelf,preview_state,snapshot,stopped
-SOUNDTRACK_TEST=os.environ.get('MVP_PHASE4C_MUSIC')=='1'
+SOUNDTRACK_TEST=os.environ.get('MVP_PHASE4C_MUSIC','1')=='1'
 if SOUNDTRACK_TEST:
  from phase4c_validation_support import CHOICES, MUSIC
  RECORD_IDS=list(MUSIC)
 REFERENCE=json.loads((ROOT/'Scripts/Unreal/narrative_reference_baseline.json').read_text(encoding='utf8'))
 HISTORY_TEST=os.environ.get('MVP_HISTORY_VALIDATION')=='1'
-DAY7_ONLY=os.environ.get('MVP_DAY7_ONLY')=='1'
-assert not (DAY7_ONLY and HISTORY_TEST)
+assert os.environ.get('MVP_DAY7_ONLY') != '1', 'Run the retired Day 7 fixture at baseline 4865986'
 if HISTORY_TEST:
  from history_validation_support import MemoryChecks
  memory=MemoryChecks()
-OUT=Path(os.environ['MVP_RESULT']);R={'complete':False,'pass':False,'cycles':[],'spawns':[],'scope':'production Prologue + tutorial + all 16 visits; real navigation, Slate buttons and audio; player geometry fixtures; direct calls only test rejection guards'}
+OUT=Path(os.environ['MVP_RESULT']);R={'complete':False,'pass':False,'cycles':[],'spawns':[],'scope':'production Prologue + tutorial + all 11 visits; real navigation, Slate buttons and audio; player geometry fixtures; direct calls only test rejection guards'}
 FLOW='/Game/RecordShop/Core/Flow/BP_GameFlowManager';FC=FLOW+'.BP_GameFlowManager_C'
 CUSTOMER='/Game/RecordShop/Characters/Customers/Common/BP_Customer'
 TT='/Game/RecordShop/Interaction/Actors/BP_Turntable';SHELF='/Game/RecordShop/Interaction/Actors/BP_RecordShelf'
 DU='/Game/RecordShop/UI/Dialogue/WBP_Dialogue';SU='/Game/RecordShop/UI/RecordSelection/WBP_RecordSelect';TU='/Game/RecordShop/UI/Turntable/WBP_Turntable';RU='/Game/RecordShop/UI/Result/WBP_Result_IntegrationFallback'
 VC='/Game/RecordShop/Data/Schedule/BP_CustomerVisitDefinition.BP_CustomerVisitDefinition_C'
-EXPECTED=[('A',1,1,1),('E',1,1,2),('B',1,2,1),('C',1,2,2),('A',2,3,1),('F',1,3,2),('D',1,3,3),('B',2,4,1),('C',2,4,2),('A',3,5,1),('G',1,5,2),('B',3,6,1),('D',2,6,2),('H',1,6,3),('I',1,7,1),('J',1,7,2)]
+EXPECTED=[('A',1,1,1),('B',1,1,2),('C',1,2,1),('E',1,2,2),
+          ('A',2,3,1),('B',2,3,2),('C',2,4,1),('H',1,4,2),
+          ('A',3,5,1),('B',3,5,2),('J',1,5,3)]
+FINAL_DAY=EXPECTED[-1][2]
+FINAL_INDEX=len(EXPECTED)
 def save():OUT.write_text(json.dumps(R,indent=2,ensure_ascii=False),encoding='utf8')
 def frames(n=4):
  for _ in range(n):yield
@@ -141,13 +144,6 @@ assert L.compile_blueprint(probe);observer=unreal.get_default_object(probe.gener
 
 def observed():
  return {key:[str(x) if key in ('FinishedIDs','FinalEvents','MemoryIDs') else int(x) for x in observer.get_editor_property(key)] for key in (['StartedDays','EndedDays','FinishedIDs','FinishedVisits','FinalEvents']+(['MemoryIDs','MemoryVisits','MemoryPrevious'] if HISTORY_TEST else []))}
-if DAY7_ONLY:
- # Unsaved entry fixture skips earlier days; every I/J operation then uses production flow.
- fixture=unreal.load_asset(FLOW);g=fn(fixture,'BeginDay7Fixture');end=g.find_graph_entry_pin()
- end=own(g,end,'/Script/UMG.Widget','RemoveFromParent',self=get(g,'PrologueWidgetRef'))
- for key,value in [('PrologueWidgetRef','None'),('TutorialComplete','true'),('PrologueStage',5),('CurrentDay',6),('DayPhase','DayEnding')]:end=assign(g,end,key,value)
- end=restore(g,end);end=own(g,end,FC,'SetFrontEndShot');own(g,end,FC,'BeginDay',DayNumber=7);assert L.compile_blueprint(fixture)
- R['scope']='isolated unsaved Day7 entry; natural I/J navigation/UI/playback/result/exit and final hook'
 level=unreal.get_editor_subsystem(unreal.LevelEditorSubsystem);editor=unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
 assert level.load_level('/Game/RecordShop/Maps/Greybox/L_RecordShop_Greybox')
 unreal.EditorPythonScripting.set_keep_python_script_alive(True);level.editor_request_begin_play();started=time.monotonic();phase={'gen':None,'end':None,'busy':False}
@@ -173,12 +169,11 @@ def run():
  from prologue_validation_support import exercise_opening
  def advance(panel):yield from click(panel,'Continue')
  def capture_opening(label):yield from capture_view(world,label)
- if DAY7_ONLY:flow.call_method('BeginDay7Fixture');R['opening']='unsaved Day7 entry fixture'
- else:R['opening']=yield from exercise_opening(world,flow,pc,pawn,advance,capture_opening)
+ R['opening']=yield from exercise_opening(world,flow,pc,pawn,advance,capture_opening)
  save()
  tt=flow.get_editor_property('TurntableRef');shelf=unreal.GameplayStatics.get_all_actors_of_class(world,cls(SHELF))[0]
  home=pawn.get_actor_transform();home_control=pc.get_control_rotation();previous_day=0;previous_bgm_id=None
- for index in (range(15,17)if DAY7_ONLY else range(17)):
+ for index in range(FINAL_INDEX+1):
   yield from wait(lambda:len(widgets(DU))==1,35)
   verify_modal_input(widgets(DU)[0])
   assert not tt.get_editor_property('HasRecord') and str(struct_value(tt.get_editor_property('CurrentRecord'),'RecordID'))=='None'
@@ -339,7 +334,7 @@ def run():
    yield from wait(lambda:hud.is_visible(),2)
    day_label=str(hud.get_editor_property('DayText').get_text())
    progress=str(hud.get_editor_property('ProgressText').get_text())
-   assert day_label==f'DAY {current_day} / 07'
+   assert day_label==f'DAY {current_day} / {FINAL_DAY:02d}'
    assert progress==f'응대 {expected[3]-1} / {len(flow.get_editor_property("CustomerQueue"))} 완료'
    if index in (1,2):
     bgm_id=flow.get_editor_property('CurrentStoreBGMRecordID')
@@ -486,7 +481,7 @@ def run():
   playback_observed=unreal.GameplayStatics.get_time_seconds(world)
   if SOUNDTRACK_TEST:
    assert pc.get_view_target()==tt and tt.get_editor_property('PhysicalCamera').is_active()
-   if index in (0,1,8,9,16):yield from capture_view(world,f'{expected[0]}{expected[1]}-platter-intro')
+   if index in (0,1,8,9,FINAL_INDEX):yield from capture_view(world,f'{expected[0]}{expected[1]}-platter-intro')
   assert pawn.get_editor_property('hidden')
   assert str(listening_panel.get_editor_property('RecordTitle').get_text())==str(struct_value(selected_record,'Title'))
   assert str(listening_panel.get_editor_property('ListeningArtist').get_text())==str(struct_value(selected_record,'Artist'))
@@ -511,7 +506,7 @@ def run():
     camera_elapsed=unreal.GameplayStatics.get_time_seconds(world)-playback_observed
     assert .7<=camera_elapsed<2.5,camera_elapsed
     R['physical_cycles'][-1]['platter_intro_seconds']=camera_elapsed
-    if index in (0,1,8,16):
+    if index in (0,1,8,FINAL_INDEX):
      camera=flow.get_editor_property('DialogueCamera')
      yield from wait(lambda:(camera_manager.get_camera_location()-camera.get_actor_location()).length()<.6,3)
      yield from capture_view(world,f'{expected[0]}{expected[1]}-customer-listening')
@@ -554,18 +549,17 @@ def run():
   result_bgm_path=result_bgm.get_path_name();result_finish_count=observer.get_editor_property('NaturalBGMFinishes')
   observer.call_method(ambient_bind_name,args=(result_bgm,));result_bgm=None
   if HISTORY_TEST:memory.result(flow,expected,index,choice)
-  if DAY7_ONLY:
-   from history_validation_support import payload
-   before_history=[payload(x)for x in flow.get_editor_property('RecommendationHistory')]
-   assert len(before_history)==index-14 and before_history[-1]['CustomerID']==expected[0]
-   for _ in range(3):flow.call_method('HandleTurntableCompleted');flow.call_method('CommitRecommendationHistory')
-   assert [payload(x)for x in flow.get_editor_property('RecommendationHistory')]==before_history
   result=widgets(RU)[0];assert result.get_editor_property('Continue').has_keyboard_focus()
   verify_modal_input(result)
   if index==0:yield from observe_result_input()
   feedback=str(result.get_editor_property('ScoreStatus').get_text())
   expected_feedback=phase3_feedback(*expected[:2],score,selected_id,previous_grade)
-  assert feedback==expected_feedback,(expected,feedback,expected_feedback)
+  mock=os.environ.get('PHASE9A_MOCK')=='1' and index
+  if mock:
+   from phase9a_mock_validation import verify_reply
+   R.setdefault('mock_results',[]).append(verify_reply(flow, expected, selected_id, score, feedback, expected_feedback))
+  else:
+   assert feedback==expected_feedback,(expected,feedback,expected_feedback)
   reaction_copy=feedback.split('\n',1)[1]
   assert str(result.get_editor_property('ResultReaction').get_text())==reaction_copy
   grade_label=str(result.get_editor_property('ResultOutcome').get_text())
@@ -591,39 +585,38 @@ def run():
   # Restore fixture-only approach location so the player cannot block the exit route.
   pawn.set_actor_transform(home,False,True);pc.set_control_rotation(home_control)
   yield from wait(lambda:flow.get_editor_property('ActiveCustomer') is None,15)
-  if index==0 or (current_day and expected[3]==len(flow.get_editor_property('CustomerQueue')) and current_day<7):
+  if index==0 or (current_day and expected[3]==len(flow.get_editor_property('CustomerQueue')) and current_day<FINAL_DAY):
    yield from wait(lambda:flow.get_editor_property('DayTransitionRef') is not None,4)
    phase='opening' if index==0 else 'closing'
    day_card=check_day_card(flow,phase,None if index==0 else str(struct_value(selected_record,'Title')))
    R.setdefault('day_cards',[]).append({'index':index,**day_card})
    yield from capture_view(world,f'day-{day_card["day"]}-{phase}')
    if index==0 or index==2:yield from capture_view(world,'day-transition-'+str(index))
-   if index and current_day<7:
+   if index and current_day<FINAL_DAY:
     yield from wait(lambda: str(flow.get_editor_property('DayPhase'))=='DayStarting'
                     and flow.get_editor_property('CurrentDay')==current_day+1,8)
     opening_card=check_day_card(flow,'opening')
     R['day_cards'].append({'index':index,**opening_card})
     yield from capture_view(world,f'day-{opening_card["day"]}-opening')
-  if index==16 and flow.get_editor_property('EndingWidgetRef'):
+  if index==FINAL_INDEX and flow.get_editor_property('EndingWidgetRef'):
    assert pc.get_view_target()==flow.get_editor_property('RecordPresentationCamera') and pawn.get_editor_property('hidden')
   else:
    assert pc.get_view_target()==pawn and not pawn.get_editor_property('hidden')
-  assert pc.get_editor_property('show_mouse_cursor')==(index==16)
+  assert pc.get_editor_property('show_mouse_cursor')==(index==FINAL_INDEX)
   assert not any(widgets(p) for p in (DU,SU,TU,RU))
   for _ in range(3):flow.call_method('HandleCustomerExited')
   R['cycles'].append({'id':expected[0],'visit':expected[1],'day':expected[2],'listening_to_result_seconds':elapsed,'choice':choice,'slot':slot,'candidates':ids,'audio':selected_audio.get_path_name(),'score':score,'store_bgm_played':True,'store_bgm_id':selected_id,'store_bgm_component':result_bgm_path,'no_overlap':True,'continue_no_restart':True,'recovered':True});R['events']=observed();save()
- if not DAY7_ONLY:
-  expected_playback=set(RECORD_IDS if SOUNDTRACK_TEST else DATA['records'])
-  assert expected_playback.issubset({f"RS{cycle['choice']:03}" for cycle in R['cycles']})
+ expected_playback=set(RECORD_IDS if SOUNDTRACK_TEST else DATA['records'])
+ assert expected_playback.issubset({f"RS{cycle['choice']:03}" for cycle in R['cycles']})
  R['modal_input_cycles_checked']=len(R['cycles'])
  yield from wait(lambda:flow.get_editor_property('FinalStoryEventTriggered'),8)
- events=observed();assert events['StartedDays']==events['EndedDays']==([7]if DAY7_ONLY else list(range(1,8))),events
- assert list(zip(events['FinishedIDs'],events['FinishedVisits']))==[(x[0],x[1]) for x in (EXPECTED[-2:]if DAY7_ONLY else EXPECTED)],events
+ events=observed();assert events['StartedDays']==events['EndedDays']==list(range(1,FINAL_DAY+1)),events
+ assert list(zip(events['FinishedIDs'],events['FinishedVisits']))==[(x[0],x[1]) for x in EXPECTED],events
  assert events['FinalEvents']==['FinalStoryEvent'],events
  for _ in range(5):flow.call_method('FinishDayTransition');flow.call_method('EndCurrentDay');flow.call_method('SpawnQueuedCustomer')
  until=time.monotonic()+1
  while time.monotonic()<until:yield
- assert observed()==events and flow.get_editor_property('CurrentDay')==7 and str(flow.get_editor_property('DayPhase'))=='FinalStoryEvent'
+ assert observed()==events and flow.get_editor_property('CurrentDay')==FINAL_DAY and str(flow.get_editor_property('DayPhase'))=='FinalStoryEvent'
  assert flow.get_editor_property('ActiveCustomer') is None and not unreal.GameplayStatics.get_all_actors_of_class(world,cls(CUSTOMER))
  assert str(flow.get_editor_property('PresentationPhase'))=='EndingDialogue'
  assert flow.get_editor_property('StoreBGMRef')and flow.get_editor_property('StoreBGMRef').is_playing()
@@ -641,10 +634,7 @@ def run():
  while time.monotonic()<until:
   sub.inject_input_vector_for_action(unreal.load_asset('/Game/Input/Actions/IA_Move'),unreal.Vector(0,-.25,0),[],[]);yield
  assert (pawn.get_actor_location()-before).length()<.5,'Ending leaked gameplay movement'
- R.update(events=events,final_day=7,queue_visits=2 if DAY7_ONLY else 16,tutorial_customers=0 if DAY7_ONLY else 1)
- if DAY7_ONLY:
-  R['history']=[payload(x)for x in flow.get_editor_property('RecommendationHistory')]
-  assert [x['CustomerID']for x in R['history']]==['I','J']
+ R.update(events=events,final_day=FINAL_DAY,queue_visits=FINAL_INDEX,tutorial_customers=1)
  if HISTORY_TEST:
   R['complete']=False;R['pass']=False
   R['history']=memory.finish(flow)
@@ -652,7 +642,7 @@ def run():
   assert events['MemoryPrevious']==[int(x[1]>1) for x in EXPECTED]
  from ending_runtime_support import finish_ending,new_game
  R['complete']=False;R['pass']=False
- title_context=yield from finish_ending(editor,flow,interaction,R,OUT,captures=not DAY7_ONLY)
+ title_context=yield from finish_ending(editor,flow,interaction,R,OUT,captures=True)
  fresh_world,fresh,fresh_pc,fresh_pawn=yield from new_game(editor,title_context[1])
  R['ending_to_credits_to_title']=True;R['title_new_game_fresh_world']=True
  if HISTORY_TEST:

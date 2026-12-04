@@ -22,7 +22,8 @@ def check_day_card(flow, phase, selected_title=None):
         str(card.get_editor_property("Transition" + name).get_text())
         for name in ("Day", "Heading", "Body")
     )
-    assert displayed == f"DAY {day} / 07", displayed
+    last_day = len(flow.get_editor_property("WeekSchedule").get_editor_property("Days"))
+    assert displayed == f"DAY {day} / {last_day:02d}", displayed
     if phase == "opening":
         assert heading == CONTENT["opening"][str(day)], (day, heading)
         assert body == f"손님 {count}명 방문 예정", (day, body)
@@ -32,7 +33,7 @@ def check_day_card(flow, phase, selected_title=None):
         reflection = CONTENT["reflections"].get(str(day))
         if reflection:
             lines.append(reflection)
-        if selected_title and day < 7:
+        if selected_title and day < last_day:
             lines.append(f"마지막으로 흐른 곡 · {selected_title}")
         assert body == "\n".join(lines), (day, body, lines)
     return {"day": day, "phase": phase, "heading": heading, "body": body}

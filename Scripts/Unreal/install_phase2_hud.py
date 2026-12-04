@@ -130,7 +130,7 @@ def build_widgets():
         hint = label(explore, "InteractionText", goal, "E  음반 고르기", 18, AMBER, gap=4)
         hint.set_visibility(unreal.SlateVisibility.COLLAPSED)
         _, schedule = card(explore, "DayCard", (0.968, 0.045), (1, 0))
-        label(explore, "DayText", schedule, "DAY 1 / 07", 20, AMBER, unreal.TextJustify.RIGHT)
+        label(explore, "DayText", schedule, "DAY 1 / 05", 20, AMBER, unreal.TextJustify.RIGHT)
         label(explore, "ProgressText", schedule, "응대 0 / 2 완료", 16, MUTED,
               unreal.TextJustify.RIGHT, gap=3)
         track_panel, track = card(explore, "TrackCard", (0.968, 0.952), (1, 1))
@@ -162,7 +162,7 @@ def build_widgets():
     if fresh:
         panel, content = card(transition, "TransitionCard", (0.5, 0.135), (0.5, 0))
         panel.set_padding(unreal.Margin(24, 13, 24, 15))
-        label(transition, "TransitionDay", content, "DAY 1 / 07", 19, AMBER, unreal.TextJustify.CENTER)
+        label(transition, "TransitionDay", content, "DAY 1 / 05", 19, AMBER, unreal.TextJustify.CENTER)
         label(transition, "TransitionHeading", content, "영업 시작", 27, PAPER,
               unreal.TextJustify.CENTER, gap=4)
         label(transition, "TransitionBody", content, "손님 2명 방문 예정", 17, MUTED,

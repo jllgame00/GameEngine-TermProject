@@ -50,7 +50,7 @@ try:
     assert v.get_editor_property('Narrative')==unreal.load_asset('/Game/RecordShop/Data/Narrative/DA_'+str(v.get_editor_property('CustomerID'))+str(v.get_editor_property('VisitNumber'))+'_Narrative')
    elif v!=visit:assert v.get_editor_property('Narrative') is None, v.get_name()
    R['row_routes'].append(validate_row_routes(v.get_editor_property('Narrative'),row_struct))
- assert len(R['row_routes'])==17
+ assert len(R['row_routes'])==12
  R['pass']=True
 except Exception:R['fatal']=traceback.format_exc()
 R['complete']=True

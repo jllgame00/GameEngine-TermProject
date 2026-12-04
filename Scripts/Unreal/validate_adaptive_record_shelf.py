@@ -60,7 +60,7 @@ def check_selection(panel, observer, button, rid):
     assert len(observer.get_editor_property('Selections')) == count+1
 
 def adaptive_shelf(world, pc, flow, dm, profile, state, cat):
-    R['scope'] = 'Adaptive shelf, isolated 16-visit score route and existing-source preview cleanup'
+    R['scope'] = 'Adaptive shelf, isolated 11-visit score route and existing-source preview cleanup'
     production_ids = list(map(str, cat.get_editor_property('DefaultCandidateRecordIDs')))
     assert len(production_ids) in (6, 12)
     if rendered:
@@ -199,10 +199,10 @@ def adaptive_shelf(world, pc, flow, dm, profile, state, cat):
                 scores[rid] = want
             assert 3 in scores.values(), (person, number)
             R['cases'].append(dict(customer=person, visit=number, scores=scores))
-    assert len(R['cases']) == 16 and all(len(case['scores']) == 12 for case in R['cases'])
+    assert len(R['cases']) == 11 and all(len(case['scores']) == 12 for case in R['cases'])
     assert not flow.get_editor_property('RecommendationHistory')
     R.update(complete=True, **{'pass': True}, fixture=fixture, production_records=len(production_ids),
-             catalogue_ids=ids, jazz_ids=jazz, score_paths=192)
+             catalogue_ids=ids, jazz_ids=jazz, score_paths=132)
     save()
 
 

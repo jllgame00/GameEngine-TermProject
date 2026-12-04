@@ -60,9 +60,8 @@ try:
  assert list(map(str,unreal.DataTableFunctionLibrary.get_data_table_row_names(table)))==ids
  source_durations={}
  if len(ids)==12:
-  audit=Path(unreal.Paths.project_dir())/'Saved/Phase4C/music-audit.json'
-  source_durations={item['record_id']:item['source']['duration_seconds']
-                    for item in json.loads(audit.read_text(encoding='utf-8-sig'))['tracks']}
+  from phase4c_validation_support import SOUNDTRACK_DURATIONS
+  source_durations=SOUNDTRACK_DURATIONS
   assert list(source_durations)==ids
  records=[]
  for identity in (ids if source_durations else ids[:3]):

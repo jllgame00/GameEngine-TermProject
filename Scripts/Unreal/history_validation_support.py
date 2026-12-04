@@ -52,8 +52,8 @@ class MemoryChecks:
    context=flow.call_method('GetActiveVisitMemory');prior=[x for x in expected_entries if x['VisitNumber']<number]
    assert bool(context[3])==bool(prior) and payload(context[4])==(prior[-1] if prior else None),'Context included current result'
  def finish(self,flow):
-  assert len(self.entries)==16
-  for identity in ['A','B','C','D','E','F','G','H','I','J']:
+  assert len(self.entries)==11
+  assert sum(bool(x["previous"]) for x in self.observed)==5
+  for identity in sorted({x["CustomerID"] for x in self.entries}):
    assert self.query(flow,identity)==[x for x in self.entries if x['CustomerID']==identity]
-  assert self.entries[0]['RecordID']=='RS002' and self.entries[0]['RecommendationResult']=='GOOD'
   return {'entries':self.entries,'revisit_observations':self.observed,'duplicate_and_copy_isolation':True,'selection_not_recorded':True,'active_reset_rejected':True}

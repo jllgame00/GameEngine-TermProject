@@ -6,10 +6,17 @@ from record_expansion_support import PROFILES, RECORD_IDS
 
 UNREAL = Path(__file__).resolve().parent
 MUSIC = json.loads((UNREAL / 'phase4c_music_content.json').read_text(encoding='utf-8'))
-CHOICES = {'A1': 2, 'E1': 7, 'B1': 3, 'C1': 5, 'A2': 8, 'F1': 9, 'D1': 6, 'B2': 10,
-           'C2': 11, 'A3': 1, 'G1': 12, 'B3': 4, 'D2': 6, 'H1': 8, 'I1': 4, 'J1': 7}
-assert set(CHOICES.values()) == set(range(1, len(MUSIC) + 1))
+CHOICES = {'A1': 1, 'B1': 3, 'C1': 9, 'E1': 7, 'A2': 8, 'B2': 10,
+           'C2': 5, 'H1': 12, 'A3': 6, 'B3': 4, 'J1': 11}
+# RS002 is exercised by the tutorial before the eleven regular visits.
+assert len(CHOICES) == 11 and set(CHOICES.values()) | {2} == set(range(1, len(MUSIC) + 1))
 assert list(MUSIC)[:6] == RECORD_IDS
+
+# Approved Phase 4C measurements, in the soundtrack catalogue's LP order.
+SOUNDTRACK_DURATIONS = dict(zip(MUSIC, (146.4, 193.56, 162.04, 168.4, 192.0, 172.0,
+                                      155.12, 194.28, 138.0, 82.44, 168.0, 73.52), strict=True))
+PREVIEW_STARTS = dict(zip(MUSIC, (9.0, 19.0, 27.0, 16.0, 8.0, 8.0,
+                                 8.0, 24.0, 16.0, 30.0, 32.0, 27.0), strict=True))
 
 
 def added_record_score(identity, visit, choice):
@@ -22,7 +29,4 @@ def added_record_score(identity, visit, choice):
 
 def soundtrack_preview(record):
     _, _, _, _, _, _, description = MUSIC[record]
-    audit = UNREAL.parents[1] / 'Saved/Phase4C/music-audit.json'
-    tracks = json.loads(audit.read_text(encoding='utf-8-sig'))['tracks']
-    track = next(item for item in tracks if item['record_id'] == record)
-    return track['preview_start'], track['preview_duration'], description
+    return PREVIEW_STARTS[record], 7.0, description

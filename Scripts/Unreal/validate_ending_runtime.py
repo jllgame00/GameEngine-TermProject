@@ -1,18 +1,30 @@
 """Cold Title/fresh New Game and real-audio Ending matrix; queue completion is isolated."""
-import unreal,os,json,sys,time,traceback
+import unreal,os,json,sys,time,traceback,hashlib
 from pathlib import Path
 ROOT=Path(unreal.Paths.project_dir());sys.path.insert(0,str(ROOT/'Scripts/Unreal'))
 from narrative_graph_helpers import *
 from ending_runtime_support import *
 from narrative_validation_support import struct_value
-OUT=Path(os.environ['MVP_RESULT']);R={'complete':False,'pass':False,'scope':'real UI/audio/travel after explicitly unsaved completed-Day7/accepted-Result fixtures; full natural customer week is separate','cases':[]}
+OUT=Path(os.environ['MVP_RESULT']);R={'complete':False,'pass':False,'scope':'real UI/audio/travel after explicitly unsaved completed-final-day/accepted-Result fixtures; full natural five-day campaign is separate','cases':[]}
 def save():OUT.write_text(json.dumps(R,indent=2,ensure_ascii=False),encoding='utf8')
 bp=unreal.load_asset('/Game/RecordShop/Core/Flow/BP_GameFlowManager')
 g=fn(bp,'PrepareEndingQueueFixture');queue=inputs(g,[('Queue',L.get_array_type(L.get_object_reference_type(unreal.load_class(None,'/Game/RecordShop/Data/Schedule/BP_CustomerVisitDefinition.BP_CustomerVisitDefinition_C'))))])['Queue'];end=g.find_graph_entry_pin();end=own(g,end,FC,'ClearPresentationTimers')
 yes,no=valid(g,get(g,'PrologueWidgetRef'),end);yes=invoke(g,yes,'/Script/UMG.Widget.RemoveFromParent',self=get(g,'PrologueWidgetRef'))[0]
 n=setv(g,'PrologueWidgetRef','None');link(yes,n.find_execute_pin());link(no,n.find_execute_pin());end=n.find_then_pin()
-day=unreal.load_asset('/Game/RecordShop/Data/Schedule/DA_Day07')
-for key,value in [('PresentationPhase','Playing'),('CurrentDay',7),('CurrentCustomerIndex',2),('QueueCycleInProgress','false'),('DayPhase','CustomerCycle'),('DayCustomersComplete','false'),('FinalStoryEventTriggered','false'),('ActiveCustomer','None'),('ActiveVisit','None'),('TutorialComplete','true'),('PrologueStage',5)]:end=assign(g,end,key,value)
+week=unreal.load_asset('/Game/RecordShop/Data/Schedule/DA_TemporaryWeek')
+day=week.get_editor_property('Days')[-1]
+last_day=day.get_editor_property('Day')
+queue_size=len(day.get_editor_property('Visits'))
+assert last_day==5 and queue_size==3
+
+def content_hashes():
+ hashes={}
+ for path in (ROOT/'Content').rglob('*'):
+  if path.is_file():
+   with path.open('rb') as stream:hashes[str(path.relative_to(ROOT))]=hashlib.file_digest(stream,'sha256').hexdigest()
+ return hashes
+baseline=content_hashes()
+for key,value in [('PresentationPhase','Playing'),('CurrentDay',last_day),('CurrentCustomerIndex',queue_size),('QueueCycleInProgress','false'),('DayPhase','CustomerCycle'),('DayCustomersComplete','false'),('FinalStoryEventTriggered','false'),('ActiveCustomer','None'),('ActiveVisit','None'),('TutorialComplete','true'),('PrologueStage',5)]:end=assign(g,end,key,value)
 n=setv(g,'CustomerQueue');link(queue,pin(n,'CustomerQueue'));link(end,n.find_execute_pin())
 own(g,n.find_then_pin(),FC,'SetGameFlowState',NewState='NewEnumerator2')
 g=fn(bp,'AcceptEndingAudioFixture');end=assign(g,g.find_graph_entry_pin(),'ResultStartedForCustomer','true');own(g,end,FC,'SetGameFlowState',NewState='NewEnumerator5')
@@ -50,7 +62,7 @@ def run():
    current=context(editor);yield from wait(lambda:current[1].get_editor_property('FrontEndInputReady'));fresh_title(*current)
    R['cases'].append(dict(record=identity,mode=mode,cancelled_final_timer=True,title=True));save();current=yield from new_game(editor,current[1]);continue
   yield from wait(lambda:flow.get_editor_property('EndingWidgetRef')is not None)
-  assert flow.get_editor_property('FinalStoryEventTriggered')and flow.get_editor_property('CurrentDay')==7
+  assert flow.get_editor_property('FinalStoryEventTriggered')and flow.get_editor_property('CurrentDay')==last_day
   if identity!='NONE':assert flow.get_editor_property('StoreBGMRef').get_path_name()==initial,'Final hook restarted audio'
   if mode=='stopped':
    # Isolate an already stopped component at the travel boundary; Stop normally loops BGM.
@@ -72,8 +84,8 @@ def run():
   comp=interaction(pawn);current=yield from finish_ending(editor,flow,comp,R,OUT,captures=identity==cases[0][0]and mode=='normal')
   R['cases'].append(dict(record=identity,mode=mode,ending=True,credits=True,title=True,fresh_history=0,title_audio_voices=0));save()
   current=yield from new_game(editor,current[1])
- from ending_validation_support import assert_preservation
- R.update(complete=True,**{'pass':True},preservation=assert_preservation(),new_game_resets=True);save()
+ assert content_hashes()==baseline,'Ending fixture changed a saved Content file'
+ R.update(complete=True,**{'pass':True},preservation={'unchanged_content':len(baseline)},new_game_resets=True);save()
 def tick(delta):
  if state['busy']:return
  state['busy']=True

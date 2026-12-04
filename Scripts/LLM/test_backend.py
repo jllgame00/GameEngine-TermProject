@@ -61,12 +61,12 @@ def provider_message(content, finish='stop'):
 class ContractTest(unittest.TestCase):
     def test_generative_reply_uses_korean_final_content_and_rejects_leaks(self):
         catalog = backend.parse_json(Path(__file__).with_name('catalog.json').read_text(encoding='utf-8-sig'))
-        body = request('D_V1', 'RS006', 'BEST')
+        body = request('H_V1', 'RS006', 'BEST')
         observation = backend.build_generative_observation(catalog, body)
         payload = json.loads(provider_payload(observation, generative=True))
         self.assertEqual(payload['max_tokens'], 1024)
         context = payload['messages'][1]['content']
-        for word in ('남겨 둔 쉼표', '교대', '합니다체'):
+        for word in ('남겨 둔 쉼표', '퍼즐', '해요체'):
             self.assertIn(word, context)
         for word in ('BEST', 'GOOD', 'POOR', body['session_id']):
             self.assertNotIn(word, context)
@@ -315,12 +315,12 @@ class HttpTest(unittest.TestCase):
         catalog = backend.parse_json(Path(__file__).with_name('catalog.json').read_text(encoding='utf-8-sig'))
         backend.verify_catalog(catalog)
         self.start(catalog=catalog, generative_provider=backend.generate_mock, calls_per_second=10)
-        body = request('D_V1', 'RS006', 'BEST')
+        body = request('H_V1', 'RS006', 'BEST')
         status, reply = self.post(body, version=2)
         self.assertEqual(status, 200)
         self.assertEqual(reply, {
             'version': 2, 'source': 'mock', 'session_id': body['session_id'],
-            'visit_id': 'D_V1', 'record_id': 'RS006', 'say': '〈남겨 둔 쉼표〉, 잠깐 쉬어 가기 좋습니다.',
+            'visit_id': 'H_V1', 'record_id': 'RS006', 'say': '〈남겨 둔 쉼표〉, 귀에 편하게 들어와요.',
             'action': 'Nod', 'target': 'Player',
         })
         self.assertEqual(self.post(body, version=1), (409, {'error': 'duplicate_request'}))
@@ -329,6 +329,16 @@ class HttpTest(unittest.TestCase):
             reserved, = ledger.execute('SELECT reserved_tokens FROM attempts').fetchone()
         self.assertLess(reserved, 4608)
         self.assertGreater(reserved, 1024)
+
+    def test_inactive_visits_are_rejected_before_quota_or_provider(self):
+        catalog = backend.parse_json(Path(__file__).with_name('catalog.json').read_text(encoding='utf-8-sig'))
+        self.start(catalog=catalog, generative_provider=backend.generate_mock)
+        for visit in ('D_V1', 'D_V2', 'F_V1', 'G_V1', 'I_V1'):
+            with self.subTest(visit=visit):
+                self.assertEqual(self.post(request(visit, 'RS006', 'BEST'), version=2),
+                                 (400, {'error': 'invalid_selection'}))
+        with closing(self.service.connect()) as ledger:
+            self.assertEqual(ledger.execute('SELECT COUNT(*) FROM attempts').fetchone(), (0,))
 
     def test_generative_live_transport_rejects_invalid_utf8_and_truncation(self):
         catalog = backend.parse_json(Path(__file__).with_name('catalog.json').read_text(encoding='utf-8-sig'))
@@ -346,7 +356,7 @@ class HttpTest(unittest.TestCase):
             response.getheader = lambda name, default: default
             with patch('backend.HTTPSConnection') as connect:
                 connect.return_value.getresponse.return_value = response
-                status, reply = self.post(request('D_V1', 'RS006', 'BEST', session=index), version=2)
+                status, reply = self.post(request('H_V1', 'RS006', 'BEST', session=index), version=2)
                 self.assertEqual(status, 200 if index == 1 else 502)
                 self.assertEqual(reply.get('say' if index == 1 else 'error'),
                                  '남겨 둔 쉼표가 오늘 듣기에 편합니다.' if index == 1 else 'invalid_provider_reply')
@@ -359,7 +369,7 @@ class HttpTest(unittest.TestCase):
         self.start(provider, catalog=catalog,
                    generative_provider=ExaoneProvider('', timeout=38, generative=True, shared=provider))
         with patch('backend.HTTPSConnection') as outbound:
-            self.assertEqual(self.post(request('D_V1', 'RS006', 'BEST'), version=2),
+            self.assertEqual(self.post(request('H_V1', 'RS006', 'BEST'), version=2),
                              (503, {'error': 'missing_provider_key'}))
             outbound.assert_not_called()
         with closing(self.service.connect()) as ledger:
