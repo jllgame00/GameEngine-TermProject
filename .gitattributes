@@ -6,3 +6,8 @@
 *.glb filter=lfs diff=lfs merge=lfs -text
 *.gltf filter=lfs diff=lfs merge=lfs -text
 *.psd filter=lfs diff=lfs merge=lfs -text
+
+# Additional customer source archives (scoped to this delivery)
+ArtSource/Characters/Customers/Customer0[456]/Unrigged/*.obj filter=lfs diff=lfs merge=lfs -text
+ArtSource/Characters/Customers/Customer0[456]/Textures/* filter=lfs diff=lfs merge=lfs -text
+ArtSource/Characters/Customers/Unrigged/*.zip filter=lfs diff=lfs merge=lfs -text

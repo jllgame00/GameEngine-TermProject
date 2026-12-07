@@ -1,0 +1,14 @@
+# Blender 5.3.0 MTL File: 'Man_in_Suit_BrimHairOnlyV4.blend'
+# www.blender.org
+
+newmtl Man_in_Suit_Material
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ../Textures/Man_in_Suit_BaseColor.png
+map_Ns ../Textures/Man_in_Suit_Roughness.png
+map_refl ../Textures/Man_in_Suit_Metallic.png
+map_Bump -bm 1.000000 ../Textures/Man_in_Suit_Normal.png
