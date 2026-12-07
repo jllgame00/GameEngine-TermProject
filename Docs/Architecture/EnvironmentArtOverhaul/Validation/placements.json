@@ -1,0 +1,612 @@
+{
+  "complete": true,
+  "pass": true,
+  "actors": {
+    "Phase8C_WalnutBoardFloor": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_StaggeredWalnutFloor",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_CeilingJoinery": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_CeilingJoinery",
+      "position": [
+        0,
+        0,
+        329
+      ],
+      "yaw": 0,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_EnamelPendant_-210_-250": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_SpunEnamelPendant",
+      "position": [
+        -210,
+        -250,
+        274
+      ],
+      "yaw": 0,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_EnamelPendant_-210_270": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_SpunEnamelPendant",
+      "position": [
+        -210,
+        270,
+        274
+      ],
+      "yaw": 0,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_EnamelPendant_210_-250": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_SpunEnamelPendant",
+      "position": [
+        210,
+        -250,
+        274
+      ],
+      "yaw": 0,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_EnamelPendant_210_270": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_SpunEnamelPendant",
+      "position": [
+        210,
+        270,
+        274
+      ],
+      "yaw": 0,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_ListeningCounter": {
+      "asset": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Meshes/SM_8C_ListeningCounter",
+      "position": [
+        100,
+        400,
+        0
+      ],
+      "yaw": 0,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_LeftMonitor": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_MonitorSpeaker",
+      "position": [
+        -42,
+        424,
+        90
+      ],
+      "yaw": 180,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_RightMonitor": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_MonitorSpeaker",
+      "position": [
+        270,
+        413,
+        90
+      ],
+      "yaw": 175,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_AnalogAmplifier": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_AnalogAmplifier",
+      "position": [
+        195,
+        411,
+        90
+      ],
+      "yaw": 180,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_RecordCareTray": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_RecordCareTray",
+      "position": [
+        -83,
+        412,
+        90
+      ],
+      "yaw": 9,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_ReadingBench_Collision": {
+      "invisible_collision_box_cm": [
+        184,
+        54,
+        88
+      ],
+      "position": [
+        421,
+        -300,
+        0
+      ],
+      "yaw": 90
+    },
+    "Phase8C_ReadingBench": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_ReadingBench",
+      "position": [
+        421,
+        -300,
+        0
+      ],
+      "yaw": 90,
+      "physical_collision": true,
+      "cover": null
+    },
+    "Phase8C_ReadingSideTable_Collision": {
+      "invisible_collision_box_cm": [
+        42,
+        42,
+        44
+      ],
+      "position": [
+        359,
+        -392,
+        0
+      ],
+      "yaw": 0
+    },
+    "Phase8C_ReadingSideTable": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_SideTable",
+      "position": [
+        359,
+        -392,
+        0
+      ],
+      "yaw": 0,
+      "physical_collision": true,
+      "cover": null
+    },
+    "Phase8C_ReadingPottedPlant": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_BroadleafPot",
+      "position": [
+        359,
+        -392,
+        44.8
+      ],
+      "yaw": 27,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_StockingCrate": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_RecordStockCrate",
+      "position": [
+        383,
+        -102,
+        0
+      ],
+      "yaw": 164,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_BentwoodStool": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_ListeningStool",
+      "position": [
+        -40,
+        290,
+        0
+      ],
+      "yaw": 7,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_BentwoodStool_Right": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_ListeningStool",
+      "position": [
+        230,
+        290,
+        0
+      ],
+      "yaw": -9,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_WallJacket_01": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame",
+      "position": [
+        449,
+        -318,
+        158
+      ],
+      "yaw": 90,
+      "physical_collision": false,
+      "cover": "RS002"
+    },
+    "Phase8C_WallJacket_02": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame",
+      "position": [
+        449,
+        -254,
+        158
+      ],
+      "yaw": 90,
+      "physical_collision": false,
+      "cover": "RS006"
+    },
+    "Phase8C_WallJacket_03": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame",
+      "position": [
+        -80,
+        599,
+        204
+      ],
+      "yaw": 180,
+      "physical_collision": false,
+      "cover": "RS009"
+    },
+    "Phase8C_WallJacket_04": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame",
+      "position": [
+        62,
+        599,
+        218
+      ],
+      "yaw": 180,
+      "physical_collision": false,
+      "cover": "RS012"
+    },
+    "Phase8C_WallJacket_05": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame",
+      "position": [
+        186,
+        599,
+        204
+      ],
+      "yaw": 180,
+      "physical_collision": false,
+      "cover": "RS010"
+    },
+    "Phase8C_RecordFlipIsland": {
+      "asset": "/Game/RecordShop/Art/Environment/Furniture/Phase8C/Meshes/SM_8C_LPFlipIsland",
+      "position": [
+        -175,
+        -110,
+        0
+      ],
+      "yaw": 0,
+      "physical_collision": true,
+      "cover": null
+    }
+  },
+  "mesh_changes": [],
+  "hidden": [
+    {
+      "name": "GB_Floor",
+      "collision_preserved": true
+    },
+    {
+      "name": "GB_BarCounter",
+      "collision_preserved": true
+    },
+    {
+      "name": "Shop_CounterTop",
+      "collision_preserved": true
+    },
+    {
+      "name": "GB_Speaker_L",
+      "collision_preserved": false
+    },
+    {
+      "name": "GB_Speaker_R",
+      "collision_preserved": false
+    },
+    {
+      "name": "GB_CafeCounter",
+      "collision_preserved": false
+    },
+    {
+      "name": "GB_CoffeeMachine",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_CounterSlat_-100",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_CounterSlat_-65",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_CounterSlat_-30",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_CounterSlat_5",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_CounterSlat_40",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_CounterSlat_75",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_CounterSlat_110",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_CounterSlat_145",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_CounterSlat_180",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_CounterSlat_215",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_CounterSlat_250",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_CounterSlat_285",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_CounterSlat_320",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_GB_Speaker_L_Driver0",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_GB_Speaker_L_Cone0",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_GB_Speaker_L_Driver1",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_GB_Speaker_L_Cone1",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_GB_Speaker_R_Driver0",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_GB_Speaker_R_Cone0",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_GB_Speaker_R_Driver1",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_GB_Speaker_R_Cone1",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_Amplifier",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_AmpKnob0",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_AmpKnob1",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_AmpKnob2",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_AlbumFrame0",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_AlbumSleeve0",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_WallRecord0",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_WallLabel0",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_AlbumFrame1",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_AlbumSleeve1",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_WallRecord1",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_WallLabel1",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_AlbumFrame2",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_AlbumSleeve2",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_WallRecord2",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_WallLabel2",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_RecordBin",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_BinSleeve0",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_BinSleeve1",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_BinSleeve2",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_BinSleeve3",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_BinSleeve4",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_BinSleeve5",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_BinSleeve6",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_BinSleeve7",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_BinSleeve8",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_LightRail0",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_PendantStem00",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_PendantShade00",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_PendantStem01",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_PendantShade01",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_LightRail1",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_PendantStem10",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_PendantShade10",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_PendantStem11",
+      "collision_preserved": false
+    },
+    {
+      "name": "Shop_PendantShade11",
+      "collision_preserved": false
+    },
+    {
+      "name": "GB_CustomerSeat_01",
+      "collision_preserved": true
+    },
+    {
+      "name": "Shop_StoolSeat0",
+      "collision_preserved": true
+    },
+    {
+      "name": "Shop_StoolStem0",
+      "collision_preserved": true
+    },
+    {
+      "name": "Shop_StoolBase0",
+      "collision_preserved": true
+    },
+    {
+      "name": "Shop_StoolFootrest0",
+      "collision_preserved": true
+    },
+    {
+      "name": "Shop_StoolSeat1",
+      "collision_preserved": true
+    },
+    {
+      "name": "Shop_StoolStem1",
+      "collision_preserved": true
+    },
+    {
+      "name": "Shop_StoolBase1",
+      "collision_preserved": true
+    },
+    {
+      "name": "Shop_StoolFootrest1",
+      "collision_preserved": true
+    }
+  ],
+  "island_interaction": {
+    "actor": "BP_RecordShelf_CentralIsland",
+    "profile": "Custom",
+    "source": "/Game/RecordShop/Maps/Greybox/L_RecordShop_Greybox.L_RecordShop_Greybox:PersistentLevel.BP_RecordShelf_C_3.InteractionVolume"
+  },
+  "protected_anchors": [
+    "BP_RecordShelf_01",
+    "BP_RecordShelf_02",
+    "BP_RecordShelf_03",
+    "BP_RecordShelf_CentralIsland",
+    "BP_Turntable",
+    "CAM_Dialogue",
+    "CAM_Listening",
+    "CAM_RecordSelection",
+    "Camera_CustomerConversation",
+    "Camera_CustomerResult",
+    "Camera_ListeningBar",
+    "Camera_PresentationRecord",
+    "Camera_PresentationShelf",
+    "Camera_PresentationShop",
+    "PlayerStart_Greybox",
+    "ShopDoorPivot_Left",
+    "ShopDoorPivot_Right",
+    "TP_CustomerEntry",
+    "TP_CustomerExit",
+    "TP_CustomerSeat",
+    "TP_CustomerSpawn",
+    "TP_DialogueStand",
+    "TP_RecordBrowse",
+    "TP_TurntableInteract"
+  ],
+  "map": "/Game/RecordShop/Maps/Greybox/L_RecordShop_Greybox"
+}

@@ -5,23 +5,27 @@
   "quit_game": "게임 종료",
   "pages": [
     {"phase":"EndingDialogue","title":"마지막 영업을 마치고","body":"마지막 손님이 가게를 나섰다.\n부모님에게서 짧은 연락이 왔다.","action":"계속"},
-    {"phase":"EndingDialogue","title":"부모님에게서 온 연락","body":"오늘이 마지막 날이네.\n일주일 동안 가게 맡아줘서 고마워.\n마감하면 편히 쉬렴.","action":"계속"},
+    {"phase":"EndingDialogue","title":"부모님에게서 온 연락","body":"오늘이 마지막 날이네.\n닷새 동안 가게 맡아줘서 고마워.\n마감하면 편히 쉬렴.","action":"계속"},
     {"phase":"EndingDialogue","title":"답장","body":"오늘 손님도 다 다녀가셨어요.\n이제 마감할게요.","action":"계속"},
-    {"phase":"EndingCompletion","title":"일주일의 운영을 마쳤습니다.","body":"","action":"크레딧 보기"},
+    {"phase":"EndingCompletion","title":"닷새의 운영을 마쳤습니다.","body":"","action":"크레딧 보기"},
     {"phase":"Credits","title":"만든 사람들","body":"정우빈 — Integration / Core Flow / Camera\n전찬 — Interaction / Recommendation / Turntable\n주정은 — NPC / AI / Animation\n조현우 — UI / 2D / Audio / Presentation\n김민서 — Environment / 3D / Lighting\n박준혁 — Dialogue / Data / Narrative","action":"다음"},
-    {"phase":"Credits","title":"음악과 아트","body":"오리지널 음악 — RecordShop 로컬 합성 음원\nRS001~RS006: 프로젝트의 재현 가능한 합성·편곡 소스\n\nRS004~RS006 커버 — 코드 기반 벡터 일러스트\n제작 지원 — OpenAI Codex for RecordShop\n\n글꼴 — NanumGothic\nCopyright (c) 2010, NHN Corporation\nSIL Open Font License 1.1","action":"다음"},
+    {"phase":"Credits","title":"음악과 아트","body":"음악 RS001~RS012 — RecordShop 팀 · 제작 도구 Suno\n게임 속 음반 아티스트는 가상의 이름입니다.\n커버 RS001~RS012 — RecordShop 오리지널 일러스트\n제작 지원 — OpenAI Codex for RecordShop\n\nNanumGothic — Sandoll Communications Inc.\nCopyright (c) 2010, 2011 NHN Corporation\nSIL Open Font License 1.1","action":"다음"},
     {"phase":"Credits","title":"Unreal Engine","body":"RecordShop uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.\n\nUnreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.","action":"다음"},
-    {"phase":"Credits","title":"외부 에셋","body":"Cigar_room / Fab Vintage Stereo\nShopOwner·Customer01 모델 및 외부 애니메이션\n\n제작자·배포처·라이선스 확인 중","action":"다음"},
+    {"phase":"Credits","title":"외부 에셋","body":"Cigar Room Environment — Hane Studios\nVintage Stereo Hi-Fi Stack w/ Speakers — Glowbox3D\nFab 공개 라이선스 CC BY 4.0 · 출처와 변경 내역은 배포본 고지 참조\n\nUE5 Mannequin 이동 애니메이션 — Epic Games\n감상·반응 애니메이션 — Adobe Mixamo","action":"다음"},
     {"phase":"Credits","title":"함께해 주셔서 고맙습니다.","body":"","action":"타이틀로"}
   ],
   "credits_sources": [
     {"asset":"Unreal Engine","source":"https://www.unrealengine.com/eula/unreal","status":"REQUIRED_NOTICE_INCLUDED_RELEASE_REVIEW_REQUIRED"},
-    {"asset":"NanumGothic","source":"Content/RecordShop/Licenses/NanumGothic_License.txt","license":"SIL Open Font License 1.1","status":"NOTICE_CONFIRMED"},
-    {"asset":"RS001-RS003 audio","source":"ArtSource/Audio/Music/compose_music.py","status":"LOCAL_ORIGINAL_PROVENANCE"},
-    {"asset":"RS004-RS006 audio","source":"ArtSource/Audio/Music/expansion-audio-provenance.json","status":"LOCAL_ORIGINAL_PROVENANCE"},
+    {"asset":"NanumGothic","source":"Content/RecordShop/Licenses/NanumGothic_OFL_Full.txt","supplemental_notice":"Content/RecordShop/Licenses/ThirdParty_Credits.txt","author":"Sandoll Communications Inc.","license":"SIL Open Font License 1.1","status":"NOTICE_CONFIRMED"},
+    {"asset":"RS001-RS012 audio","source":"ArtSource/Audio/Music/Suno/","tool":"Suno","terms":"https://suno.com/terms","status":"TEAM_ATTESTED_PAID_CREATION_ACCOUNT_EVIDENCE_PENDING"},
+    {"asset":"RS001-RS003 covers","source":"ArtSource/Records/Covers/provenance_rs001_rs003.json","status":"LOCAL_ORIGINAL_PROVENANCE"},
     {"asset":"RS004-RS006 covers","source":"ArtSource/Records/Covers/provenance.json","status":"LOCAL_ORIGINAL_PROVENANCE"},
-    {"asset":"Cigar_room","source":"existing namespace/import metadata","status":"CREDIT_VERIFICATION_REQUIRED"},
-    {"asset":"Fab/Vintage_Stereo_Hi-Fi_Stack_w__Speakers","source":"existing namespace/dependency","status":"CREDIT_VERIFICATION_REQUIRED"},
-    {"asset":"ShopOwner/Customer01 models and Talking/SendingFax/MM/MF animations","source":"existing import/source manifest; contributor is not upstream rights proof","status":"CREDIT_VERIFICATION_REQUIRED"}
+    {"asset":"Cigar Room Environment","source":"https://www.fab.com/listings/4da78da6-44b3-4adf-8883-219fe17b44d4","author":"Hane Studios","public_listing_license":"CC BY 4.0","integration_evidence":"d28b4fa","status":"PUBLIC_LISTING_AND_INTEGRATION_LICENSE_CONFIRMED"},
+    {"asset":"Vintage Stereo Hi-Fi Stack w/ Speakers","source":"https://www.fab.com/listings/1afd7fc3-779b-472c-972e-aee662096a80","author":"Glowbox3D","public_listing_license":"CC BY 4.0","status":"PUBLIC_LISTING_CONFIRMED_ACQUISITION_UNVERIFIED"},
+    {"asset":"UE5 Mannequin locomotion","source":"UE5.8 Third Person template shared Characters content; 36 exact import filename and hash matches","author":"Epic Games","license":"Unreal Engine EULA, Examples","status":"ENGINE_EXAMPLES_PROVENANCE_CONFIRMED"},
+    {"asset":"Shared customer listening/reaction animations and retargets","source":"https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html","author":"Adobe Mixamo","integration_evidence":"1b25316 and 8c51260","license":"Adobe Terms, embedded game use","status":"ADOBE_MIXAMO_PROVENANCE_CONFIRMED"},
+    {"asset":"ShopOwner/Customer01/Customer02/Customer03 models","source":"Team creation and project-use confirmation; ShopOwner reconstruction manifest and root-normalized Customer02/Customer03 FBX imports","status":"TEAM_ATTESTED_PROJECT_USE"},
+    {"asset":"Team-created Talking, SendingFax and derived gestures","source":"Team creation and project-use confirmation; production animation references","status":"TEAM_ATTESTED_PROJECT_USE"},
+    {"asset":"Turntable control SFX","source":"Team creation and project-use confirmation; ArtSource/Audio/SFX/S_TurntableControl.wav matches SoundWave import hash","status":"TEAM_ATTESTED_PROJECT_USE"}
   ]
 }

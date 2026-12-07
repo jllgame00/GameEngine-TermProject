@@ -8,7 +8,7 @@ def exercise_opening(world, flow, pc, pawn, advance, capture=None):
     assert not flow.get_editor_property('TutorialComplete')
     assert flow.get_editor_property('PrologueStage') == 1
     pages = (
-        (1, 'ShelfPresentationCamera', '부모님이 일주일 동안 가게를 비우신다. 그동안 내가 이 작은 레코드숍을 맡는다.', '메모 읽기'),
+        (1, 'ShelfPresentationCamera', '부모님이 닷새 동안 가게를 비우신다. 그동안 내가 이 작은 레코드숍을 맡는다.', '메모 읽기'),
         (2, 'RecordPresentationCamera', '아직 가게 일이 익숙하지 않겠지만,\n손님의 이야기를 듣고 어울리는 음악을 골라주면 된단다.\n오늘이 첫날이야.', '가게 둘러보기'),
     )
     for stage, camera, expected, action in pages:

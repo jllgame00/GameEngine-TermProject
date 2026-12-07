@@ -1,0 +1,495 @@
+{
+  "source": "Saved/Phase8C/MapAudit-223450/result.json",
+  "groups": {
+    "GB_Floor": {
+      "position_cm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "extent_cm": [
+        450.0,
+        600.0,
+        10.0
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cube.Cube",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "GB_Wall_Left": {
+      "position_cm": [
+        -460.0,
+        0.0,
+        165.0
+      ],
+      "extent_cm": [
+        10.0,
+        600.0,
+        165.0
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cube.Cube",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Teal.M_Shop_Teal"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "GB_Wall_Right": {
+      "position_cm": [
+        460.0,
+        0.0,
+        165.0
+      ],
+      "extent_cm": [
+        10.0,
+        600.0,
+        165.0
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cube.Cube",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Teal.M_Shop_Teal"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "GB_Wall_Back": {
+      "position_cm": [
+        0.0,
+        610.0,
+        165.0
+      ],
+      "extent_cm": [
+        460.0,
+        10.0,
+        165.0
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cube.Cube",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Teal.M_Shop_Teal"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "GB_CustomerSeat_01": {
+      "position_cm": [
+        -40.0,
+        290.0,
+        31.0
+      ],
+      "extent_cm": [
+        21.0,
+        21.0,
+        31.0
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "materials": [
+            "/Engine/EngineMaterials/DefaultMaterial.DefaultMaterial"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": false,
+          "nav": "True"
+        }
+      ]
+    },
+    "GB_RecordShelf_01": {
+      "position_cm": [
+        -390.0,
+        -290.0,
+        102.369
+      ],
+      "extent_cm": [
+        33.442,
+        164.792,
+        159.336
+      ],
+      "meshes": [
+        {
+          "mesh": "/Game/Cigar_room/Meshes/SM_bar_shelf_shelf_008.SM_bar_shelf_shelf_008",
+          "materials": [
+            "/Game/Cigar_room/Materials/M_bar_shelf1_p3.M_bar_shelf1_p3",
+            "/Game/Cigar_room/Materials/M_bar_shelf1_p2.M_bar_shelf1_p2",
+            "/Game/Cigar_room/Materials/M_bar_shelf1_p1.M_bar_shelf1_p1",
+            "/Game/Cigar_room/Materials/M_bar_shelf_tile.M_bar_shelf_tile"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "GB_RecordShelf_02": {
+      "position_cm": [
+        -390.0,
+        40.0,
+        102.369
+      ],
+      "extent_cm": [
+        33.442,
+        164.792,
+        159.336
+      ],
+      "meshes": [
+        {
+          "mesh": "/Game/Cigar_room/Meshes/SM_bar_shelf_shelf_008.SM_bar_shelf_shelf_008",
+          "materials": [
+            "/Game/Cigar_room/Materials/M_bar_shelf1_p3.M_bar_shelf1_p3",
+            "/Game/Cigar_room/Materials/M_bar_shelf1_p2.M_bar_shelf1_p2",
+            "/Game/Cigar_room/Materials/M_bar_shelf1_p1.M_bar_shelf1_p1",
+            "/Game/Cigar_room/Materials/M_bar_shelf_tile.M_bar_shelf_tile"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "GB_RecordShelf_03": {
+      "position_cm": [
+        -410.0,
+        250.0,
+        39.204
+      ],
+      "extent_cm": [
+        35.688,
+        35.808,
+        51.079
+      ],
+      "meshes": [
+        {
+          "mesh": "/Game/Cigar_room/Meshes/SM_book_shelf1_Circle_102.SM_book_shelf1_Circle_102",
+          "materials": [
+            "/Game/Cigar_room/Materials/M_book_shelf1_mod.M_book_shelf1_mod",
+            "/Game/Cigar_room/Materials/M_book_shelf1.M_book_shelf1"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "Shop_Ceiling": {
+      "position_cm": [
+        0.0,
+        0.0,
+        335.0
+      ],
+      "extent_cm": [
+        460.0,
+        620.0,
+        6.0
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cube.Cube",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Plaster.M_Shop_Plaster"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "Shop_StoolSeat0": {
+      "position_cm": [
+        -40.0,
+        290.0,
+        62.0
+      ],
+      "extent_cm": [
+        21.0,
+        21.0,
+        4.0
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "Shop_StoolSeat1": {
+      "position_cm": [
+        230.0,
+        290.0,
+        62.0
+      ],
+      "extent_cm": [
+        21.0,
+        21.0,
+        4.0
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cylinder.Cylinder",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "Shop_AlbumFrame0": {
+      "position_cm": [
+        -180.0,
+        594.0,
+        217.0
+      ],
+      "extent_cm": [
+        53.0,
+        2.0,
+        53.0
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cube.Cube",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "Shop_AlbumSleeve0": {
+      "position_cm": [
+        -180.0,
+        591.0,
+        217.0
+      ],
+      "extent_cm": [
+        48.0,
+        1.0,
+        48.0
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cube.Cube",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Sleeve.M_Shop_Sleeve"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "Shop_AlbumFrame1": {
+      "position_cm": [
+        50.0,
+        594.0,
+        217.0
+      ],
+      "extent_cm": [
+        53.0,
+        2.0,
+        53.0
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cube.Cube",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "Shop_AlbumSleeve1": {
+      "position_cm": [
+        50.0,
+        591.0,
+        217.0
+      ],
+      "extent_cm": [
+        48.0,
+        1.0,
+        48.0
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cube.Cube",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Plaster.M_Shop_Plaster"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "Shop_AlbumFrame2": {
+      "position_cm": [
+        280.0,
+        594.0,
+        217.0
+      ],
+      "extent_cm": [
+        53.0,
+        2.0,
+        53.0
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cube.Cube",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Walnut.M_Shop_Walnut"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "Shop_AlbumSleeve2": {
+      "position_cm": [
+        280.0,
+        591.0,
+        217.0
+      ],
+      "extent_cm": [
+        48.0,
+        1.0,
+        48.0
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cube.Cube",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Teal.M_Shop_Teal"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "Shop_PendantShade00": {
+      "position_cm": [
+        -210.0,
+        -250.0,
+        281.0
+      ],
+      "extent_cm": [
+        23.0,
+        23.0,
+        12.5
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cone.Cone",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "Shop_PendantShade01": {
+      "position_cm": [
+        210.0,
+        -250.0,
+        281.0
+      ],
+      "extent_cm": [
+        23.0,
+        23.0,
+        12.5
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cone.Cone",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "Shop_PendantShade10": {
+      "position_cm": [
+        -210.0,
+        270.0,
+        281.0
+      ],
+      "extent_cm": [
+        23.0,
+        23.0,
+        12.5
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cone.Cone",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    },
+    "Shop_PendantShade11": {
+      "position_cm": [
+        210.0,
+        270.0,
+        281.0
+      ],
+      "extent_cm": [
+        23.0,
+        23.0,
+        12.5
+      ],
+      "meshes": [
+        {
+          "mesh": "/Engine/BasicShapes/Cone.Cone",
+          "materials": [
+            "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shop_Charcoal.M_Shop_Charcoal"
+          ],
+          "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+          "visible": true,
+          "nav": "True"
+        }
+      ]
+    }
+  }
+}

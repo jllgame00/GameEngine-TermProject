@@ -1,0 +1,286 @@
+{
+  "Interior-1": {
+    "sheet": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Comparisons/Interior-1.jpg",
+    "sha256": "9d5cf80dbe65ee4bdda3f5ea199494c78af8dd0c411717d4895c1b63003115ab",
+    "pairs": [
+      {
+        "view": "Morning-inside-to-entrance",
+        "caption": "매장 안에서 출입문 방향",
+        "before": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Views/Morning-inside-to-entrance.jpg",
+        "after": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Morning-inside-to-entrance.jpg",
+        "eye_cm": [
+          162.0,
+          170.0,
+          162.0
+        ],
+        "target_cm": [
+          -10,
+          -608,
+          138
+        ],
+        "fov_deg": 73.0,
+        "visible_lighting": [
+          "Morning"
+        ]
+      },
+      {
+        "view": "Morning-entrance-inward",
+        "caption": "출입구에서 카운터 방향",
+        "before": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Views/Morning-entrance-inward.jpg",
+        "after": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Morning-entrance-inward.jpg",
+        "eye_cm": [
+          -20.0,
+          -519.0,
+          163.0
+        ],
+        "target_cm": [
+          13,
+          255,
+          144
+        ],
+        "fov_deg": 78.0,
+        "visible_lighting": [
+          "Morning"
+        ]
+      },
+      {
+        "view": "Morning-center-diagonal",
+        "caption": "중앙 매대와 청음대",
+        "before": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Views/Morning-center-diagonal.jpg",
+        "after": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Morning-center-diagonal.jpg",
+        "eye_cm": [
+          304.0,
+          -396.0,
+          177.0
+        ],
+        "target_cm": [
+          -121,
+          174,
+          138
+        ],
+        "fov_deg": 78.0,
+        "visible_lighting": [
+          "Morning"
+        ]
+      }
+    ]
+  },
+  "Interior-2": {
+    "sheet": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Comparisons/Interior-2.jpg",
+    "sha256": "30a94cc7c395054ba4ba6cc42e383461812c5bd3d2855934486e13bb9f4a87fc",
+    "pairs": [
+      {
+        "view": "Morning-counter-turntable",
+        "caption": "청음대와 턴테이블",
+        "before": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Views/Morning-counter-turntable.jpg",
+        "after": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Morning-counter-turntable.jpg",
+        "eye_cm": [
+          -221.0,
+          87.0,
+          178.0
+        ],
+        "target_cm": [
+          90,
+          394,
+          117
+        ],
+        "fov_deg": 67.0,
+        "visible_lighting": [
+          "Morning"
+        ]
+      },
+      {
+        "view": "Morning-dialogue-camera",
+        "caption": "대화 카메라 위치에서 본 매장",
+        "before": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Views/Morning-dialogue-camera.jpg",
+        "after": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Morning-dialogue-camera.jpg",
+        "eye_cm": [
+          176.0,
+          365.0,
+          158.0
+        ],
+        "target_cm": [
+          73,
+          212,
+          138
+        ],
+        "fov_deg": 63.0,
+        "visible_lighting": [
+          "Morning"
+        ]
+      },
+      {
+        "view": "Morning-explore-camera",
+        "caption": "탐색 카메라 위치에서 본 매장",
+        "before": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Views/Morning-explore-camera.jpg",
+        "after": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Morning-explore-camera.jpg",
+        "eye_cm": [
+          -140.0,
+          558.0000187819,
+          139.2886078563
+        ],
+        "target_cm": [
+          -140,
+          58.0000187819,
+          69.0181903551
+        ],
+        "fov_deg": 90.0,
+        "visible_lighting": [
+          "Morning"
+        ]
+      }
+    ]
+  },
+  "Exterior": {
+    "sheet": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Comparisons/Exterior.jpg",
+    "sha256": "4600863301cdababd2c075e02ebdd838049f169672d4aaced17567a6bd142e87",
+    "pairs": [
+      {
+        "view": "Morning-street-wide",
+        "caption": "보도 건너에서 본 전면",
+        "before": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Views/Morning-street-wide.jpg",
+        "after": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Morning-street-wide.jpg",
+        "eye_cm": [
+          196.0,
+          -1655.0,
+          199.0
+        ],
+        "target_cm": [
+          -15,
+          -599,
+          212
+        ],
+        "fov_deg": 74.0,
+        "visible_lighting": [
+          "Morning"
+        ]
+      },
+      {
+        "view": "Morning-street-frontage",
+        "caption": "출입문과 쇼윈도",
+        "before": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Views/Morning-street-frontage.jpg",
+        "after": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Morning-street-frontage.jpg",
+        "eye_cm": [
+          190.0,
+          -1125.0,
+          180.0
+        ],
+        "target_cm": [
+          -10,
+          -599,
+          151
+        ],
+        "fov_deg": 72.0,
+        "visible_lighting": [
+          "Morning"
+        ]
+      },
+      {
+        "view": "Closing-street-frontage",
+        "caption": "마감 조명의 출입문과 쇼윈도",
+        "before": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Views/Closing-street-frontage.jpg",
+        "after": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Closing-street-frontage.jpg",
+        "eye_cm": [
+          190.0,
+          -1125.0,
+          180.0
+        ],
+        "target_cm": [
+          -10,
+          -599,
+          151
+        ],
+        "fov_deg": 72.0,
+        "visible_lighting": [
+          "Closing"
+        ]
+      }
+    ]
+  },
+  "Lighting": {
+    "sheet": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Comparisons/Lighting.jpg",
+    "sha256": "30db0a05e4a45eeab531eeac8488092c82a7ac06f237af6f7fc3292929cf2a2d",
+    "pairs": [
+      {
+        "view": "Morning-center-diagonal",
+        "caption": "오전",
+        "before": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Views/Morning-center-diagonal.jpg",
+        "after": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Morning-center-diagonal.jpg",
+        "eye_cm": [
+          304.0,
+          -396.0,
+          177.0
+        ],
+        "target_cm": [
+          -121,
+          174,
+          138
+        ],
+        "fov_deg": 78.0,
+        "visible_lighting": [
+          "Morning"
+        ]
+      },
+      {
+        "view": "Rain-center-diagonal",
+        "caption": "비",
+        "before": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Views/Rain-center-diagonal.jpg",
+        "after": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Rain-center-diagonal.jpg",
+        "eye_cm": [
+          304.0,
+          -396.0,
+          177.0
+        ],
+        "target_cm": [
+          -121,
+          174,
+          138
+        ],
+        "fov_deg": 78.0,
+        "visible_lighting": [
+          "Rain"
+        ]
+      },
+      {
+        "view": "Sunset-center-diagonal",
+        "caption": "노을",
+        "before": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Views/Sunset-center-diagonal.jpg",
+        "after": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Sunset-center-diagonal.jpg",
+        "eye_cm": [
+          304.0,
+          -396.0,
+          177.0
+        ],
+        "target_cm": [
+          -121,
+          174,
+          138
+        ],
+        "fov_deg": 78.0,
+        "visible_lighting": [
+          "Sunset"
+        ]
+      },
+      {
+        "view": "Closing-center-diagonal",
+        "caption": "마감",
+        "before": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Views/Closing-center-diagonal.jpg",
+        "after": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Views/Closing-center-diagonal.jpg",
+        "eye_cm": [
+          304.0,
+          -396.0,
+          177.0
+        ],
+        "target_cm": [
+          -121,
+          174,
+          138
+        ],
+        "fov_deg": 78.0,
+        "visible_lighting": [
+          "Closing"
+        ]
+      }
+    ]
+  }
+}

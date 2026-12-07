@@ -1,10 +1,11 @@
 """Observe one contiguous production cycle; no downstream function/event injection.
 
 Tutorial instructions, original C01 presentation and shared catalogue are used. Enhanced Input IA_Interact,
-Slate navigation/Enter and native Windows Enter messages are synthetic.
-Use --rendered --windowed for native Result Enter or --result-navigation for
-NullRHI virtual-user Tab/Enter. Both assert production focus without setting it.
-Set MVP_NATIVE_UI=1 with --rendered --windowed for native Enter on EVERY button,
+Slate navigation/Enter and native Windows Enter messages are synthetic. Mesh
+controls use a rendered cursor trace with the Production primitive delegates.
+Use --rendered --windowed for native Result Enter or --rendered --result-navigation
+for virtual-user Tab/Enter. Both assert production focus without setting it.
+Set MVP_NATIVE_UI=1 with --rendered --windowed for native Enter on widget buttons,
 without a WidgetInteraction component. MVP_NATIVE_SIZE defaults to 1280x720.
 Run MVP_TURNTABLE_APPROACH=left/right/oblique with record choices 1/2/3
 and RPM 33/45/78 for the contact matrix. Side offsets default to80cm;
@@ -24,6 +25,9 @@ from pathlib import Path
 from datetime import datetime,timezone
 import unreal
 ROOT=Path(unreal.Paths.project_dir());sys.path.insert(0,str(ROOT/'Scripts/Unreal'))
+from customer_identity_support import TUTORIAL
+from record_expansion_support import RECORD_IDS
+from physical_turntable_validation import LISTENING, PARTS, mouse_key, use_physical_part
 OUT=Path(os.environ['MVP_RESULT'])
 NATIVE_UI=os.environ.get('MVP_NATIVE_UI')=='1'
 FLOW='/Game/RecordShop/Core/Flow/BP_GameFlowManager'
@@ -37,12 +41,16 @@ CUSTOMER='/Game/RecordShop/Characters/Customers/Common/BP_Customer'
 R={'complete':False,'pass':False,'started_utc':datetime.now(timezone.utc).isoformat(),'stages':[],'compiles':{},'fixture':'production TUTORIAL instructions, C01 presentation and shared catalogue; no saved fixture','input':'synthetic Enhanced Input IA_Interact + synthetic Slate Enter; Result uses native Windows Enter or virtual Slate Tab/Enter with production focus asserted; pawn positioned for collision; customer route untouched'}
 CHOICE=int(os.environ.get('MVP_RECORD_CHOICE','1'))
 assert CHOICE in (1,2,3)
+# Preserve the BEST/GOOD/POOR runner choice while deriving the onscreen slot from the official catalogue.
+EXPECTED_RECORD=TUTORIAL['candidates'][CHOICE-1]
+SLEEVE_SLOT=RECORD_IDS.index(EXPECTED_RECORD)+1
 EXPECTED_SCORE={1:3,2:2,3:0}[CHOICE]
 EXPECTED_CATEGORY={1:'최고의 선택',2:'좋은 선택',3:'아쉬운 선택'}[CHOICE]
 from narrative_validation_support import text_literal,struct_value
 import json
 OWNER_LINES=[text_literal(row['Text']) for row in json.loads(unreal.DataTableFunctionLibrary.export_data_table_to_json_string(unreal.load_asset('/Game/RecordShop/Data/Narrative/DT_TutorialDialogue')))]
 R['record_choice']=CHOICE
+R['sleeve_slot']=SLEEVE_SLOT
 if NATIVE_UI:
  assert os.environ.get('MVP_RESULT_NAVIGATION')!='1', 'Native UI requires --rendered --windowed'
  assert '-renderoffscreen' not in unreal.SystemLibrary.get_command_line().lower()
@@ -362,10 +370,17 @@ def run():
  yield from capture('customer-waiting')
  shelf=unreal.GameplayStatics.get_all_actors_of_class(world,cls(SHELF))[0]
  yield from interact(shelf,SU);mark('Shelf interaction -> record selection UI')
+ selection=widgets(SU)[0]
+ assert list(map(str,selection.get_editor_property('ResolvedCandidateIDs')))==RECORD_IDS
  yield from capture('record-selection')
- yield from click(widgets(SU)[0],f'BTN_LP0{CHOICE}')
+ yield from click(selection,f'BTN_LP0{SLEEVE_SLOT}')
+ assert widgets(SU)==[selection] and pc.get_editor_property('show_mouse_cursor')
+ assert selection.get_editor_property('BrowsedIndex')==SLEEVE_SLOT
+ assert str(struct_value(selection.get_editor_property('BrowsedRecord'),'RecordID'))==EXPECTED_RECORD
+ state(2);assert not flow.get_editor_property('RawScoreAvailable')
+ yield from click(selection,'RecommendButton')
  tt=unreal.GameplayStatics.get_all_actors_of_class(world,cls(TT))[0]
- assert tt.get_editor_property('HasRecord');assert f'RS00{CHOICE}' in tt.get_editor_property('CurrentRecord').export_text();assert not widgets(SU);state(3)
+ assert tt.get_editor_property('HasRecord');assert str(struct_value(tt.get_editor_property('CurrentRecord'),'RecordID'))==EXPECTED_RECORD;assert not widgets(SU);state(3)
  assert flow.get_editor_property('RawScoreAvailable')
  assert flow.get_editor_property('RawRecommendationScore')==EXPECTED_SCORE
  mark('Record selected -> shelf -> GameFlow -> Turntable.SetRecord',record=tt.get_editor_property('CurrentRecord').export_text())
@@ -389,22 +404,21 @@ def run():
    obstacle=statics.call_method('FinishSpawningActor',args=(obstacle,transform,scaling))
    R['obstacle_fixture']={'transform':obstacle.get_actor_transform().export_text(),'bounds':[v.export_text() for v in obstacle.get_actor_bounds(True)],'collision':str(obstacle.static_mesh_component.get_collision_enabled()),'provenance':'Unsaved diagnostic obstruction; removed before the natural continuation'};save()
   yield from interact(tt,TU)
-  panel=widgets(TU)[0];button=panel.get_editor_property('BTN_OpenLid')
-  assert not button.get_is_enabled()
-  # Native Enter cannot dispatch an unready OpenLid, even when focus is requested.
-  button.set_keyboard_focus();yield from native_enter()
+  panel=widgets(TU)[0];lid=tt.get_editor_property('Lid')
+  assert lid.get_collision_enabled()==unreal.CollisionEnabled.NO_COLLISION
+  lid.get_editor_property('on_clicked').broadcast(lid,mouse_key())
   assert tt.get_editor_property('TurntableStep')==0
   deadline=time.monotonic()+(.1 if preflight=='cancel' else 4.6)
   samples=[]
   while time.monotonic()<deadline:
    samples.append({'location':pawn.get_actor_location().export_text(),'speed':pawn.get_velocity().length(),'ready':tt.get_editor_property('OwnerContactReady')})
-   assert not button.get_is_enabled() and not tt.get_editor_property('OwnerContactReady')
+   assert lid.get_collision_enabled()==unreal.CollisionEnabled.NO_COLLISION and not tt.get_editor_property('OwnerContactReady')
    assert tt.get_editor_property('TurntableStep')==0 and tt.get_editor_property('OwnerMontageRemaining')==0
    yield
   yield from capture('approach-'+preflight+'-feedback')
   if preflight!='cancel':
    assert tt.get_editor_property('OwnerAlignmentRemaining')==0
-   note=button.get_parent().get_all_children()[-1]
+   note=panel.get_editor_property('PhysicalHint')
    assert isinstance(note,unreal.TextBlock) and '조작 위치에 닿지 않습니다.' in str(note.get_text())
   yield from native_enter(0x1B,0x01)
   assert not widgets(TU) and not pc.get_editor_property('show_mouse_cursor') and pc.get_view_target()==pawn
@@ -435,13 +449,13 @@ def run():
    assert not widgets(TU) and not pc.get_editor_property('show_mouse_cursor')
   os.environ['MVP_TURNTABLE_APPROACH']='front'
  yield from interact(tt,TU);mark('Turntable interaction -> UI')
- assert pc.get_view_target()==tt.get_editor_property('ListeningCamera')
+ assert pc.get_view_target()==tt and tt.get_editor_property('PhysicalCamera').is_active()
  if os.environ.get('MVP_CONTACT_VIEW')=='side':
-  camera=tt.get_editor_property('ListeningCamera')
-  R['contact_view']={'provenance':'Supplemental unsaved runtime ListeningCamera framing; ordinary input handlers, no state or player alignment injection','original_transform':camera.get_actor_transform().export_text()}
+  camera=tt.get_editor_property('PhysicalCamera')
+  R['contact_view']={'provenance':'Supplemental unsaved operation camera framing; no state or player alignment injection','original_transform':camera.get_world_transform().export_text()}
   location=unreal.Vector(280,245,165)
-  camera.set_actor_location_and_rotation(location,unreal.MathLibrary.find_look_at_rotation(location,unreal.Vector(80,350,115)),False,True)
-  camera.get_component_by_class(unreal.CameraComponent).set_field_of_view(58)
+  camera.set_world_location_and_rotation(location,unreal.MathLibrary.find_look_at_rotation(location,unreal.Vector(80,350,115)),False,True)
+  camera.set_field_of_view(58)
  owner_mesh=pawn.get_component_by_class(unreal.SkeletalMeshComponent)
  assert owner_mesh.get_editor_property('skeletal_mesh_asset').get_name()=='SKM_ShopOwner1'
  owner_anim=owner_mesh.get_anim_instance()
@@ -454,7 +468,7 @@ def run():
   position=pawn.get_actor_location()
   now=time.monotonic()
   alignment.append({'position':position.export_text(),'frame_distance':(position-previous).length(),'sample_interval_seconds':now-previous_sample,'rotation':pawn.get_actor_rotation().export_text(),'speed':pawn.get_velocity().length(),'movement_mode':str(movement.movement_mode)})
-  assert pc.get_view_target()==tt.get_editor_property('ListeningCamera'), 'Approach changed camera ownership'
+  assert pc.get_view_target()==tt, 'Approach changed camera ownership'
   previous_sample=now
   elapsed=4.5-(deadline-time.monotonic())
   for threshold in (.1,.3,.6,.9):
@@ -466,7 +480,7 @@ def run():
   previous=position
   if tt.get_editor_property('OwnerContactReady'):
    break
-  assert not widgets(TU)[0].get_editor_property('BTN_OpenLid').get_is_enabled(), 'Cover enabled before actual contact station arrival'
+  assert tt.get_editor_property('Lid').get_collision_enabled()==unreal.CollisionEnabled.NO_COLLISION, 'Cover enabled before actual contact station arrival'
   yield
  R['owner_alignment']=alignment;R['owner_alignment_target']=(tt.get_actor_location()+unreal.Vector(0,-80,2.2)).export_text();save()
  yield from capture('owner-alignment')
@@ -496,11 +510,12 @@ def run():
   finger=owner_mesh.get_socket_location(side+'HandIndex3')
   return min((finger-unreal.MathLibrary.transform_location(component.get_world_transform(),v)).length() for v in vertices)
  rpm=int(os.environ.get('MVP_RPM','33'));assert rpm in (33,45,78)
- for name,step in [('BTN_OpenLid',1),('BTN_PlaceRecord',2),('BTN_SelectRPM',2),('BTN_RPM'+str(rpm),3),('BTN_MoveTonearm',4)]:
+ for index,name in enumerate(PARTS[:-1]):
   baseline=owner_arm_pose()
-  yield from click(widget,name);assert tt.get_editor_property('TurntableStep')==step,(name,tt.get_editor_property('TurntableStep'))
-  if name=='BTN_OpenLid' or name=='BTN_RPM'+str(rpm):
-   label='cover' if name=='BTN_OpenLid' else 'rpm'
+  evidence=yield from use_physical_part(world,pc,tt,index,rpm)
+  R.setdefault('physical_steps',[]).append(evidence)
+  if name in ('Lid','RPMKnob'):
+   label='cover' if name=='Lid' else 'rpm'
    montage=unreal.load_asset('/Game/RecordShop/Animation/Player/Montages/AM_ShopOwner_'+('CoverReach' if label=='cover' else 'RPMAdjust'))
    assert owner_anim.montage_is_playing(montage), 'Accepted '+label+' action did not animate the player'
    began=time.monotonic();captures=set();samples=[]
@@ -522,7 +537,7 @@ def run():
    assert contact_samples, 'No observed '+label+' contact frames'
    assert min(s['finger_contact_distance_cm'] for s in contact_samples)<8, label+' fingers remained far from physical contact'
    if label=='rpm':assert tt.get_editor_property('SelectedRPM')==rpm
-  if name=='BTN_PlaceRecord':
+  if name=='Base':
    montage=unreal.load_asset('/Game/RecordShop/Animation/Player/Montages/AM_ShopOwner_PlaceRecord')
    assert owner_anim.montage_is_playing(montage), 'Accepted PlaceRecord did not animate the player'
    began=time.monotonic();captures=set();samples=[]
@@ -537,7 +552,7 @@ def run():
    assert not owner_anim.montage_is_active(montage), 'Placement montage outlived the guarded presentation interval'
    R['owner_place_record']=samples;R['place_arm_travel_cm']=assert_visible_reach(samples,baseline);save()
    assert min(s['finger_mesh_distance_cm'] for s in samples if .8<=s['position']<=1.1)<8, 'Placement fingers missed actual record geometry'
-  if name=='BTN_MoveTonearm':
+  if name=='Tonearm':
    montage=unreal.load_asset('/Game/RecordShop/Animation/Player/Montages/AM_ShopOwner_HandInteraction')
    assert owner_anim.montage_is_playing(montage), 'Accepted tonearm action did not animate the player'
    began=time.monotonic();captures=set();samples=[]
@@ -554,7 +569,7 @@ def run():
    assert not owner_anim.montage_is_active(montage)
    R['owner_tonearm_hand']=samples;R['tonearm_arm_travel_cm']=assert_visible_reach(samples,baseline);save()
    assert min(s['finger_mesh_distance_cm'] for s in samples if .8<=s['position']<=1.1)<8, 'Tonearm fingers missed actual mesh geometry'
-  if name in ('BTN_OpenLid','BTN_PlaceRecord','BTN_MoveTonearm'):
+  if name in ('Lid','Base','Tonearm'):
    yield from capture('motion-'+name)
    R.setdefault('natural_turntable_motion',[]).append({'action':name,'lid_pitch':tt.get_editor_property('Lid').get_editor_property('relative_rotation').pitch,'record_z':tt.get_editor_property('Record').get_editor_property('relative_location').z,'tonearm_yaw':tt.get_editor_property('TonearmPivot').get_editor_property('relative_rotation').yaw})
    save()
@@ -567,11 +582,14 @@ def run():
  yield from capture('turntable-ready')
  if os.environ.get('MVP_CAPTURE_AUDIO')=='1':
   unreal.AudioMixerLibrary.start_recording_output(world,45)
- yield from click(widget,'BTN_Play')
+ evidence=yield from use_physical_part(world,pc,tt,4,rpm)
+ R['physical_steps'].append(evidence)
+ assert flow.get_editor_property('ListeningWidgetRef').get_class()==unreal.load_class(None,LISTENING)
+ assert not widgets(TU) and not pc.get_editor_property('enable_click_events')
  audio=tt.get_editor_property('PlaybackAudio')
  assert audio and audio.is_playing(), 'Selected production LP did not start'
  sound=audio.get_editor_property('sound')
- assert sound.get_name()=={1:'RS001_Best',2:'RS002_Good',3:'RS003_Poor'}[CHOICE]
+ assert sound.get_name()=={'RS002':'RS002_Good','RS005':'RS005_SmallTable','RS003':'RS003_Poor'}[EXPECTED_RECORD]
  assert tt.get_editor_property('TonearmMotionAlpha')==1, 'Audio began before stylus contact'
  R['selected_audio']={'path':sound.get_path_name(),'duration':sound.get_editor_property('duration'),'component':audio.get_path_name(),'tonearm_alpha_at_start':1,'fade_state_at_start':str(audio.get_play_state())};save()
  listening_started=unreal.GameplayStatics.get_time_seconds(world)
@@ -603,7 +621,7 @@ def run():
  assert min(s['roll'] for s in R['natural_playback_motion']) < -12, 'No visible arm lift'
  assert tt.get_editor_property('TurntableStep')==5;assert tt.get_editor_property('CompletionSent');assert len(widgets(RU))==1;assert not widgets(TU);state(5)
  assert widget.get_editor_property('TurntableRef') is None
- result=widgets(RU)[0];assert str(result.get_editor_property('RecordID').get_text())==f'RS00{CHOICE}'
+ result=widgets(RU)[0];assert str(result.get_editor_property('RecordID').get_text())==EXPECTED_RECORD
  assert str(result.get_editor_property('ScoreStatus').get_text()).startswith(EXPECTED_CATEGORY)
  R['result_feedback']=str(result.get_editor_property('ScoreStatus').get_text());save()
  assert tt.get_editor_property('PlaybackAudio') is None
@@ -635,7 +653,7 @@ def run():
  assert not widgets(RU);assert flow.get_editor_property('ResultSubmitted');assert not pc.get_editor_property('show_mouse_cursor')
  store=flow.get_editor_property('StoreBGMRef');assert store and store.is_playing(), 'Result Continue did not restore Store BGM'
  assert store.get_editor_property('sound')==struct_value(tt.get_editor_property('CurrentRecord'),'Audio')
- assert str(flow.get_editor_property('CurrentStoreBGMRecordID'))==f'RS00{CHOICE}'
+ assert str(flow.get_editor_property('CurrentStoreBGMRecordID'))==EXPECTED_RECORD
  R['store_bgm_after_result']=store.get_editor_property('sound').get_path_name();save()
  mark('Result Continue -> FinishResult -> customer exit route',before_exit=str(before))
  # The interaction fixture moved the player to the turntable. Restore only the

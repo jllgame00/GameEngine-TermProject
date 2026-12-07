@@ -1,0 +1,243 @@
+{
+  "pass": true,
+  "complete": true,
+  "expected_viewport": [
+    1280,
+    720
+  ],
+  "states": {
+    "dialogue": {
+      "widget": "/Game/RecordShop/UI/Dialogue/WBP_Dialogue.WBP_Dialogue_C",
+      "button_short": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "button_start": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "panel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reading_area": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scroll_start": 0.0,
+      "scroll_limit": 137.97296142578125,
+      "text_origin": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scroll_at_end": 137.97296142578125,
+      "button_end": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "text_at_end": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "text_preserved": true,
+      "geometry_fallback": "Slate cached geometry unavailable; measure the painted button, paper panel and moving text from all recorded native PNGs."
+    },
+    "result": {
+      "widget": "/Game/RecordShop/UI/Result/WBP_Result_IntegrationFallback.WBP_Result_IntegrationFallback_C",
+      "button_short": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "button_start": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "panel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reading_area": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scroll_start": 0.0,
+      "scroll_limit": 209.64865112304688,
+      "text_origin": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scroll_at_end": 209.64865112304688,
+      "button_end": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "text_at_end": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "text_preserved": true,
+      "geometry_fallback": "Slate cached geometry unavailable; measure the painted button, paper panel and moving text from all recorded native PNGs."
+    },
+    "title": {
+      "panel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continue": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quit": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "prologue": {
+      "panel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continue": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_class": "/Game/RecordShop/UI/Prologue/WBP_Prologue.WBP_Prologue_C"
+    },
+    "ending": {
+      "panel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continue": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_class": "/Game/RecordShop/UI/Ending/WBP_Ending.WBP_Ending_C"
+    },
+    "credits": {
+      "panel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continue": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_class": "/Game/RecordShop/UI/Ending/WBP_Ending.WBP_Ending_C"
+    }
+  },
+  "fixture": "Local Korean text, production UMG widgets rendered in the shop. No service request.",
+  "generated_chars": 160,
+  "authored_tail_chars": 30,
+  "message_chars": 216,
+  "authored_tail": "나중에 조용히 앉을 때 익숙한 합주를 다시 찾아볼게요.",
+  "actual_viewport": [
+    1280,
+    720
+  ],
+  "authored_coverage": {
+    "visit_definitions": 17,
+    "dialogue_tables": 12,
+    "unique_routed_rows": 104,
+    "result_candidates": 1464
+  },
+  "generated_text": "오늘 들려주신 ‘바람이 부는 쪽으로’이 오래 기억에 남을 것 같아요. 창가 자리에 앉아 천천히 듣고 싶어요. 친구와 걷던 골목도 떠올랐어요. 그때는 마음이 참 복잡했거든요. 지금도 가끔 생각나요. 이 가게에 들르길 잘했어요. 다음에 들를 때는 음악을 들으며 떠올린 이야기도 들려드릴게요.",
+  "exit_text": "음반 골라주셔서 고마워요. 그럼 가볼게요.",
+  "fixture_result_key": "J_V1|RS010|POOR|NARRATIVE_TAIL",
+  "fixture_lp_title": "바람이 부는 쪽으로",
+  "longest_catalogue_title_chars": 10,
+  "fixture_result": "오늘 들려주신 ‘바람이 부는 쪽으로’이 오래 기억에 남을 것 같아요. 창가 자리에 앉아 천천히 듣고 싶어요. 친구와 걷던 골목도 떠올랐어요. 그때는 마음이 참 복잡했거든요. 지금도 가끔 생각나요. 이 가게에 들르길 잘했어요. 다음에 들를 때는 음악을 들으며 떠올린 이야기도 들려드릴게요. 나중에 조용히 앉을 때 익숙한 합주를 다시 찾아볼게요.\n\n음반 골라주셔서 고마워요. 그럼 가볼게요.",
+  "fixture_speaker": "장을 본 손님",
+  "fixture_grade_heading": "아쉬운 선택  |  취향 0~1 / 3 일치",
+  "longest_authored": {
+    "dialogue": {
+      "source": "/Game/RecordShop/Data/Narrative/DT_D_Dialogue.DT_D_Dialogue#D2_Memory_BEST",
+      "text": "지난번 들었던 판은 교대 뒤에 앉아서 생각을 멈추기에 좋았습니다. 그 뒤로 집에서도 바로 일어나지 않고 잠깐 앉아 있습니다.",
+      "characters": 69,
+      "candidate_strings": 104,
+      "speaker": "시설관리 기사 손님",
+      "button": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reading_area": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scroll_limit": 0.0,
+      "text_preserved": true
+    },
+    "result": {
+      "source": "RecordAwareReactions#J_V1|RS011|POOR",
+      "text": "혼자 듣기 좋은 핑거피킹 기타도 잘 들었어요. 저는 처음 듣는 곡이어도 진행을 따라갈 만한 재즈가 듣고 싶었어요. 나중에 조용히 앉을 때 익숙한 합주를 다시 찾아볼게요.\n\n음반 골라주셔서 고마워요. 그럼 가볼게요.",
+      "characters": 119,
+      "candidate_strings": 1464,
+      "record_title": "보내지 못한 편지",
+      "grade_heading": "아쉬운 선택  |  취향 0~1 / 3 일치",
+      "button": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reading_area": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scroll_limit": 88.43243408203125,
+      "text_preserved": true
+    }
+  }
+}

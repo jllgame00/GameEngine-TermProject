@@ -1,0 +1,3793 @@
+{
+  "recorded_from": "Actual player camera; normal game phases and original camera transitions. Customer movement and door transforms never written.",
+  "threshold_y_cm": -610,
+  "markers": {
+    "entrance-first-game-second": 48.224576745182276,
+    "production-dialogue-camera": 51.94866944476962,
+    "entrance-last-game-second": 52.26250594109297,
+    "exit-first-game-second": 81.27408814430237,
+    "customer-cleared": 84.44958256185055,
+    "exit-last-game-second": 84.75990997254848
+  },
+  "clips": {
+    "entrance": [
+      {
+        "game_seconds": 48.224576745182276,
+        "frame": "entrance/entrance-0000.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            0.0,
+            -490.0,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            89.99999999999999,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 48.36562504246831,
+        "frame": "entrance/entrance-0001.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            0.0,
+            -484.95250229672575,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            89.99999999999999,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 48.47787994518876,
+        "frame": "entrance/entrance-0002.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            0.0,
+            -475.29428236271457,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            89.99999999999999,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 48.59054934978485,
+        "frame": "entrance/entrance-0003.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            1.0277571975618933,
+            -460.59551245703983,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.42906951904297,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 48.700115248560905,
+        "frame": "entrance/entrance-0004.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            2.9827279908001567,
+            -441.7674813806077,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.3786697387695,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 48.816737443208694,
+        "frame": "entrance/entrance-0005.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            5.338156523188281,
+            -420.9080700624746,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.36077117919922,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 48.92884124815464,
+        "frame": "entrance/entrance-0006.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            7.654153008259855,
+            -400.8627355709578,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35507965087892,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 49.03744864463806,
+        "frame": "entrance/entrance-0007.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            9.91151807254916,
+            -381.4441708387162,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35352325439453,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 49.154464446008205,
+        "frame": "entrance/entrance-0008.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            12.34793349665652,
+            -360.5227156494111,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35307312011719,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 49.26508764177561,
+        "frame": "entrance/entrance-0009.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            14.652403515005993,
+            -340.74434006838015,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35292816162111,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 49.37951184436679,
+        "frame": "entrance/entrance-0010.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            17.036386042170545,
+            -320.28641918185247,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35289001464845,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 49.70728253945708,
+        "frame": "entrance/entrance-0011.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            23.865688195680637,
+            -261.68428375522717,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 49.81654974445701,
+        "frame": "entrance/entrance-0012.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            26.142351362041836,
+            -242.148397788776,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 49.92250404134393,
+        "frame": "entrance/entrance-0013.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            28.349988605386034,
+            -223.20482684940512,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 50.02429473772645,
+        "frame": "entrance/entrance-0014.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            30.470874370695814,
+            -205.0056661610721,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 50.129613537341356,
+        "frame": "entrance/entrance-0015.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            32.665270904913804,
+            -186.1757158333114,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 50.23426863923669,
+        "frame": "entrance/entrance-0016.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            34.84583882217003,
+            -167.46442803726598,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 50.33734183385968,
+        "frame": "entrance/entrance-0017.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            36.993446516602916,
+            -149.03596947546563,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 50.439212430268526,
+        "frame": "entrance/entrance-0018.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            39.11599717306921,
+            -130.8225234730748,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 50.56024332717061,
+        "frame": "entrance/entrance-0019.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            41.63776720996783,
+            -109.18340629012994,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 50.68315042927861,
+        "frame": "entrance/entrance-0020.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            44.198629396714345,
+            -87.20884234031897,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 50.79425943270326,
+        "frame": "entrance/entrance-0021.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            46.51366922745368,
+            -67.34366135993366,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 50.90098553150892,
+        "frame": "entrance/entrance-0022.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            48.73738793701769,
+            -48.26209998545221,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 51.02727273106575,
+        "frame": "entrance/entrance-0023.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            51.368676846592976,
+            -25.683209676171714,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 51.16239432990551,
+        "frame": "entrance/entrance-0024.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            54.18403727907875,
+            -1.524815607463256,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 51.30530973523855,
+        "frame": "entrance/entrance-0025.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            57.161787544153654,
+            24.02703328257416,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 51.43912363797426,
+        "frame": "entrance/entrance-0026.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            59.949901142683316,
+            47.95162433826293,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 51.57052633911371,
+        "frame": "entrance/entrance-0027.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            62.6877755385985,
+            71.44511661155306,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 51.69538223743439,
+        "frame": "entrance/entrance-0028.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            65.28924220812911,
+            93.76810454373293,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 51.822076741606,
+        "frame": "entrance/entrance-0029.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            67.92901777158539,
+            116.41981818545726,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 51.94866944476962,
+        "frame": "entrance/entrance-0030.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            70.56667207907297,
+            139.0533294908054,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "Camera_CustomerConversation",
+        "camera_cm": [
+          109.13292908668515,
+          405.83970265536027,
+          154.01481045999574
+        ],
+        "camera_degrees": [
+          -6.572037999211836,
+          -116.76487325687356,
+          -8.160576348302312e-08
+        ],
+        "fov": 68.71332550048828,
+        "current_state": "<E_GameFlowState.DIALOGUE: 1>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 52.11971313506365,
+        "frame": "entrance/entrance-0031.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            70.88880041557508,
+            141.81748828344777,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "Camera_CustomerConversation",
+        "camera_cm": [
+          176.0,
+          365.0,
+          158.0
+        ],
+        "camera_degrees": [
+          -6.188774186121121,
+          -123.94854297333453,
+          -1.0350868303089254e-07
+        ],
+        "fov": 63.0,
+        "current_state": "<E_GameFlowState.DIALOGUE: 1>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 52.26250594109297,
+        "frame": "entrance/entrance-0032.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            70.88880041557508,
+            141.81748828344777,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "Camera_CustomerConversation",
+        "camera_cm": [
+          176.0,
+          365.0,
+          158.0
+        ],
+        "camera_degrees": [
+          -6.188774186121121,
+          -123.94854297333453,
+          -1.0350868303089254e-07
+        ],
+        "fov": 63.0,
+        "current_state": "<E_GameFlowState.DIALOGUE: 1>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    ],
+    "exit": [
+      {
+        "game_seconds": 81.27408814430237,
+        "frame": "exit/exit-0000.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            70.88880041557508,
+            141.81748828344777,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            83.35287475585938,
+            -0.0
+          ]
+        },
+        "camera": "Camera_CustomerResult",
+        "camera_cm": [
+          200.0,
+          290.0,
+          165.0
+        ],
+        "camera_degrees": [
+          -5.753620978157755,
+          -130.91438322002512,
+          -1.0166559133367038e-07
+        ],
+        "fov": 65.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 81.39570934325457,
+        "frame": "exit/exit-0001.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            70.88880041557508,
+            141.81748828344777,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          366.0713283757077,
+          310.0508288933594,
+          155.2352053957786
+        ],
+        "camera_degrees": [
+          -7.321096281835041,
+          -165.16527824720512,
+          -3.0725512497762336e-08
+        ],
+        "fov": 82.44446563720703,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 81.4990917481482,
+        "frame": "exit/exit-0002.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            70.51932253683495,
+            138.78501079582435,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          438.00001653453194,
+          318.7352287407165,
+          151.00588494117835
+        ],
+        "camera_degrees": [
+          -8.0,
+          180.0,
+          8.009970002732655e-16
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 81.63200994208455,
+        "frame": "exit/exit-0003.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            69.29774655303943,
+            128.75896625179655,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 81.73467864468694,
+        "frame": "exit/exit-0004.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            67.75976920303141,
+            116.13606794384494,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 81.83977034315467,
+        "frame": "exit/exit-0005.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            65.65433134417643,
+            98.8557562501127,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 81.93961564823985,
+        "frame": "exit/exit-0006.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            63.48067371236218,
+            81.0155330227992,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 82.04070974513888,
+        "frame": "exit/exit-0007.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            61.27982956582491,
+            62.95217737374062,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 82.14414634928107,
+        "frame": "exit/exit-0008.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            59.027988442090525,
+            44.47026571852975,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 82.24686915054917,
+        "frame": "exit/exit-0009.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            56.791686988083676,
+            26.11589538940497,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 82.35152884945273,
+        "frame": "exit/exit-0010.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            54.51321878098044,
+            7.415442826813324,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 82.45493094995618,
+        "frame": "exit/exit-0011.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            52.26212881021828,
+            -11.060303765184711,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 82.55664214864373,
+        "frame": "exit/exit-0012.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            50.04785020112831,
+            -29.233922321966325,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 82.65967065095901,
+        "frame": "exit/exit-0013.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            47.804893557739305,
+            -47.6429148981552,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 82.7600576505065,
+        "frame": "exit/exit-0014.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            45.61944310000211,
+            -65.57992735476873,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 82.86034794896841,
+        "frame": "exit/exit-0015.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            43.43609784943984,
+            -83.49966139301921,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 82.96010915189981,
+        "frame": "exit/exit-0016.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            41.264271142857886,
+            -101.32485736195517,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 83.07038285583258,
+        "frame": "exit/exit-0017.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            38.8635846214698,
+            -121.02841270273723,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 83.17274525016546,
+        "frame": "exit/exit-0018.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            36.6351293179116,
+            -139.31838601117664,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 83.27666945010424,
+        "frame": "exit/exit-0019.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            34.37267310993678,
+            -157.88742061972374,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 83.38118655234575,
+        "frame": "exit/exit-0020.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            32.09730926835639,
+            -176.56239420480938,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 83.48463785275817,
+        "frame": "exit/exit-0021.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            29.845148203089312,
+            -195.0469317695835,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 83.58877225592732,
+        "frame": "exit/exit-0022.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            27.578115817440853,
+            -213.65352520525718,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 83.69056145474315,
+        "frame": "exit/exit-0023.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            25.36213912576255,
+            -231.841080718803,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 83.7940186522901,
+        "frame": "exit/exit-0024.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            23.10984967837983,
+            -250.32667197555136,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 83.89852535352111,
+        "frame": "exit/exit-0025.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            20.834712269438047,
+            -268.99978712223384,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 84.00072365626693,
+        "frame": "exit/exit-0026.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            18.609829281375717,
+            -287.260440769218,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 84.10446575656533,
+        "frame": "exit/exit-0027.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            16.3513374287875,
+            -305.79693806185395,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 84.21468145772815,
+        "frame": "exit/exit-0028.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            13.951913642421916,
+            -325.4901295466412,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 84.34494706243277,
+        "frame": "exit/exit-0029.bmp",
+        "active_A1": true,
+        "customer": {
+          "cm": [
+            11.11599828631146,
+            -348.76581117482306,
+            90.14999866485596
+          ],
+          "rotation": [
+            0.0,
+            -96.94669365511261,
+            0.0
+          ]
+        },
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.RESULT: 5>",
+        "awaiting_exit": true,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 84.44958256185055,
+        "frame": "exit/exit-0030.bmp",
+        "active_A1": false,
+        "customer": null,
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 84.55260896682739,
+        "frame": "exit/exit-0031.bmp",
+        "active_A1": false,
+        "customer": null,
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 84.6562502682209,
+        "frame": "exit/exit-0032.bmp",
+        "active_A1": false,
+        "customer": null,
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "game_seconds": 84.75990997254848,
+        "frame": "exit/exit-0033.bmp",
+        "active_A1": false,
+        "customer": null,
+        "camera": "BP_ThirdPersonCharacter0",
+        "camera_cm": [
+          -140.0000000000001,
+          558.0000202315441,
+          139.16681533315693
+        ],
+        "camera_degrees": [
+          -8.000000000000009,
+          -90.00000000000006,
+          -0.0
+        ],
+        "fov": 90.0,
+        "current_state": "<E_GameFlowState.EXPLORE: 0>",
+        "awaiting_exit": false,
+        "doors": {
+          "EXT_Door_Glass_L": {
+            "cm": [
+              -40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "EXT_Door_Glass_R": {
+            "cm": [
+              40.0,
+              -610.0,
+              124.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

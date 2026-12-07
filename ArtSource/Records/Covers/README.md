@@ -33,3 +33,21 @@ with each design at 256, 128 and 96 pixels. It is not an import source. The thre
 The artwork has been visually inspected at full size and on the contact sheet.
 Final subjective art approval and Unreal material/card presentation remain with
 the project owner. No Unreal assets, project settings or other folders are edited.
+
+## RS007–RS012 expansion covers
+
+The expansion uses the same geometric illustration style, paper stippling and
+three-dash imprint. Each record has a distinct palette and motif with its title
+kept in game metadata for display by the UI. The six `T_RS007_Cover.png` through
+`T_RS012_Cover.png` files are the 1024 × 1024 opaque RGBA texture sources.
+
+Recreate the six PNGs and the SHA-256 manifest with the existing cover renderer
+and Python packages:
+
+```powershell
+python -B ArtSource/Records/Covers/generate_expansion_covers.py
+```
+
+The original scenes are editable in `generate_expansion_covers.py`. The
+`provenance_rs007_rs012.json` manifest records each design, the tools used and
+the exact source file hashes.

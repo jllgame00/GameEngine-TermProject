@@ -1,8 +1,8 @@
 # C++ Policy
 
-RecordShop is currently Blueprint-only: there is no `Source/` directory and `RecordShop.uproject` declares no modules. No C++ module is created by this setup.
+Phase 6 adds the `RecordShop` runtime module for the asynchronous NPC reaction request and reply lifecycle. The existing Blueprint GameFlow still owns recommendation scores, history, player progression, and animation. See the [Phase 6 integration report](Phase6LLMNPCIntegrationReport.md).
 
-If the team legitimately adds a RecordShop C++ module later, its intended organization is:
+As more systems need native code, the intended organization is:
 
 ```text
 Source/RecordShop/

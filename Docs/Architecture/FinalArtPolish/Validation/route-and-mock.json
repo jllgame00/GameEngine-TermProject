@@ -1,0 +1,3936 @@
+{
+  "fallback": {
+    "run": {
+      "complete": true,
+      "pass": true,
+      "cycles": [
+        {
+          "id": "TUTORIAL",
+          "visit": 0,
+          "day": 0,
+          "listening_to_result_seconds": 11.361835114657879,
+          "choice": 2,
+          "slot": 2,
+          "candidates": [
+            "RS001",
+            "RS002",
+            "RS003",
+            "RS004",
+            "RS005",
+            "RS006",
+            "RS007",
+            "RS008",
+            "RS009",
+            "RS010",
+            "RS011",
+            "RS012"
+          ],
+          "audio": "/Game/RecordShop/Audio/Music/SW_RS002_Suno.SW_RS002_Suno",
+          "score": 3,
+          "store_bgm_played": true,
+          "store_bgm_id": "RS002",
+          "store_bgm_component": "/Game/RecordShop/Maps/Greybox/UEDPIE_0_L_RecordShop_Greybox.L_RecordShop_Greybox:PersistentLevel.BP_GameFlowManager_C_0.AudioComponent_0",
+          "no_overlap": true,
+          "continue_no_restart": true,
+          "recovered": true
+        },
+        {
+          "id": "A",
+          "visit": 1,
+          "day": 1,
+          "listening_to_result_seconds": 11.322326019406319,
+          "choice": 2,
+          "slot": 2,
+          "candidates": [
+            "RS001",
+            "RS002",
+            "RS003",
+            "RS004",
+            "RS005",
+            "RS006",
+            "RS007",
+            "RS008",
+            "RS009",
+            "RS010",
+            "RS011",
+            "RS012"
+          ],
+          "audio": "/Game/RecordShop/Audio/Music/SW_RS002_Suno.SW_RS002_Suno",
+          "score": 2,
+          "store_bgm_played": true,
+          "store_bgm_id": "RS002",
+          "store_bgm_component": "/Game/RecordShop/Maps/Greybox/UEDPIE_0_L_RecordShop_Greybox.L_RecordShop_Greybox:PersistentLevel.BP_GameFlowManager_C_0.AudioComponent_1",
+          "no_overlap": true,
+          "continue_no_restart": true,
+          "recovered": true
+        }
+      ],
+      "spawns": [
+        {
+          "actor": "/Game/RecordShop/Maps/Greybox/UEDPIE_0_L_RecordShop_Greybox.L_RecordShop_Greybox:PersistentLevel.BP_Customer01_C_0",
+          "class": "BP_Customer01_C",
+          "id": "TUTORIAL",
+          "visit": 0,
+          "day": 0,
+          "order": 0
+        },
+        {
+          "actor": "/Game/RecordShop/Maps/Greybox/UEDPIE_0_L_RecordShop_Greybox.L_RecordShop_Greybox:PersistentLevel.BP_Customer01_C_1",
+          "class": "BP_Customer01_C",
+          "id": "A",
+          "visit": 1,
+          "day": 1,
+          "order": 1
+        }
+      ],
+      "scope": "Real tutorial and A1 arrival, all record/turntable/dialogue/result operations and A1 departure.",
+      "privacy_notice": "AI 고객 반응에 선곡과 게임 속 방문 기록이 쓰이며, 이 정보는 외부 서비스로 전송될 수 있습니다.",
+      "cold_title_to_fresh_new_game": true,
+      "verified_viewport": [
+        1920,
+        1080
+      ],
+      "lighting": [
+        {
+          "stage": "cold-new-game",
+          "preset": "Morning",
+          "loaded_and_visible": {
+            "Morning": [
+              true,
+              true
+            ],
+            "Rain": [
+              false,
+              false
+            ],
+            "Sunset": [
+              false,
+              false
+            ],
+            "Closing": [
+              false,
+              false
+            ]
+          },
+          "area": [
+            950.0,
+            950.0,
+            950.0,
+            950.0
+          ],
+          "door_text": [
+            "OPEN",
+            "THANK YOU"
+          ]
+        },
+        {
+          "stage": 0,
+          "preset": "Morning",
+          "loaded_and_visible": {
+            "Morning": [
+              true,
+              true
+            ],
+            "Rain": [
+              false,
+              false
+            ],
+            "Sunset": [
+              false,
+              false
+            ],
+            "Closing": [
+              false,
+              false
+            ]
+          },
+          "area": [
+            950.0,
+            950.0,
+            950.0,
+            950.0
+          ],
+          "door_text": [
+            "OPEN",
+            "THANK YOU"
+          ]
+        },
+        {
+          "stage": 1,
+          "preset": "Morning",
+          "loaded_and_visible": {
+            "Morning": [
+              true,
+              true
+            ],
+            "Rain": [
+              false,
+              false
+            ],
+            "Sunset": [
+              false,
+              false
+            ],
+            "Closing": [
+              false,
+              false
+            ]
+          },
+          "area": [
+            950.0,
+            950.0,
+            950.0,
+            950.0
+          ],
+          "door_text": [
+            "OPEN",
+            "THANK YOU"
+          ]
+        }
+      ],
+      "geometry": {
+        "door_and_showcase_block_pawn_and_camera": true,
+        "navmesh_checked_by_natural_entrance_and_exit": true
+      },
+      "opening": [
+        {
+          "stage": 1,
+          "body": "부모님이 일주일 동안 가게를 비우신다. 그동안 내가 이 작은 레코드숍을 맡는다.",
+          "customer_spawned": false,
+          "production_focus": true,
+          "camera": "Camera_PresentationShelf"
+        },
+        {
+          "stage": 2,
+          "body": "아직 가게 일이 익숙하지 않겠지만,\n손님의 이야기를 듣고 어울리는 음악을 골라주면 된단다.\n오늘이 첫날이야.",
+          "customer_spawned": false,
+          "production_focus": true,
+          "camera": "Camera_PresentationRecord"
+        },
+        {
+          "stage": 3,
+          "restored_movement_cm": 15.714817826642445,
+          "movement_hint_dismissed": true,
+          "view_pitch": -8.000000000000009,
+          "view_yaw": -90.00000000000006
+        }
+      ],
+      "day_audio_reset": [
+        0,
+        1
+      ],
+      "events": {
+        "StartedDays": [
+          1
+        ],
+        "EndedDays": [],
+        "FinishedIDs": [
+          "A"
+        ],
+        "FinishedVisits": [
+          1
+        ],
+        "FinalEvents": [],
+        "MemoryIDs": [
+          "A"
+        ],
+        "MemoryVisits": [
+          1
+        ],
+        "MemoryPrevious": [
+          0
+        ]
+      },
+      "first_dialogue_frames": [
+        {
+          "customer": "TUTORIAL",
+          "visit": 0,
+          "camera_error_cm": 0.0,
+          "pawn_hidden": true,
+          "capture": "D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\Phase8D\\Runs\\release-play\\result-TUTORIAL-first-dialogue.png"
+        },
+        {
+          "customer": "A",
+          "visit": 1,
+          "camera_error_cm": 0.0,
+          "pawn_hidden": true,
+          "capture": "D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\Phase8D\\Runs\\release-play\\result-A-first-dialogue.png"
+        }
+      ],
+      "dialogue_sequences": [
+        {
+          "customer": "TUTORIAL",
+          "visit": 0,
+          "sequence": "TUTORIAL_Training",
+          "rows": [
+            "TUTORIAL_01",
+            "TUTORIAL_02",
+            "TUTORIAL_03",
+            "TUTORIAL_04",
+            "TUTORIAL_05"
+          ]
+        },
+        {
+          "customer": "A",
+          "visit": 1,
+          "sequence": "A_Visit1",
+          "rows": [
+            "C01_Quiet_01",
+            "C01_Quiet_02",
+            "C01_Quiet_03",
+            "C01_Quiet_04",
+            "C01_Quiet_05"
+          ]
+        }
+      ],
+      "runtime_profiles": [
+        {
+          "customer": "TUTORIAL",
+          "visit": 0,
+          "tags": [
+            "Quiet",
+            "Jazz",
+            "Sociable"
+          ]
+        },
+        {
+          "customer": "A",
+          "visit": 1,
+          "tags": [
+            "Quiet",
+            "Jazz",
+            "Traditional"
+          ]
+        }
+      ],
+      "tutorial_selection_hint": {
+        "hidden_on_open": true,
+        "only_one_modal": true,
+        "esc_restored_hint": true,
+        "focus": true
+      },
+      "empty_turntable_rejected": true,
+      "empty_turntable_capture": "D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\Phase8D\\Runs\\release-play\\result-unselected-turntable.png",
+      "candidate_ui": [
+        {
+          "customer": "TUTORIAL",
+          "visit": 0,
+          "cards": [
+            {
+              "slot": 1,
+              "record": "RS001",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS001_Cover.T_RS001_Cover"
+            },
+            {
+              "slot": 2,
+              "record": "RS002",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS002_Cover.T_RS002_Cover"
+            },
+            {
+              "slot": 3,
+              "record": "RS003",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS003_Cover.T_RS003_Cover"
+            },
+            {
+              "slot": 4,
+              "record": "RS004",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS004_Cover.T_RS004_Cover"
+            },
+            {
+              "slot": 5,
+              "record": "RS005",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS005_Cover.T_RS005_Cover"
+            },
+            {
+              "slot": 6,
+              "record": "RS006",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS006_Cover.T_RS006_Cover"
+            },
+            {
+              "slot": 7,
+              "record": "RS007",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS007_Cover.T_RS007_Cover"
+            },
+            {
+              "slot": 8,
+              "record": "RS008",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS008_Cover.T_RS008_Cover"
+            },
+            {
+              "slot": 9,
+              "record": "RS009",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS009_Cover.T_RS009_Cover"
+            },
+            {
+              "slot": 10,
+              "record": "RS010",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS010_Cover.T_RS010_Cover"
+            },
+            {
+              "slot": 11,
+              "record": "RS011",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS011_Cover.T_RS011_Cover"
+            },
+            {
+              "slot": 12,
+              "record": "RS012",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS012_Cover.T_RS012_Cover"
+            }
+          ],
+          "capture": "D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\Phase8D\\Runs\\release-play\\result-TUTORIAL0-candidates.png"
+        },
+        {
+          "customer": "A",
+          "visit": 1,
+          "cards": [
+            {
+              "slot": 1,
+              "record": "RS001",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS001_Cover.T_RS001_Cover"
+            },
+            {
+              "slot": 2,
+              "record": "RS002",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS002_Cover.T_RS002_Cover"
+            },
+            {
+              "slot": 3,
+              "record": "RS003",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS003_Cover.T_RS003_Cover"
+            },
+            {
+              "slot": 4,
+              "record": "RS004",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS004_Cover.T_RS004_Cover"
+            },
+            {
+              "slot": 5,
+              "record": "RS005",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS005_Cover.T_RS005_Cover"
+            },
+            {
+              "slot": 6,
+              "record": "RS006",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS006_Cover.T_RS006_Cover"
+            },
+            {
+              "slot": 7,
+              "record": "RS007",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS007_Cover.T_RS007_Cover"
+            },
+            {
+              "slot": 8,
+              "record": "RS008",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS008_Cover.T_RS008_Cover"
+            },
+            {
+              "slot": 9,
+              "record": "RS009",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS009_Cover.T_RS009_Cover"
+            },
+            {
+              "slot": 10,
+              "record": "RS010",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS010_Cover.T_RS010_Cover"
+            },
+            {
+              "slot": 11,
+              "record": "RS011",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS011_Cover.T_RS011_Cover"
+            },
+            {
+              "slot": 12,
+              "record": "RS012",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS012_Cover.T_RS012_Cover"
+            }
+          ],
+          "capture": "D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\Phase8D\\Runs\\release-play\\result-A1-candidates.png"
+        }
+      ],
+      "live_recommendation_matrix": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "rows": [
+            {
+              "record": "RS001",
+              "base_score": 2,
+              "score": 2,
+              "grade": "GOOD"
+            },
+            {
+              "record": "RS002",
+              "base_score": 3,
+              "score": 3,
+              "grade": "BEST"
+            },
+            {
+              "record": "RS003",
+              "base_score": 0,
+              "score": 0,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS004",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS005",
+              "base_score": 2,
+              "score": 2,
+              "grade": "GOOD"
+            },
+            {
+              "record": "RS006",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS007",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS008",
+              "base_score": 2,
+              "score": 2,
+              "grade": "GOOD"
+            },
+            {
+              "record": "RS009",
+              "base_score": 0,
+              "score": 0,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS010",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS011",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS012",
+              "base_score": 2,
+              "score": 2,
+              "grade": "GOOD"
+            }
+          ]
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "rows": [
+            {
+              "record": "RS001",
+              "base_score": 3,
+              "score": 3,
+              "grade": "BEST"
+            },
+            {
+              "record": "RS002",
+              "base_score": 2,
+              "score": 2,
+              "grade": "GOOD"
+            },
+            {
+              "record": "RS003",
+              "base_score": 0,
+              "score": 0,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS004",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS005",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS006",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS007",
+              "base_score": 2,
+              "score": 2,
+              "grade": "GOOD"
+            },
+            {
+              "record": "RS008",
+              "base_score": 2,
+              "score": 2,
+              "grade": "GOOD"
+            },
+            {
+              "record": "RS009",
+              "base_score": 0,
+              "score": 0,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS010",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS011",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS012",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            }
+          ]
+        }
+      ],
+      "shelf_browsing": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "browsed": [
+            "RS001",
+            "RS002",
+            "RS003",
+            "RS004",
+            "RS005",
+            "RS006",
+            "RS007",
+            "RS008",
+            "RS009",
+            "RS010",
+            "RS011",
+            "RS012"
+          ],
+          "preview_audio": "/Game/RecordShop/Audio/Music/SW_RS012_Suno.SW_RS012_Suno",
+          "timeout": true,
+          "timeout_window": {
+            "record": "RS012",
+            "start": 27.0,
+            "duration": 7.0
+          }
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "browsed": [
+            "RS001",
+            "RS002",
+            "RS003",
+            "RS004",
+            "RS005",
+            "RS006",
+            "RS007",
+            "RS008",
+            "RS009",
+            "RS010",
+            "RS011",
+            "RS012"
+          ],
+          "preview_audio": "/Game/RecordShop/Audio/Music/SW_RS012_Suno.SW_RS012_Suno",
+          "switch": true
+        }
+      ],
+      "turntable_camera": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "fov": 60,
+          "steps": 5
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "fov": 60,
+          "steps": 5
+        }
+      ],
+      "physical_cycles": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "rpm": 33,
+          "steps": [
+            {
+              "part": "Lid",
+              "pixel": [
+                680,
+                410
+              ],
+              "next_step": 1,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1361.8,
+                  375.1
+                ],
+                "Neck": [
+                  1373.4,
+                  447.8
+                ],
+                "LeftHand": [
+                  1198.8,
+                  945.9
+                ],
+                "RightHand": [
+                  1444.0,
+                  746.5
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1365.7,
+                  370.8
+                ],
+                "Neck": [
+                  1373.6,
+                  444.4
+                ],
+                "LeftHand": [
+                  1170.0,
+                  924.5
+                ],
+                "RightHand": [
+                  1446.2,
+                  744.4
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1369.8,
+                  370.0
+                ],
+                "Neck": [
+                  1377.5,
+                  443.6
+                ],
+                "LeftHand": [
+                  1174.9,
+                  923.9
+                ],
+                "RightHand": [
+                  1438.8,
+                  744.0
+                ]
+              },
+              "input_to_advance_seconds": 0.03276410000398755,
+              "input_to_next_hint_seconds": 2.278907899999467
+            },
+            {
+              "part": "Base",
+              "pixel": [
+                717,
+                452
+              ],
+              "next_step": 2,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1384.6,
+                  368.5
+                ],
+                "Neck": [
+                  1392.5,
+                  442.4
+                ],
+                "LeftHand": [
+                  1216.4,
+                  933.0
+                ],
+                "RightHand": [
+                  1409.9,
+                  750.4
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1365.6,
+                  370.9
+                ],
+                "Neck": [
+                  1373.5,
+                  444.4
+                ],
+                "LeftHand": [
+                  1167.6,
+                  923.6
+                ],
+                "RightHand": [
+                  1447.4,
+                  743.1
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1368.8,
+                  370.2
+                ],
+                "Neck": [
+                  1376.5,
+                  443.8
+                ],
+                "LeftHand": [
+                  1171.5,
+                  923.6
+                ],
+                "RightHand": [
+                  1441.3,
+                  742.7
+                ]
+              },
+              "input_to_advance_seconds": 0.03019250000215834,
+              "input_to_next_hint_seconds": 2.251552300003823
+            },
+            {
+              "part": "RPMKnob",
+              "pixel": [
+                732,
+                592
+              ],
+              "next_step": 3,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1400.7,
+                  366.7
+                ],
+                "Neck": [
+                  1407.6,
+                  440.7
+                ],
+                "LeftHand": [
+                  1236.5,
+                  932.1
+                ],
+                "RightHand": [
+                  1386.3,
+                  749.4
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1365.7,
+                  370.9
+                ],
+                "Neck": [
+                  1373.7,
+                  444.4
+                ],
+                "LeftHand": [
+                  1171.4,
+                  925.1
+                ],
+                "RightHand": [
+                  1445.7,
+                  744.9
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1367.3,
+                  370.5
+                ],
+                "Neck": [
+                  1375.1,
+                  444.1
+                ],
+                "LeftHand": [
+                  1172.9,
+                  924.9
+                ],
+                "RightHand": [
+                  1443.0,
+                  744.6
+                ]
+              },
+              "input_to_advance_seconds": 0.01963189999514725,
+              "input_to_next_hint_seconds": 2.269888599999831
+            },
+            {
+              "part": "Tonearm",
+              "pixel": [
+                626,
+                576
+              ],
+              "next_step": 4,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1376.9,
+                  369.6
+                ],
+                "Neck": [
+                  1385.4,
+                  443.4
+                ],
+                "LeftHand": [
+                  1207.2,
+                  933.3
+                ],
+                "RightHand": [
+                  1421.6,
+                  750.5
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1365.6,
+                  370.9
+                ],
+                "Neck": [
+                  1373.5,
+                  444.4
+                ],
+                "LeftHand": [
+                  1167.5,
+                  923.6
+                ],
+                "RightHand": [
+                  1447.4,
+                  743.1
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1367.6,
+                  370.4
+                ],
+                "Neck": [
+                  1375.3,
+                  444.1
+                ],
+                "LeftHand": [
+                  1169.7,
+                  923.5
+                ],
+                "RightHand": [
+                  1443.8,
+                  742.9
+                ]
+              },
+              "input_to_advance_seconds": 0.021336400001018774,
+              "input_to_next_hint_seconds": 2.2766472000002977
+            },
+            {
+              "part": "PlaySwitch",
+              "pixel": [
+                325,
+                516
+              ],
+              "next_step": 5,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1380.0,
+                  369.2
+                ],
+                "Neck": [
+                  1388.2,
+                  442.9
+                ],
+                "LeftHand": [
+                  1210.9,
+                  933.2
+                ],
+                "RightHand": [
+                  1416.8,
+                  750.5
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1365.6,
+                  370.9
+                ],
+                "Neck": [
+                  1373.5,
+                  444.4
+                ],
+                "LeftHand": [
+                  1168.1,
+                  923.8
+                ],
+                "RightHand": [
+                  1447.2,
+                  743.3
+                ]
+              },
+              "owner_action_pixels": null,
+              "input_to_advance_seconds": 0.0017445000048610382,
+              "input_to_next_hint_seconds": 0.0017464000047766604
+            }
+          ],
+          "lp_degrees_per_second": 197.99999836078095,
+          "rpm_sample_frames": 19,
+          "rpm_aliased_gaps": 0,
+          "rpm_sample_game_seconds": 0.40906810015439987,
+          "rpm_signed_degrees": 80.99548316001895,
+          "platter_intro_seconds": 1.3652616068720818
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "rpm": 45,
+          "steps": [
+            {
+              "part": "Lid",
+              "pixel": [
+                680,
+                410
+              ],
+              "next_step": 1,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1358.3,
+                  371.6
+                ],
+                "Neck": [
+                  1367.7,
+                  444.9
+                ],
+                "LeftHand": [
+                  1184.7,
+                  932.8
+                ],
+                "RightHand": [
+                  1441.1,
+                  749.0
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1358.3,
+                  371.6
+                ],
+                "Neck": [
+                  1367.7,
+                  444.9
+                ],
+                "LeftHand": [
+                  1184.7,
+                  932.8
+                ],
+                "RightHand": [
+                  1441.1,
+                  749.0
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1381.8,
+                  365.9
+                ],
+                "Neck": [
+                  1390.9,
+                  439.7
+                ],
+                "LeftHand": [
+                  1193.8,
+                  905.8
+                ],
+                "RightHand": [
+                  1398.9,
+                  747.2
+                ]
+              },
+              "input_to_advance_seconds": 0.08310630000050878,
+              "input_to_next_hint_seconds": 2.294671899995592
+            },
+            {
+              "part": "Base",
+              "pixel": [
+                717,
+                452
+              ],
+              "next_step": 2,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1359.0,
+                  371.3
+                ],
+                "Neck": [
+                  1367.9,
+                  444.7
+                ],
+                "LeftHand": [
+                  1182.4,
+                  930.5
+                ],
+                "RightHand": [
+                  1440.8,
+                  749.1
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1359.0,
+                  371.3
+                ],
+                "Neck": [
+                  1367.9,
+                  444.7
+                ],
+                "LeftHand": [
+                  1182.4,
+                  930.5
+                ],
+                "RightHand": [
+                  1440.8,
+                  749.1
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1383.9,
+                  366.8
+                ],
+                "Neck": [
+                  1391.1,
+                  440.7
+                ],
+                "LeftHand": [
+                  1204.5,
+                  923.3
+                ],
+                "RightHand": [
+                  1395.0,
+                  741.6
+                ]
+              },
+              "input_to_advance_seconds": 0.08086270000057993,
+              "input_to_next_hint_seconds": 2.340232800001104
+            },
+            {
+              "part": "RPMKnob",
+              "pixel": [
+                732,
+                592
+              ],
+              "next_step": 3,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1359.9,
+                  370.8
+                ],
+                "Neck": [
+                  1368.4,
+                  444.3
+                ],
+                "LeftHand": [
+                  1177.5,
+                  928.0
+                ],
+                "RightHand": [
+                  1440.5,
+                  747.6
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1359.9,
+                  370.8
+                ],
+                "Neck": [
+                  1368.4,
+                  444.3
+                ],
+                "LeftHand": [
+                  1177.5,
+                  928.0
+                ],
+                "RightHand": [
+                  1440.5,
+                  747.6
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1406.3,
+                  364.3
+                ],
+                "Neck": [
+                  1412.9,
+                  438.3
+                ],
+                "LeftHand": [
+                  1217.9,
+                  912.2
+                ],
+                "RightHand": [
+                  1366.8,
+                  747.3
+                ]
+              },
+              "input_to_advance_seconds": 0.12217570000211708,
+              "input_to_next_hint_seconds": 2.264694099998451
+            },
+            {
+              "part": "Tonearm",
+              "pixel": [
+                626,
+                576
+              ],
+              "next_step": 4,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1358.6,
+                  371.4
+                ],
+                "Neck": [
+                  1367.7,
+                  444.8
+                ],
+                "LeftHand": [
+                  1183.8,
+                  931.3
+                ],
+                "RightHand": [
+                  1441.1,
+                  749.4
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1358.6,
+                  371.4
+                ],
+                "Neck": [
+                  1367.7,
+                  444.8
+                ],
+                "LeftHand": [
+                  1183.8,
+                  931.3
+                ],
+                "RightHand": [
+                  1441.1,
+                  749.4
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1402.2,
+                  364.8
+                ],
+                "Neck": [
+                  1408.8,
+                  438.8
+                ],
+                "LeftHand": [
+                  1213.4,
+                  912.9
+                ],
+                "RightHand": [
+                  1372.7,
+                  747.8
+                ]
+              },
+              "input_to_advance_seconds": 0.11470310000004247,
+              "input_to_next_hint_seconds": 2.3324532999977237
+            },
+            {
+              "part": "PlaySwitch",
+              "pixel": [
+                325,
+                516
+              ],
+              "next_step": 5,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1359.8,
+                  370.9
+                ],
+                "Neck": [
+                  1368.3,
+                  444.3
+                ],
+                "LeftHand": [
+                  1178.0,
+                  928.3
+                ],
+                "RightHand": [
+                  1440.5,
+                  747.8
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1359.8,
+                  370.9
+                ],
+                "Neck": [
+                  1368.3,
+                  444.3
+                ],
+                "LeftHand": [
+                  1178.0,
+                  928.3
+                ],
+                "RightHand": [
+                  1440.5,
+                  747.8
+                ]
+              },
+              "owner_action_pixels": null,
+              "input_to_advance_seconds": 0.0013876000011805445,
+              "input_to_next_hint_seconds": 0.0013891999988118187
+            }
+          ],
+          "lp_degrees_per_second": 270.0000020744942,
+          "rpm_sample_frames": 5,
+          "rpm_aliased_gaps": 0,
+          "rpm_sample_game_seconds": 0.4273905120790005,
+          "rpm_signed_degrees": 115.39543914794928,
+          "platter_intro_seconds": 1.362807609140873
+        }
+      ],
+      "listening_modes": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "mode": "default",
+          "seconds": 11.361835114657879
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "mode": "default",
+          "seconds": 11.322326019406319
+        }
+      ],
+      "animations": [
+        {
+          "customer": "TUTORIAL",
+          "visit": 0,
+          "score": 3,
+          "grade": "BEST",
+          "listening": "AM_ListeningToMusic",
+          "reaction": "AM_HappyHandGesture",
+          "skeleton": "SKEL_C01",
+          "result_duplicate_ignored": true
+        },
+        {
+          "customer": "A",
+          "visit": 1,
+          "score": 2,
+          "grade": "GOOD",
+          "listening": "AM_ListeningToMusic",
+          "reaction": "AM_ThoughtfulHeadNod",
+          "skeleton": "SKEL_C01",
+          "result_duplicate_ignored": true
+        }
+      ],
+      "result_input_probe": {
+        "horizontal_travel_cm": 0.0,
+        "aim_delta_deg": 0.0
+      },
+      "phase3_reactions": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "record": "RS002",
+          "grade": "BEST",
+          "text": "이번 방문에서 손님이 말한 세 가지 취향에 모두 맞는 추천입니다."
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "record": "RS002",
+          "grade": "GOOD",
+          "text": "보사노바도 재즈라 귀에는 편하네. 오늘 따르기엔 조금 낯선 흐름이군. 지금은 이 정도면 됐네. 한숨 돌리고 가지."
+        }
+      ],
+      "day_cards": [
+        {
+          "index": 0,
+          "day": 1,
+          "phase": "opening",
+          "heading": "첫 영업",
+          "body": "손님 2명 방문 예정"
+        }
+      ],
+      "live_hud": [
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "day": "DAY 1 / 07",
+          "progress": "응대 0 / 2 완료"
+        }
+      ],
+      "near_shelf_hint": "E  음반 고르기",
+      "preview_escape_cleanup": true,
+      "central_island_interaction": true,
+      "phase6b_observed": [
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "record": "RS002",
+          "grade": "GOOD",
+          "source": "fallback"
+        }
+      ],
+      "cd_result_feedback": [
+        {
+          "customer": "A",
+          "visit": 1,
+          "score": 2,
+          "text": "좋은 선택  |  취향 2 / 3 일치\n보사노바도 재즈라 귀에는 편하네. 오늘 따르기엔 조금 낯선 흐름이군. 지금은 이 정도면 됐네. 한숨 돌리고 가지."
+        }
+      ],
+      "cd_ui_captures": [
+        "D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\Phase8D\\Runs\\release-play\\result-A1-result.png"
+      ],
+      "route_samples": {
+        "entrance": 60,
+        "exit": 48
+      }
+    },
+    "navigation": {
+      "controller_paths": {
+        "Tutorial-entry": {
+          "at_game_second": 4.225370693951845,
+          "valid": true,
+          "partial": false,
+          "length_cm": 922.5190123544681,
+          "path_cm": [
+            [
+              -625.0,
+              -742.0,
+              10.0
+            ],
+            [
+              -171.0,
+              -741.0,
+              10.0
+            ],
+            [
+              -38.0,
+              -722.0,
+              10.0
+            ],
+            [
+              -0.0,
+              -390.0,
+              10.0
+            ]
+          ]
+        },
+        "Tutorial-exit": {
+          "at_game_second": 49.794282011687756,
+          "valid": true,
+          "partial": false,
+          "length_cm": 1433.8099495579424,
+          "path_cm": [
+            [
+              49.385140555838134,
+              142.50904112996992,
+              10.0
+            ],
+            [
+              19.0,
+              -646.0,
+              10.0
+            ],
+            [
+              171.0,
+              -760.0,
+              10.0
+            ],
+            [
+              399.0,
+              -760.0,
+              10.0
+            ],
+            [
+              625.0,
+              -742.0,
+              10.0
+            ]
+          ]
+        },
+        "A1-entry": {
+          "at_game_second": 60.902373511344194,
+          "valid": true,
+          "partial": false,
+          "length_cm": 922.5190123544681,
+          "path_cm": [
+            [
+              -625.0,
+              -742.0,
+              10.0
+            ],
+            [
+              -171.0,
+              -741.0,
+              10.0
+            ],
+            [
+              -38.0,
+              -722.0,
+              10.0
+            ],
+            [
+              -0.0,
+              -390.0,
+              10.0
+            ]
+          ]
+        },
+        "A1-exit": {
+          "at_game_second": 114.35900991410017,
+          "valid": true,
+          "partial": false,
+          "length_cm": 1435.178793595709,
+          "path_cm": [
+            [
+              48.149238625022065,
+              143.92547389070506,
+              10.0
+            ],
+            [
+              19.0,
+              -646.0,
+              10.0
+            ],
+            [
+              171.0,
+              -760.0,
+              10.0
+            ],
+            [
+              399.0,
+              -760.0,
+              10.0
+            ],
+            [
+              625.0,
+              -742.0,
+              10.0
+            ]
+          ]
+        }
+      },
+      "door_crossings": {
+        "entrance": {
+          "sample": [
+            {
+              "game_seconds": 64.75266641005874,
+              "frame": "entrance/entrance-0026.bmp",
+              "active_A1": true,
+              "customer": {
+                "cm": [
+                  -1.8406047497456655,
+                  -678.3936033091436,
+                  90.14999866485596
+                ],
+                "rotation": [
+                  0.0,
+                  89.07939910888675,
+                  -0.0
+                ]
+              },
+              "camera": "BP_ThirdPersonCharacter0",
+              "camera_cm": [
+                -140.0000000000001,
+                557.999995143412,
+                139.14628265005288
+              ],
+              "camera_degrees": [
+                -8.000000000000009,
+                -90.00000000000006,
+                -0.0
+              ],
+              "fov": 90.0,
+              "current_state": "<E_GameFlowState.EXPLORE: 0>",
+              "awaiting_exit": false,
+              "doors": {
+                "BP_Phase8C_ShopDoor": {
+                  "cm": [
+                    0.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Left": {
+                  "cm": [
+                    -78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    -95.00000000000001,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Right": {
+                  "cm": [
+                    78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_L": {
+                  "cm": [
+                    -81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    -0.0,
+                    -95.00000000000001,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_R": {
+                  "cm": [
+                    81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                }
+              }
+            },
+            {
+              "game_seconds": 65.1526664160192,
+              "frame": "entrance/entrance-0027.bmp",
+              "active_A1": true,
+              "customer": {
+                "cm": [
+                  -0.5372113285390052,
+                  -606.4124509372754,
+                  90.14999866485596
+                ],
+                "rotation": [
+                  0.0,
+                  89.63433074951173,
+                  -0.0
+                ]
+              },
+              "camera": "BP_ThirdPersonCharacter0",
+              "camera_cm": [
+                -140.0000000000001,
+                557.999995143412,
+                139.14628265005288
+              ],
+              "camera_degrees": [
+                -8.000000000000009,
+                -90.00000000000006,
+                -0.0
+              ],
+              "fov": 90.0,
+              "current_state": "<E_GameFlowState.EXPLORE: 0>",
+              "awaiting_exit": false,
+              "doors": {
+                "BP_Phase8C_ShopDoor": {
+                  "cm": [
+                    0.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Left": {
+                  "cm": [
+                    -78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    -95.00000000000001,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Right": {
+                  "cm": [
+                    78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_L": {
+                  "cm": [
+                    -81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    -0.0,
+                    -95.00000000000001,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_R": {
+                  "cm": [
+                    81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                }
+              }
+            }
+          ],
+          "angle_deg": [
+            -95.00000000000001,
+            95.00000000000003
+          ]
+        },
+        "exit": {
+          "sample": [
+            {
+              "game_seconds": 118.62868953496218,
+              "frame": "exit/exit-0024.bmp",
+              "active_A1": true,
+              "customer": {
+                "cm": [
+                  21.147024840387697,
+                  -587.8170184025832,
+                  90.14999866485596
+                ],
+                "rotation": [
+                  0.0,
+                  -92.11332708033287,
+                  0.0
+                ]
+              },
+              "camera": "BP_ThirdPersonCharacter0",
+              "camera_cm": [
+                -140.0000000000001,
+                557.999995143412,
+                139.14628265005288
+              ],
+              "camera_degrees": [
+                -8.000000000000009,
+                -90.00000000000006,
+                -0.0
+              ],
+              "fov": 90.0,
+              "current_state": "<E_GameFlowState.RESULT: 5>",
+              "awaiting_exit": true,
+              "doors": {
+                "BP_Phase8C_ShopDoor": {
+                  "cm": [
+                    0.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Left": {
+                  "cm": [
+                    -78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    -95.00000000000001,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Right": {
+                  "cm": [
+                    78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_L": {
+                  "cm": [
+                    -81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    -0.0,
+                    -95.00000000000001,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_R": {
+                  "cm": [
+                    81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                }
+              }
+            },
+            {
+              "game_seconds": 118.8571362271905,
+              "frame": "exit/exit-0025.bmp",
+              "active_A1": true,
+              "customer": {
+                "cm": [
+                  19.63066243767002,
+                  -628.9094566979904,
+                  90.14999866485596
+                ],
+                "rotation": [
+                  0.0,
+                  -92.11332708033287,
+                  0.0
+                ]
+              },
+              "camera": "BP_ThirdPersonCharacter0",
+              "camera_cm": [
+                -140.0000000000001,
+                557.999995143412,
+                139.14628265005288
+              ],
+              "camera_degrees": [
+                -8.000000000000009,
+                -90.00000000000006,
+                -0.0
+              ],
+              "fov": 90.0,
+              "current_state": "<E_GameFlowState.RESULT: 5>",
+              "awaiting_exit": true,
+              "doors": {
+                "BP_Phase8C_ShopDoor": {
+                  "cm": [
+                    0.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Left": {
+                  "cm": [
+                    -78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    -95.00000000000001,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Right": {
+                  "cm": [
+                    78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_L": {
+                  "cm": [
+                    -81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    -0.0,
+                    -95.00000000000001,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_R": {
+                  "cm": [
+                    81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                }
+              }
+            }
+          ],
+          "angle_deg": [
+            -95.00000000000001,
+            95.00000000000003
+          ]
+        }
+      },
+      "markers": {
+        "entrance-first-game-second": 60.902373511344194,
+        "production-dialogue-camera": 69.35979764536023,
+        "entrance-last-game-second": 69.99252705648541,
+        "exit-first-game-second": 113.85274510830641,
+        "customer-cleared": 122.46241953223944,
+        "exit-last-game-second": 122.81493242830038
+      }
+    }
+  },
+  "loopback_mock": {
+    "run": {
+      "complete": true,
+      "pass": true,
+      "cycles": [
+        {
+          "id": "TUTORIAL",
+          "visit": 0,
+          "day": 0,
+          "listening_to_result_seconds": 11.216461792588234,
+          "choice": 2,
+          "slot": 2,
+          "candidates": [
+            "RS001",
+            "RS002",
+            "RS003",
+            "RS004",
+            "RS005",
+            "RS006",
+            "RS007",
+            "RS008",
+            "RS009",
+            "RS010",
+            "RS011",
+            "RS012"
+          ],
+          "audio": "/Game/RecordShop/Audio/Music/SW_RS002_Suno.SW_RS002_Suno",
+          "score": 3,
+          "store_bgm_played": true,
+          "store_bgm_id": "RS002",
+          "store_bgm_component": "/Game/RecordShop/Maps/Greybox/UEDPIE_0_L_RecordShop_Greybox.L_RecordShop_Greybox:PersistentLevel.BP_GameFlowManager_C_0.AudioComponent_0",
+          "no_overlap": true,
+          "continue_no_restart": true,
+          "recovered": true
+        },
+        {
+          "id": "A",
+          "visit": 1,
+          "day": 1,
+          "listening_to_result_seconds": 11.216544017195702,
+          "choice": 2,
+          "slot": 2,
+          "candidates": [
+            "RS001",
+            "RS002",
+            "RS003",
+            "RS004",
+            "RS005",
+            "RS006",
+            "RS007",
+            "RS008",
+            "RS009",
+            "RS010",
+            "RS011",
+            "RS012"
+          ],
+          "audio": "/Game/RecordShop/Audio/Music/SW_RS002_Suno.SW_RS002_Suno",
+          "score": 2,
+          "store_bgm_played": true,
+          "store_bgm_id": "RS002",
+          "store_bgm_component": "/Game/RecordShop/Maps/Greybox/UEDPIE_0_L_RecordShop_Greybox.L_RecordShop_Greybox:PersistentLevel.BP_GameFlowManager_C_0.AudioComponent_1",
+          "no_overlap": true,
+          "continue_no_restart": true,
+          "recovered": true
+        }
+      ],
+      "spawns": [
+        {
+          "actor": "/Game/RecordShop/Maps/Greybox/UEDPIE_0_L_RecordShop_Greybox.L_RecordShop_Greybox:PersistentLevel.BP_Customer01_C_0",
+          "class": "BP_Customer01_C",
+          "id": "TUTORIAL",
+          "visit": 0,
+          "day": 0,
+          "order": 0
+        },
+        {
+          "actor": "/Game/RecordShop/Maps/Greybox/UEDPIE_0_L_RecordShop_Greybox.L_RecordShop_Greybox:PersistentLevel.BP_Customer01_C_1",
+          "class": "BP_Customer01_C",
+          "id": "A",
+          "visit": 1,
+          "day": 1,
+          "order": 1
+        }
+      ],
+      "scope": "Real tutorial and A1 arrival, all record/turntable/dialogue/result operations and A1 departure.",
+      "privacy_notice": "AI 고객 반응에 선곡과 게임 속 방문 기록이 쓰이며, 이 정보는 외부 서비스로 전송될 수 있습니다.",
+      "cold_title_to_fresh_new_game": true,
+      "verified_viewport": [
+        1920,
+        1080
+      ],
+      "lighting": [
+        {
+          "stage": "cold-new-game",
+          "preset": "Morning",
+          "loaded_and_visible": {
+            "Morning": [
+              true,
+              true
+            ],
+            "Rain": [
+              false,
+              false
+            ],
+            "Sunset": [
+              false,
+              false
+            ],
+            "Closing": [
+              false,
+              false
+            ]
+          },
+          "area": [
+            950.0,
+            950.0,
+            950.0,
+            950.0
+          ],
+          "door_text": [
+            "OPEN",
+            "THANK YOU"
+          ]
+        },
+        {
+          "stage": 0,
+          "preset": "Morning",
+          "loaded_and_visible": {
+            "Morning": [
+              true,
+              true
+            ],
+            "Rain": [
+              false,
+              false
+            ],
+            "Sunset": [
+              false,
+              false
+            ],
+            "Closing": [
+              false,
+              false
+            ]
+          },
+          "area": [
+            950.0,
+            950.0,
+            950.0,
+            950.0
+          ],
+          "door_text": [
+            "OPEN",
+            "THANK YOU"
+          ]
+        },
+        {
+          "stage": 1,
+          "preset": "Morning",
+          "loaded_and_visible": {
+            "Morning": [
+              true,
+              true
+            ],
+            "Rain": [
+              false,
+              false
+            ],
+            "Sunset": [
+              false,
+              false
+            ],
+            "Closing": [
+              false,
+              false
+            ]
+          },
+          "area": [
+            950.0,
+            950.0,
+            950.0,
+            950.0
+          ],
+          "door_text": [
+            "OPEN",
+            "THANK YOU"
+          ]
+        }
+      ],
+      "geometry": {
+        "door_and_showcase_block_pawn_and_camera": true,
+        "navmesh_checked_by_natural_entrance_and_exit": true
+      },
+      "opening": [
+        {
+          "stage": 1,
+          "body": "부모님이 일주일 동안 가게를 비우신다. 그동안 내가 이 작은 레코드숍을 맡는다.",
+          "customer_spawned": false,
+          "production_focus": true,
+          "camera": "Camera_PresentationShelf"
+        },
+        {
+          "stage": 2,
+          "body": "아직 가게 일이 익숙하지 않겠지만,\n손님의 이야기를 듣고 어울리는 음악을 골라주면 된단다.\n오늘이 첫날이야.",
+          "customer_spawned": false,
+          "production_focus": true,
+          "camera": "Camera_PresentationRecord"
+        },
+        {
+          "stage": 3,
+          "restored_movement_cm": 16.281777309138704,
+          "movement_hint_dismissed": true,
+          "view_pitch": -8.000000000000009,
+          "view_yaw": -90.00000000000006
+        }
+      ],
+      "day_audio_reset": [
+        0,
+        1
+      ],
+      "events": {
+        "StartedDays": [
+          1
+        ],
+        "EndedDays": [],
+        "FinishedIDs": [
+          "A"
+        ],
+        "FinishedVisits": [
+          1
+        ],
+        "FinalEvents": [],
+        "MemoryIDs": [
+          "A"
+        ],
+        "MemoryVisits": [
+          1
+        ],
+        "MemoryPrevious": [
+          0
+        ]
+      },
+      "first_dialogue_frames": [
+        {
+          "customer": "TUTORIAL",
+          "visit": 0,
+          "camera_error_cm": 0.0,
+          "pawn_hidden": true,
+          "capture": "D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\Phase8D\\Runs\\release-mock-scroll\\result-TUTORIAL-first-dialogue.png"
+        },
+        {
+          "customer": "A",
+          "visit": 1,
+          "camera_error_cm": 0.0,
+          "pawn_hidden": true,
+          "capture": "D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\Phase8D\\Runs\\release-mock-scroll\\result-A-first-dialogue.png"
+        }
+      ],
+      "dialogue_sequences": [
+        {
+          "customer": "TUTORIAL",
+          "visit": 0,
+          "sequence": "TUTORIAL_Training",
+          "rows": [
+            "TUTORIAL_01",
+            "TUTORIAL_02",
+            "TUTORIAL_03",
+            "TUTORIAL_04",
+            "TUTORIAL_05"
+          ]
+        },
+        {
+          "customer": "A",
+          "visit": 1,
+          "sequence": "A_Visit1",
+          "rows": [
+            "C01_Quiet_01",
+            "C01_Quiet_02",
+            "C01_Quiet_03",
+            "C01_Quiet_04",
+            "C01_Quiet_05"
+          ]
+        }
+      ],
+      "runtime_profiles": [
+        {
+          "customer": "TUTORIAL",
+          "visit": 0,
+          "tags": [
+            "Quiet",
+            "Jazz",
+            "Sociable"
+          ]
+        },
+        {
+          "customer": "A",
+          "visit": 1,
+          "tags": [
+            "Quiet",
+            "Jazz",
+            "Traditional"
+          ]
+        }
+      ],
+      "tutorial_selection_hint": {
+        "hidden_on_open": true,
+        "only_one_modal": true,
+        "esc_restored_hint": true,
+        "focus": true
+      },
+      "empty_turntable_rejected": true,
+      "empty_turntable_capture": "D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\Phase8D\\Runs\\release-mock-scroll\\result-unselected-turntable.png",
+      "candidate_ui": [
+        {
+          "customer": "TUTORIAL",
+          "visit": 0,
+          "cards": [
+            {
+              "slot": 1,
+              "record": "RS001",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS001_Cover.T_RS001_Cover"
+            },
+            {
+              "slot": 2,
+              "record": "RS002",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS002_Cover.T_RS002_Cover"
+            },
+            {
+              "slot": 3,
+              "record": "RS003",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS003_Cover.T_RS003_Cover"
+            },
+            {
+              "slot": 4,
+              "record": "RS004",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS004_Cover.T_RS004_Cover"
+            },
+            {
+              "slot": 5,
+              "record": "RS005",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS005_Cover.T_RS005_Cover"
+            },
+            {
+              "slot": 6,
+              "record": "RS006",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS006_Cover.T_RS006_Cover"
+            },
+            {
+              "slot": 7,
+              "record": "RS007",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS007_Cover.T_RS007_Cover"
+            },
+            {
+              "slot": 8,
+              "record": "RS008",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS008_Cover.T_RS008_Cover"
+            },
+            {
+              "slot": 9,
+              "record": "RS009",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS009_Cover.T_RS009_Cover"
+            },
+            {
+              "slot": 10,
+              "record": "RS010",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS010_Cover.T_RS010_Cover"
+            },
+            {
+              "slot": 11,
+              "record": "RS011",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS011_Cover.T_RS011_Cover"
+            },
+            {
+              "slot": 12,
+              "record": "RS012",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS012_Cover.T_RS012_Cover"
+            }
+          ],
+          "capture": "D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\Phase8D\\Runs\\release-mock-scroll\\result-TUTORIAL0-candidates.png"
+        },
+        {
+          "customer": "A",
+          "visit": 1,
+          "cards": [
+            {
+              "slot": 1,
+              "record": "RS001",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS001_Cover.T_RS001_Cover"
+            },
+            {
+              "slot": 2,
+              "record": "RS002",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS002_Cover.T_RS002_Cover"
+            },
+            {
+              "slot": 3,
+              "record": "RS003",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS003_Cover.T_RS003_Cover"
+            },
+            {
+              "slot": 4,
+              "record": "RS004",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS004_Cover.T_RS004_Cover"
+            },
+            {
+              "slot": 5,
+              "record": "RS005",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS005_Cover.T_RS005_Cover"
+            },
+            {
+              "slot": 6,
+              "record": "RS006",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS006_Cover.T_RS006_Cover"
+            },
+            {
+              "slot": 7,
+              "record": "RS007",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS007_Cover.T_RS007_Cover"
+            },
+            {
+              "slot": 8,
+              "record": "RS008",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS008_Cover.T_RS008_Cover"
+            },
+            {
+              "slot": 9,
+              "record": "RS009",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS009_Cover.T_RS009_Cover"
+            },
+            {
+              "slot": 10,
+              "record": "RS010",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS010_Cover.T_RS010_Cover"
+            },
+            {
+              "slot": 11,
+              "record": "RS011",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS011_Cover.T_RS011_Cover"
+            },
+            {
+              "slot": 12,
+              "record": "RS012",
+              "cover": "/Game/RecordShop/Art/Records/Covers/T_RS012_Cover.T_RS012_Cover"
+            }
+          ],
+          "capture": "D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\Phase8D\\Runs\\release-mock-scroll\\result-A1-candidates.png"
+        }
+      ],
+      "live_recommendation_matrix": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "rows": [
+            {
+              "record": "RS001",
+              "base_score": 2,
+              "score": 2,
+              "grade": "GOOD"
+            },
+            {
+              "record": "RS002",
+              "base_score": 3,
+              "score": 3,
+              "grade": "BEST"
+            },
+            {
+              "record": "RS003",
+              "base_score": 0,
+              "score": 0,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS004",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS005",
+              "base_score": 2,
+              "score": 2,
+              "grade": "GOOD"
+            },
+            {
+              "record": "RS006",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS007",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS008",
+              "base_score": 2,
+              "score": 2,
+              "grade": "GOOD"
+            },
+            {
+              "record": "RS009",
+              "base_score": 0,
+              "score": 0,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS010",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS011",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS012",
+              "base_score": 2,
+              "score": 2,
+              "grade": "GOOD"
+            }
+          ]
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "rows": [
+            {
+              "record": "RS001",
+              "base_score": 3,
+              "score": 3,
+              "grade": "BEST"
+            },
+            {
+              "record": "RS002",
+              "base_score": 2,
+              "score": 2,
+              "grade": "GOOD"
+            },
+            {
+              "record": "RS003",
+              "base_score": 0,
+              "score": 0,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS004",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS005",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS006",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS007",
+              "base_score": 2,
+              "score": 2,
+              "grade": "GOOD"
+            },
+            {
+              "record": "RS008",
+              "base_score": 2,
+              "score": 2,
+              "grade": "GOOD"
+            },
+            {
+              "record": "RS009",
+              "base_score": 0,
+              "score": 0,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS010",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS011",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            },
+            {
+              "record": "RS012",
+              "base_score": 1,
+              "score": 1,
+              "grade": "POOR"
+            }
+          ]
+        }
+      ],
+      "shelf_browsing": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "browsed": [
+            "RS001",
+            "RS002",
+            "RS003",
+            "RS004",
+            "RS005",
+            "RS006",
+            "RS007",
+            "RS008",
+            "RS009",
+            "RS010",
+            "RS011",
+            "RS012"
+          ],
+          "preview_audio": "/Game/RecordShop/Audio/Music/SW_RS012_Suno.SW_RS012_Suno",
+          "timeout": true,
+          "timeout_window": {
+            "record": "RS012",
+            "start": 27.0,
+            "duration": 7.0
+          }
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "browsed": [
+            "RS001",
+            "RS002",
+            "RS003",
+            "RS004",
+            "RS005",
+            "RS006",
+            "RS007",
+            "RS008",
+            "RS009",
+            "RS010",
+            "RS011",
+            "RS012"
+          ],
+          "preview_audio": "/Game/RecordShop/Audio/Music/SW_RS012_Suno.SW_RS012_Suno",
+          "switch": true
+        }
+      ],
+      "turntable_camera": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "fov": 60,
+          "steps": 5
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "fov": 60,
+          "steps": 5
+        }
+      ],
+      "physical_cycles": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "rpm": 33,
+          "steps": [
+            {
+              "part": "Lid",
+              "pixel": [
+                680,
+                410
+              ],
+              "next_step": 1,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1359.1,
+                  375.1
+                ],
+                "Neck": [
+                  1370.9,
+                  447.6
+                ],
+                "LeftHand": [
+                  1197.4,
+                  946.5
+                ],
+                "RightHand": [
+                  1441.1,
+                  744.9
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1363.0,
+                  370.5
+                ],
+                "Neck": [
+                  1371.0,
+                  444.0
+                ],
+                "LeftHand": [
+                  1169.3,
+                  924.5
+                ],
+                "RightHand": [
+                  1443.4,
+                  744.5
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1366.0,
+                  369.8
+                ],
+                "Neck": [
+                  1373.8,
+                  443.4
+                ],
+                "LeftHand": [
+                  1172.4,
+                  924.0
+                ],
+                "RightHand": [
+                  1438.2,
+                  744.2
+                ]
+              },
+              "input_to_advance_seconds": 0.02591309999843361,
+              "input_to_next_hint_seconds": 2.2523491000029026
+            },
+            {
+              "part": "Base",
+              "pixel": [
+                717,
+                452
+              ],
+              "next_step": 2,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1392.5,
+                  366.9
+                ],
+                "Neck": [
+                  1399.8,
+                  440.8
+                ],
+                "LeftHand": [
+                  1227.1,
+                  931.7
+                ],
+                "RightHand": [
+                  1392.0,
+                  749.6
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1363.0,
+                  370.5
+                ],
+                "Neck": [
+                  1371.0,
+                  444.0
+                ],
+                "LeftHand": [
+                  1169.1,
+                  924.4
+                ],
+                "RightHand": [
+                  1443.5,
+                  744.5
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1365.3,
+                  370.0
+                ],
+                "Neck": [
+                  1373.2,
+                  443.5
+                ],
+                "LeftHand": [
+                  1171.4,
+                  924.3
+                ],
+                "RightHand": [
+                  1439.4,
+                  744.0
+                ]
+              },
+              "input_to_advance_seconds": 0.022238400000787806,
+              "input_to_next_hint_seconds": 2.2602063000013004
+            },
+            {
+              "part": "RPMKnob",
+              "pixel": [
+                732,
+                592
+              ],
+              "next_step": 3,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1393.2,
+                  366.8
+                ],
+                "Neck": [
+                  1400.4,
+                  440.7
+                ],
+                "LeftHand": [
+                  1227.9,
+                  931.7
+                ],
+                "RightHand": [
+                  1391.1,
+                  749.1
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1362.9,
+                  370.5
+                ],
+                "Neck": [
+                  1371.0,
+                  444.0
+                ],
+                "LeftHand": [
+                  1169.6,
+                  924.7
+                ],
+                "RightHand": [
+                  1443.3,
+                  744.7
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1366.7,
+                  369.7
+                ],
+                "Neck": [
+                  1374.5,
+                  443.3
+                ],
+                "LeftHand": [
+                  1173.8,
+                  924.6
+                ],
+                "RightHand": [
+                  1436.8,
+                  744.3
+                ]
+              },
+              "input_to_advance_seconds": 0.029017499997280538,
+              "input_to_next_hint_seconds": 2.2518763999978546
+            },
+            {
+              "part": "Tonearm",
+              "pixel": [
+                626,
+                576
+              ],
+              "next_step": 4,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1385.2,
+                  367.7
+                ],
+                "Neck": [
+                  1392.9,
+                  441.6
+                ],
+                "LeftHand": [
+                  1218.0,
+                  932.2
+                ],
+                "RightHand": [
+                  1402.7,
+                  749.8
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1363.0,
+                  370.4
+                ],
+                "Neck": [
+                  1371.0,
+                  444.0
+                ],
+                "LeftHand": [
+                  1167.3,
+                  923.7
+                ],
+                "RightHand": [
+                  1444.1,
+                  743.8
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1365.5,
+                  369.9
+                ],
+                "Neck": [
+                  1373.3,
+                  443.5
+                ],
+                "LeftHand": [
+                  1170.2,
+                  923.7
+                ],
+                "RightHand": [
+                  1439.7,
+                  743.4
+                ]
+              },
+              "input_to_advance_seconds": 0.024125800002366304,
+              "input_to_next_hint_seconds": 2.2738475000005565
+            },
+            {
+              "part": "PlaySwitch",
+              "pixel": [
+                325,
+                516
+              ],
+              "next_step": 5,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1380.8,
+                  368.3
+                ],
+                "Neck": [
+                  1388.8,
+                  442.1
+                ],
+                "LeftHand": [
+                  1212.7,
+                  932.3
+                ],
+                "RightHand": [
+                  1409.3,
+                  749.9
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1363.0,
+                  370.5
+                ],
+                "Neck": [
+                  1371.0,
+                  444.0
+                ],
+                "LeftHand": [
+                  1168.4,
+                  924.2
+                ],
+                "RightHand": [
+                  1443.7,
+                  744.2
+                ]
+              },
+              "owner_action_pixels": null,
+              "input_to_advance_seconds": 0.001651599995966535,
+              "input_to_next_hint_seconds": 0.0016535999966436066
+            }
+          ],
+          "lp_degrees_per_second": 197.99999835950115,
+          "rpm_sample_frames": 17,
+          "rpm_aliased_gaps": 0,
+          "rpm_sample_game_seconds": 0.4042073003947735,
+          "rpm_signed_degrees": 80.03304481506353,
+          "platter_intro_seconds": 1.357361901551485
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "rpm": 45,
+          "steps": [
+            {
+              "part": "Lid",
+              "pixel": [
+                680,
+                410
+              ],
+              "next_step": 1,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1364.0,
+                  375.6
+                ],
+                "Neck": [
+                  1375.6,
+                  448.2
+                ],
+                "LeftHand": [
+                  1199.8,
+                  946.5
+                ],
+                "RightHand": [
+                  1445.3,
+                  745.7
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1364.0,
+                  375.6
+                ],
+                "Neck": [
+                  1375.6,
+                  448.2
+                ],
+                "LeftHand": [
+                  1199.8,
+                  946.5
+                ],
+                "RightHand": [
+                  1445.3,
+                  745.7
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1366.4,
+                  374.5
+                ],
+                "Neck": [
+                  1377.6,
+                  447.3
+                ],
+                "LeftHand": [
+                  1203.1,
+                  944.9
+                ],
+                "RightHand": [
+                  1441.3,
+                  747.5
+                ]
+              },
+              "input_to_advance_seconds": 0.019277899998996872,
+              "input_to_next_hint_seconds": 2.274525300003006
+            },
+            {
+              "part": "Base",
+              "pixel": [
+                717,
+                452
+              ],
+              "next_step": 2,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1392.9,
+                  368.0
+                ],
+                "Neck": [
+                  1400.4,
+                  442.0
+                ],
+                "LeftHand": [
+                  1226.0,
+                  933.2
+                ],
+                "RightHand": [
+                  1402.1,
+                  750.6
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1392.9,
+                  368.0
+                ],
+                "Neck": [
+                  1400.4,
+                  442.0
+                ],
+                "LeftHand": [
+                  1226.0,
+                  933.2
+                ],
+                "RightHand": [
+                  1402.1,
+                  750.6
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1395.4,
+                  367.7
+                ],
+                "Neck": [
+                  1402.7,
+                  441.7
+                ],
+                "LeftHand": [
+                  1228.5,
+                  932.6
+                ],
+                "RightHand": [
+                  1398.0,
+                  750.0
+                ]
+              },
+              "input_to_advance_seconds": 0.030755399995541666,
+              "input_to_next_hint_seconds": 2.2590502000020933
+            },
+            {
+              "part": "RPMKnob",
+              "pixel": [
+                732,
+                592
+              ],
+              "next_step": 3,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1403.0,
+                  367.0
+                ],
+                "Neck": [
+                  1409.8,
+                  441.0
+                ],
+                "LeftHand": [
+                  1238.6,
+                  932.5
+                ],
+                "RightHand": [
+                  1387.5,
+                  749.8
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1403.0,
+                  367.0
+                ],
+                "Neck": [
+                  1409.8,
+                  441.0
+                ],
+                "LeftHand": [
+                  1238.6,
+                  932.5
+                ],
+                "RightHand": [
+                  1387.5,
+                  749.8
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1404.0,
+                  366.8
+                ],
+                "Neck": [
+                  1410.7,
+                  440.9
+                ],
+                "LeftHand": [
+                  1239.6,
+                  932.2
+                ],
+                "RightHand": [
+                  1385.9,
+                  749.6
+                ]
+              },
+              "input_to_advance_seconds": 0.02373029999580467,
+              "input_to_next_hint_seconds": 2.2558282999962103
+            },
+            {
+              "part": "Tonearm",
+              "pixel": [
+                626,
+                576
+              ],
+              "next_step": 4,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1399.8,
+                  367.3
+                ],
+                "Neck": [
+                  1406.9,
+                  441.3
+                ],
+                "LeftHand": [
+                  1234.6,
+                  932.8
+                ],
+                "RightHand": [
+                  1392.0,
+                  750.4
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1399.8,
+                  367.3
+                ],
+                "Neck": [
+                  1406.9,
+                  441.3
+                ],
+                "LeftHand": [
+                  1234.6,
+                  932.8
+                ],
+                "RightHand": [
+                  1392.0,
+                  750.4
+                ]
+              },
+              "owner_action_pixels": {
+                "Head": [
+                  1401.5,
+                  367.1
+                ],
+                "Neck": [
+                  1408.4,
+                  441.1
+                ],
+                "LeftHand": [
+                  1236.2,
+                  932.3
+                ],
+                "RightHand": [
+                  1389.4,
+                  750.2
+                ]
+              },
+              "input_to_advance_seconds": 0.024473999998008367,
+              "input_to_next_hint_seconds": 2.2694961999950465
+            },
+            {
+              "part": "PlaySwitch",
+              "pixel": [
+                325,
+                516
+              ],
+              "next_step": 5,
+              "owner_prompt_pixels": {
+                "Head": [
+                  1388.1,
+                  368.6
+                ],
+                "Neck": [
+                  1395.9,
+                  442.5
+                ],
+                "LeftHand": [
+                  1220.2,
+                  933.4
+                ],
+                "RightHand": [
+                  1409.1,
+                  750.7
+                ]
+              },
+              "owner_press_pixels": {
+                "Head": [
+                  1388.1,
+                  368.6
+                ],
+                "Neck": [
+                  1395.9,
+                  442.5
+                ],
+                "LeftHand": [
+                  1220.2,
+                  933.4
+                ],
+                "RightHand": [
+                  1409.1,
+                  750.7
+                ]
+              },
+              "owner_action_pixels": null,
+              "input_to_advance_seconds": 0.002016999998886604,
+              "input_to_next_hint_seconds": 0.0020195999968564138
+            }
+          ],
+          "lp_degrees_per_second": 269.9999998002956,
+          "rpm_sample_frames": 18,
+          "rpm_aliased_gaps": 0,
+          "rpm_sample_game_seconds": 0.4103881008923054,
+          "rpm_signed_degrees": 110.80478715896615,
+          "platter_intro_seconds": 1.3537674024701118
+        }
+      ],
+      "listening_modes": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "mode": "default",
+          "seconds": 11.216461792588234
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "mode": "default",
+          "seconds": 11.216544017195702
+        }
+      ],
+      "animations": [
+        {
+          "customer": "TUTORIAL",
+          "visit": 0,
+          "score": 3,
+          "grade": "BEST",
+          "listening": "AM_ListeningToMusic",
+          "reaction": "AM_HappyHandGesture",
+          "skeleton": "SKEL_C01",
+          "result_duplicate_ignored": true
+        },
+        {
+          "customer": "A",
+          "visit": 1,
+          "score": 2,
+          "grade": "GOOD",
+          "listening": "AM_ListeningToMusic",
+          "reaction": "AM_ThoughtfulHeadNod",
+          "skeleton": "SKEL_C01",
+          "result_duplicate_ignored": true
+        }
+      ],
+      "result_input_probe": {
+        "horizontal_travel_cm": 0.0,
+        "aim_delta_deg": 0.0
+      },
+      "phase3_reactions": [
+        {
+          "visit": [
+            "TUTORIAL",
+            0
+          ],
+          "record": "RS002",
+          "grade": "BEST",
+          "text": "이번 방문에서 손님이 말한 세 가지 취향에 모두 맞는 추천입니다."
+        },
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "record": "RS002",
+          "grade": "GOOD",
+          "text": "〈새벽의 찻집〉을 듣고 있으니 비가 그친 뒤 골목에 남은 소리가 떠오르는군. 평소에는 서둘러 지나치던 곳인데 오늘은 의자에 잠시 앉아 그 이야기를 끝까지 듣고 싶어졌네. 낮은 악기 소리 사이로 차분한 공기가 흐르고, 몇 번을 들어도 놓치고 싶지 않은 작은 여백이 남아 있군 낮은 악기 … 지금은 이 정도면 됐네. 한숨 돌리고 가지."
+        }
+      ],
+      "day_cards": [
+        {
+          "index": 0,
+          "day": 1,
+          "phase": "opening",
+          "heading": "첫 영업",
+          "body": "손님 2명 방문 예정"
+        }
+      ],
+      "live_hud": [
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "day": "DAY 1 / 07",
+          "progress": "응대 0 / 2 완료"
+        }
+      ],
+      "near_shelf_hint": "E  음반 고르기",
+      "preview_escape_cleanup": true,
+      "central_island_interaction": true,
+      "phase6b_observed": [
+        {
+          "visit": [
+            "A",
+            1
+          ],
+          "record": "RS002",
+          "grade": "GOOD",
+          "source": "mock",
+          "history": [],
+          "decision": {
+            "say": "〈새벽의 찻집〉을 듣고 있으니 비가 그친 뒤 골목에 남은 소리가 떠오르는군. 평소에는 서둘러 지나치던 곳인데 오늘은 의자에 잠시 앉아 그 이야기를 끝까지 듣고 싶어졌네. 낮은 악기 소리 사이로 차분한 공기가 흐르고, 몇 번을 들어도 놓치고 싶지 않은 작은 여백이 남아 있군 낮은 악기 …",
+            "action": "Nod",
+            "target": "Player"
+          },
+          "feedback": "좋은 선택  |  취향 2 / 3 일치\n〈새벽의 찻집〉을 듣고 있으니 비가 그친 뒤 골목에 남은 소리가 떠오르는군. 평소에는 서둘러 지나치던 곳인데 오늘은 의자에 잠시 앉아 그 이야기를 끝까지 듣고 싶어졌네. 낮은 악기 소리 사이로 차분한 공기가 흐르고, 몇 번을 들어도 놓치고 싶지 않은 작은 여백이 남아 있군 낮은 악기 … 지금은 이 정도면 됐네. 한숨 돌리고 가지.",
+          "montage": "AM_ThoughtfulHeadNod",
+          "grade_montage": "AM_ThoughtfulHeadNod",
+          "alternate": false
+        }
+      ],
+      "cd_result_feedback": [
+        {
+          "customer": "A",
+          "visit": 1,
+          "score": 2,
+          "text": "좋은 선택  |  취향 2 / 3 일치\n〈새벽의 찻집〉을 듣고 있으니 비가 그친 뒤 골목에 남은 소리가 떠오르는군. 평소에는 서둘러 지나치던 곳인데 오늘은 의자에 잠시 앉아 그 이야기를 끝까지 듣고 싶어졌네. 낮은 악기 소리 사이로 차분한 공기가 흐르고, 몇 번을 들어도 놓치고 싶지 않은 작은 여백이 남아 있군 낮은 악기 … 지금은 이 정도면 됐네. 한숨 돌리고 가지."
+        }
+      ],
+      "cd_ui_captures": [
+        "D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\Phase8D\\Runs\\release-mock-scroll\\result-A1-result.png"
+      ],
+      "phase8d_text": {
+        "mock_chars": 160,
+        "display_chars": 185,
+        "scroll_end": 169.42999267578125,
+        "scroll_start": 0.0,
+        "observed_scroll_offset": 169.42999267578125,
+        "fixed_button_pixels": [
+          81,
+          942,
+          321,
+          1007
+        ],
+        "body_changed_fraction": 0.26936769735383037
+      },
+      "route_samples": {
+        "entrance": 90,
+        "exit": 128
+      }
+    },
+    "navigation": {
+      "controller_paths": {
+        "Tutorial-entry": {
+          "at_game_second": 4.173266585916281,
+          "valid": true,
+          "partial": false,
+          "length_cm": 922.5190123544681,
+          "path_cm": [
+            [
+              -625.0,
+              -742.0,
+              10.0
+            ],
+            [
+              -171.0,
+              -741.0,
+              10.0
+            ],
+            [
+              -38.0,
+              -722.0,
+              10.0
+            ],
+            [
+              -0.0,
+              -390.0,
+              10.0
+            ]
+          ]
+        },
+        "Tutorial-exit": {
+          "at_game_second": 48.8979535959661,
+          "valid": true,
+          "partial": false,
+          "length_cm": 1433.6882631068988,
+          "path_cm": [
+            [
+              49.90418737614315,
+              142.3670887082679,
+              10.0
+            ],
+            [
+              19.0,
+              -646.0,
+              10.0
+            ],
+            [
+              171.0,
+              -760.0,
+              10.0
+            ],
+            [
+              399.0,
+              -760.0,
+              10.0
+            ],
+            [
+              625.0,
+              -742.0,
+              10.0
+            ]
+          ]
+        },
+        "A1-entry": {
+          "at_game_second": 60.016578417271376,
+          "valid": true,
+          "partial": false,
+          "length_cm": 922.5190123544681,
+          "path_cm": [
+            [
+              -625.0,
+              -742.0,
+              10.0
+            ],
+            [
+              -171.0,
+              -741.0,
+              10.0
+            ],
+            [
+              -38.0,
+              -722.0,
+              10.0
+            ],
+            [
+              -0.0,
+              -390.0,
+              10.0
+            ]
+          ]
+        },
+        "A1-exit": {
+          "at_game_second": 105.09322103485465,
+          "valid": true,
+          "partial": false,
+          "length_cm": 1440.3398309816876,
+          "path_cm": [
+            [
+              50.86789412638586,
+              148.98567622169523,
+              10.0
+            ],
+            [
+              19.0,
+              -646.0,
+              10.0
+            ],
+            [
+              171.0,
+              -760.0,
+              10.0
+            ],
+            [
+              399.0,
+              -760.0,
+              10.0
+            ],
+            [
+              625.0,
+              -742.0,
+              10.0
+            ]
+          ]
+        }
+      },
+      "door_crossings": {
+        "entrance": {
+          "sample": [
+            {
+              "game_seconds": 64.14217334240675,
+              "frame": "entrance/entrance-0040.bmp",
+              "active_A1": true,
+              "customer": {
+                "cm": [
+                  -13.384282039376695,
+                  -613.9220091243814,
+                  90.14999866485596
+                ],
+                "rotation": [
+                  0.0,
+                  86.57339477539062,
+                  -0.0
+                ]
+              },
+              "camera": "BP_ThirdPersonCharacter0",
+              "camera_cm": [
+                -140.00000000000006,
+                557.9999992847702,
+                139.1900556228242
+              ],
+              "camera_degrees": [
+                -8.000000000000009,
+                -90.00000000000006,
+                -0.0
+              ],
+              "fov": 90.0,
+              "current_state": "<E_GameFlowState.EXPLORE: 0>",
+              "awaiting_exit": false,
+              "doors": {
+                "BP_Phase8C_ShopDoor": {
+                  "cm": [
+                    0.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Left": {
+                  "cm": [
+                    -78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    -95.00000000000001,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Right": {
+                  "cm": [
+                    78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_L": {
+                  "cm": [
+                    -81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    -0.0,
+                    -95.00000000000001,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_R": {
+                  "cm": [
+                    81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                }
+              }
+            },
+            {
+              "game_seconds": 64.23564584553242,
+              "frame": "entrance/entrance-0041.bmp",
+              "active_A1": true,
+              "customer": {
+                "cm": [
+                  -12.372020110931148,
+                  -597.1274371786319,
+                  90.14999866485596
+                ],
+                "rotation": [
+                  0.0,
+                  86.57938385009767,
+                  -0.0
+                ]
+              },
+              "camera": "BP_ThirdPersonCharacter0",
+              "camera_cm": [
+                -140.00000000000006,
+                557.9999992847702,
+                139.1900556228242
+              ],
+              "camera_degrees": [
+                -8.000000000000009,
+                -90.00000000000006,
+                -0.0
+              ],
+              "fov": 90.0,
+              "current_state": "<E_GameFlowState.EXPLORE: 0>",
+              "awaiting_exit": false,
+              "doors": {
+                "BP_Phase8C_ShopDoor": {
+                  "cm": [
+                    0.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Left": {
+                  "cm": [
+                    -78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    -95.00000000000001,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Right": {
+                  "cm": [
+                    78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_L": {
+                  "cm": [
+                    -81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    -0.0,
+                    -95.00000000000001,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_R": {
+                  "cm": [
+                    81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                }
+              }
+            }
+          ],
+          "angle_deg": [
+            -95.00000000000001,
+            95.00000000000003
+          ]
+        },
+        "exit": {
+          "sample": [
+            {
+              "game_seconds": 109.45746264234185,
+              "frame": "exit/exit-0082.bmp",
+              "active_A1": true,
+              "customer": {
+                "cm": [
+                  20.87634300756461,
+                  -599.1922062757974,
+                  90.14999866485596
+                ],
+                "rotation": [
+                  0.0,
+                  -92.29553666539563,
+                  0.0
+                ]
+              },
+              "camera": "BP_ThirdPersonCharacter0",
+              "camera_cm": [
+                -140.00000000000006,
+                557.9999992847702,
+                139.1900556228242
+              ],
+              "camera_degrees": [
+                -8.000000000000009,
+                -90.00000000000006,
+                -0.0
+              ],
+              "fov": 90.0,
+              "current_state": "<E_GameFlowState.RESULT: 5>",
+              "awaiting_exit": true,
+              "doors": {
+                "BP_Phase8C_ShopDoor": {
+                  "cm": [
+                    0.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Left": {
+                  "cm": [
+                    -78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    -95.00000000000001,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Right": {
+                  "cm": [
+                    78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_L": {
+                  "cm": [
+                    -81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    -0.0,
+                    -95.00000000000001,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_R": {
+                  "cm": [
+                    81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                }
+              }
+            },
+            {
+              "game_seconds": 109.53666044399142,
+              "frame": "exit/exit-0083.bmp",
+              "active_A1": true,
+              "customer": {
+                "cm": [
+                  20.30534967052448,
+                  -613.4363707117864,
+                  90.14999866485596
+                ],
+                "rotation": [
+                  0.0,
+                  -92.29553666539563,
+                  0.0
+                ]
+              },
+              "camera": "BP_ThirdPersonCharacter0",
+              "camera_cm": [
+                -140.00000000000006,
+                557.9999992847702,
+                139.1900556228242
+              ],
+              "camera_degrees": [
+                -8.000000000000009,
+                -90.00000000000006,
+                -0.0
+              ],
+              "fov": 90.0,
+              "current_state": "<E_GameFlowState.RESULT: 5>",
+              "awaiting_exit": true,
+              "doors": {
+                "BP_Phase8C_ShopDoor": {
+                  "cm": [
+                    0.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Left": {
+                  "cm": [
+                    -78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    -95.00000000000001,
+                    0.0
+                  ]
+                },
+                "ShopDoorPivot_Right": {
+                  "cm": [
+                    78.0,
+                    -610.0,
+                    0.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_L": {
+                  "cm": [
+                    -81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    -0.0,
+                    -95.00000000000001,
+                    -0.0
+                  ]
+                },
+                "EXT_Door_Glass_R": {
+                  "cm": [
+                    81.31191822441103,
+                    -647.8553985274864,
+                    124.0
+                  ],
+                  "rotation": [
+                    0.0,
+                    95.00000000000003,
+                    -0.0
+                  ]
+                }
+              }
+            }
+          ],
+          "angle_deg": [
+            -95.00000000000001,
+            95.00000000000003
+          ]
+        }
+      },
+      "markers": {
+        "entrance-first-game-second": 60.016578417271376,
+        "production-dialogue-camera": 68.42287727445364,
+        "entrance-last-game-second": 68.77981447428465,
+        "exit-first-game-second": 100.45848842710257,
+        "customer-cleared": 113.09209906682372,
+        "exit-last-game-second": 113.44186426326632
+      }
+    }
+  }
+}

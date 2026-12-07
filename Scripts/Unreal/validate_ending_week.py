@@ -1,4 +1,4 @@
-"""Actual cold Title -> New Game -> 17 cycles -> Ending/Credits -> Title/New Game."""
+"""Actual cold Title -> New Game -> 12 cycles -> Ending/Credits -> Title/New Game."""
 import os
 from pathlib import Path
 import unreal

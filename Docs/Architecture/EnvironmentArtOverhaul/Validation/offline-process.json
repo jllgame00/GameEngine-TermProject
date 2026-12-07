@@ -1,0 +1,13 @@
+{
+  "exit": 0,
+  "assertions": true,
+  "complete": true,
+  "cycles": 17,
+  "history": 16,
+  "llm": 16,
+  "unexpected_errors": [],
+  "fatal": null,
+  "ui_packages_stable": true,
+  "scope": "full 17-cycle week",
+  "pass": true
+}

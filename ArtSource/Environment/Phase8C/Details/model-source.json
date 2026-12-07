@@ -1,0 +1,80 @@
+{
+  "SM_JacketFrame": {
+    "bounds_blender_cm": [
+      [
+        -20.799999237060547,
+        -2.359999895095825,
+        -20.799999237060547
+      ],
+      [
+        20.799999237060547,
+        0.0,
+        20.799999237060547
+      ]
+    ],
+    "triangles": 230,
+    "parts": 14,
+    "slots": [
+      "DetailSurfaces",
+      "CoverArtwork"
+    ]
+  },
+  "SM_RecordStockCrate": {
+    "bounds_blender_cm": [
+      [
+        -19.549999237060547,
+        -19.75,
+        0.0
+      ],
+      [
+        19.549999237060547,
+        19.420000076293945,
+        34.70927047729492
+      ]
+    ],
+    "triangles": 4218,
+    "parts": 77,
+    "slots": [
+      "DetailSurfaces",
+      "StockSleeves"
+    ]
+  },
+  "SM_RecordCareTray": {
+    "bounds_blender_cm": [
+      [
+        -16.75,
+        -8.350000381469727,
+        0.0
+      ],
+      [
+        16.75,
+        8.350000381469727,
+        10.34000015258789
+      ]
+    ],
+    "triangles": 5784,
+    "parts": 76,
+    "slots": [
+      "DetailSurfaces"
+    ]
+  },
+  "SM_ListeningStool": {
+    "bounds_blender_cm": [
+      [
+        -20.450000762939453,
+        -20.450000762939453,
+        0.0
+      ],
+      [
+        20.450000762939453,
+        20.450000762939453,
+        64.61491394042969
+      ]
+    ],
+    "triangles": 7632,
+    "parts": 15,
+    "slots": [
+      "DetailSurfaces"
+    ]
+  }
+}

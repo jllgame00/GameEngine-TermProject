@@ -1,0 +1,136 @@
+{
+  "entrance": {
+    "mp4": "entrance.mp4",
+    "sha256": "b9a92d1f8b581a0af98290495b4a8df944e35ae19f6d2fab10d5e84bd1c3c5da",
+    "native_samples": 42,
+    "native_game_seconds": 8.833922855556011,
+    "native_sample_rate_hz": 4.641199687884239,
+    "encoded_stream": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "duration": "8.875000",
+      "nb_frames": "213"
+    },
+    "first_cm": [
+      -625.0,
+      -742.0,
+      90.14999866485596
+    ],
+    "last_seen_cm": [
+      72.71442059672239,
+      159.0757466935889,
+      90.14999866485596
+    ],
+    "y_min_cm": -742.0,
+    "y_max_cm": 159.0757466935889,
+    "threshold_crossings": [
+      {
+        "threshold_y_cm": -610,
+        "interpolated_x_cm": 10.352570050236764,
+        "game_second": 72.00795807308381,
+        "frames": [
+          "entrance/entrance-0021.bmp",
+          "entrance/entrance-0022.bmp"
+        ],
+        "leaf_yaw_degrees": {
+          "BP_Phase8C_ShopDoor": 0.0,
+          "ShopDoorPivot_Left": -95.00000000000001,
+          "ShopDoorPivot_Right": 95.00000000000003,
+          "EXT_Door_Glass_L": -95.00000000000001,
+          "EXT_Door_Glass_R": 95.00000000000003
+        }
+      }
+    ],
+    "leaf_world_yaw_range": {
+      "BP_Phase8C_ShopDoor": [
+        0.0,
+        0.0
+      ],
+      "ShopDoorPivot_Left": [
+        -95.00000000000001,
+        0.0
+      ],
+      "ShopDoorPivot_Right": [
+        0.0,
+        95.00000000000003
+      ],
+      "EXT_Door_Glass_L": [
+        -95.00000000000001,
+        0.0
+      ],
+      "EXT_Door_Glass_R": [
+        0.0,
+        95.00000000000003
+      ]
+    },
+    "visual_source": "Saved/Phase8C/VisualWork/Runs/final-route-1080/route-samples.json"
+  },
+  "exit": {
+    "mp4": "exit.mp4",
+    "sha256": "9b15a07cc87789f1b770190ac5aa489d54dccaf688df700b3b423b203d080f0d",
+    "native_samples": 63,
+    "native_game_seconds": 8.935494363307953,
+    "native_sample_rate_hz": 6.938620011288035,
+    "encoded_stream": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "duration": "8.958333",
+      "nb_frames": "215"
+    },
+    "first_cm": [
+      72.71442059672239,
+      159.0757466935889,
+      90.14999866485596
+    ],
+    "last_seen_cm": [
+      534.5008543668873,
+      -748.4168158964216,
+      90.14999878321578
+    ],
+    "y_min_cm": -775.5763184610262,
+    "y_max_cm": 159.0757466935889,
+    "threshold_crossings": [
+      {
+        "threshold_y_cm": -610,
+        "interpolated_x_cm": 21.401909571147428,
+        "game_second": 122.84814446590251,
+        "frames": [
+          "exit/exit-0032.bmp",
+          "exit/exit-0033.bmp"
+        ],
+        "leaf_yaw_degrees": {
+          "BP_Phase8C_ShopDoor": 0.0,
+          "ShopDoorPivot_Left": -95.00000000000001,
+          "ShopDoorPivot_Right": 95.00000000000003,
+          "EXT_Door_Glass_L": -95.00000000000001,
+          "EXT_Door_Glass_R": 95.00000000000003
+        }
+      }
+    ],
+    "leaf_world_yaw_range": {
+      "BP_Phase8C_ShopDoor": [
+        0.0,
+        0.0
+      ],
+      "ShopDoorPivot_Left": [
+        -95.00000000000001,
+        0.0
+      ],
+      "ShopDoorPivot_Right": [
+        0.0,
+        95.00000000000003
+      ],
+      "EXT_Door_Glass_L": [
+        -95.00000000000001,
+        0.0
+      ],
+      "EXT_Door_Glass_R": [
+        0.0,
+        95.00000000000003
+      ]
+    },
+    "visual_source": "Saved/Phase8C/VisualWork/Runs/final-route-1080/route-samples.json"
+  }
+}

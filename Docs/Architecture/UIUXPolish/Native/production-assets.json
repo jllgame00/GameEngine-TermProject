@@ -1,0 +1,42 @@
+{
+  "source_head": "ed62149c8541fef542923fbc284f86566fac1723",
+  "tracked_scope": [
+    "Content/RecordShop/UI/Dialogue/WBP_Dialogue.uasset",
+    "Content/RecordShop/UI/Ending/WBP_Ending.uasset",
+    "Content/RecordShop/UI/HUD/WBP_DayTransition.uasset",
+    "Content/RecordShop/UI/HUD/WBP_ExploreHUD.uasset",
+    "Content/RecordShop/UI/Listening/WBP_Listening.uasset",
+    "Content/RecordShop/UI/Prologue/WBP_Prologue.uasset",
+    "Content/RecordShop/UI/RecordSelection/WBP_RecordSelect.uasset",
+    "Content/RecordShop/UI/Result/WBP_Result_IntegrationFallback.uasset",
+    "Content/RecordShop/UI/Title/WBP_Title.uasset",
+    "Content/RecordShop/UI/Turntable/WBP_Turntable.uasset"
+  ],
+  "original_asset_hashes": {
+    "Content/RecordShop/UI/Dialogue/WBP_Dialogue.uasset": "240d4c6a5678654fc62f3b2bb864ced9bc91c2f99648ef9c1487d9417ee0e1b0",
+    "Content/RecordShop/UI/Ending/WBP_Ending.uasset": "f9ac2fd850736e8be0c34a087f0f24b9ca217481b1dbce9f301459d37b1f8603",
+    "Content/RecordShop/UI/HUD/WBP_DayTransition.uasset": "ffb8fac3969931466ffcbf3c6a76b93f61dcb104334b5e27a54c2a0e070f75be",
+    "Content/RecordShop/UI/HUD/WBP_ExploreHUD.uasset": "c475d68786415f99c4c127d9cf253ff1b9cdaebad4bc4a12499b4df799a4840b",
+    "Content/RecordShop/UI/Listening/WBP_Listening.uasset": "301d05cf6819935696c1a7687fd129db25e0c8bb85cce4672c91ee89669c0bde",
+    "Content/RecordShop/UI/Prologue/WBP_Prologue.uasset": "d8a78db0d87ac23e745ae703a6f2ecfbe5c063f2cdf6259753d7c696835f67cd",
+    "Content/RecordShop/UI/RecordSelection/WBP_RecordSelect.uasset": "48342ef9229b754a2d7a424e51bde444e466a3779819ba8c38fbed2a431757ab",
+    "Content/RecordShop/UI/Result/WBP_Result_IntegrationFallback.uasset": "62595cb306e45986188a200b93043a6d04561324d1db3a8c1af01793e9f1be05",
+    "Content/RecordShop/UI/Title/WBP_Title.uasset": "0b522fed76d2e8f4d5580056fe47c86dc65a243bf6db8fa0baa92c674ab60d4d",
+    "Content/RecordShop/UI/Turntable/WBP_Turntable.uasset": "2d9cffc51ece4f96621e043c708ec68a727600907ef6b75b0b32a11374c4b62e"
+  },
+  "candidate_asset_hashes": {
+    "Content/RecordShop/UI/Dialogue/WBP_Dialogue.uasset": "adea20618ba5c19e92c0fc6e253e638a03dbbedf509569065953007d51e3574c",
+    "Content/RecordShop/UI/Ending/WBP_Ending.uasset": "c883a118bf898049c6092606e8dd579455e239686e733c3129aec83cf0b64dd6",
+    "Content/RecordShop/UI/HUD/WBP_DayTransition.uasset": "80224029442ab5c631ddae630f7f80276571a461879c674fdf65f0c58bfb303e",
+    "Content/RecordShop/UI/HUD/WBP_ExploreHUD.uasset": "8acf449099e6a0dc5969bf6f270f90eeda2b2081c839c87ceef297e3e9cf93ac",
+    "Content/RecordShop/UI/Listening/WBP_Listening.uasset": "78d08379d2f15a82a7a3694fc06f3bbc7418e68b4fabe4900a7ea57692a44b52",
+    "Content/RecordShop/UI/Prologue/WBP_Prologue.uasset": "404b93da916a1d2d6855754391f33022848dfeffa78d6e3032c055f8ff55ca9b",
+    "Content/RecordShop/UI/RecordSelection/WBP_RecordSelect.uasset": "901f734733a6844037ec81b7381dd91fd45ef0afa85e4e4ab174a7a8d362dceb",
+    "Content/RecordShop/UI/Result/WBP_Result_IntegrationFallback.uasset": "c8582795a8a5e9e09c39ecc9075c8ac0ae02516b1cb0a12dd99e74e980e35c7b",
+    "Content/RecordShop/UI/Title/WBP_Title.uasset": "a9b4c0d491b748c0f9ce0ba99b9a0958145152a4931d040662453ab49a5f5266",
+    "Content/RecordShop/UI/Turntable/WBP_Turntable.uasset": "4ccd102fffaffdeb9380ed77c301288b14c93c3f8af4c5b8f45089cf2dca51a4"
+  },
+  "protected_files_identical": 773,
+  "mode": "promote-final",
+  "previous_verified_shelf": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5"
+}

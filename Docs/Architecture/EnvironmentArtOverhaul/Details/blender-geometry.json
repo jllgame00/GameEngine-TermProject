@@ -1,0 +1,22 @@
+{
+  "SM_JacketFrame": {
+    "triangles": 230,
+    "zero_area_geometry": 0,
+    "degenerate_uv0": 0
+  },
+  "SM_RecordStockCrate": {
+    "triangles": 4218,
+    "zero_area_geometry": 0,
+    "degenerate_uv0": 0
+  },
+  "SM_RecordCareTray": {
+    "triangles": 5784,
+    "zero_area_geometry": 0,
+    "degenerate_uv0": 0
+  },
+  "SM_ListeningStool": {
+    "triangles": 7632,
+    "zero_area_geometry": 0,
+    "degenerate_uv0": 0
+  }
+}

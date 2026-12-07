@@ -1,0 +1,106 @@
+{
+  "source": "Saved/Phase8C/DressShop-225750/result.json",
+  "source_sha256": "7938122baa47a99518fc9b67b11c66fbbd706a8c2fb850fb35ec559d02b8736c",
+  "units": "centimetres, yaw degrees, Unreal world space",
+  "actors": {
+    "Phase8C_RecordCareTray": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_RecordCareTray",
+      "position": [
+        -83,
+        412,
+        90
+      ],
+      "yaw": 9,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_StockingCrate": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_RecordStockCrate",
+      "position": [
+        383,
+        -102,
+        0
+      ],
+      "yaw": 164,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_BentwoodStool": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_ListeningStool",
+      "position": [
+        -40,
+        290,
+        0
+      ],
+      "yaw": 7,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_BentwoodStool_Right": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_ListeningStool",
+      "position": [
+        230,
+        290,
+        0
+      ],
+      "yaw": -9,
+      "physical_collision": false,
+      "cover": null
+    },
+    "Phase8C_WallJacket_01": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame",
+      "position": [
+        449,
+        -318,
+        158
+      ],
+      "yaw": 90,
+      "physical_collision": false,
+      "cover": "RS002"
+    },
+    "Phase8C_WallJacket_02": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame",
+      "position": [
+        449,
+        -254,
+        158
+      ],
+      "yaw": 90,
+      "physical_collision": false,
+      "cover": "RS006"
+    },
+    "Phase8C_WallJacket_03": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame",
+      "position": [
+        -80,
+        599,
+        204
+      ],
+      "yaw": 180,
+      "physical_collision": false,
+      "cover": "RS009"
+    },
+    "Phase8C_WallJacket_04": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame",
+      "position": [
+        62,
+        599,
+        218
+      ],
+      "yaw": 180,
+      "physical_collision": false,
+      "cover": "RS012"
+    },
+    "Phase8C_WallJacket_05": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame",
+      "position": [
+        186,
+        599,
+        204
+      ],
+      "yaw": 180,
+      "physical_collision": false,
+      "cover": "RS010"
+    }
+  }
+}

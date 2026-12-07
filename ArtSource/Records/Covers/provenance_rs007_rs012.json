@@ -1,0 +1,69 @@
+{
+  "author": "OpenAI Codex for RecordShop",
+  "origin": "Original code-authored geometric artwork using the RecordShop sleeve imprint and paper stippling. No external images, fonts, or AI-generated bitmaps.",
+  "intended_use": "Original album cover art created for use in RecordShop and its packaged builds, with no third-party art dependencies.",
+  "generator": "generate_expansion_covers.py",
+  "renderer": "generate_covers.py",
+  "format": "1024 x 1024 opaque RGBA PNG",
+  "versions": {
+    "matplotlib": "3.10.3",
+    "numpy": "2.2.5",
+    "pillow": "11.2.1"
+  },
+  "records": [
+    {
+      "record_id": "RS007",
+      "title": "토요일의 발걸음",
+      "genre": "Swing Jazz",
+      "motif": "Two dance shoes above rhythmic floorboards",
+      "file": "T_RS007_Cover.png",
+      "bytes": 105776,
+      "sha256": "5358da1b9945719198e6f26b21fd66eb7623c5225034bfbc56ad9f07d89a7cb9"
+    },
+    {
+      "record_id": "RS008",
+      "title": "자정의 푸른 방",
+      "genre": "Modern Jazz",
+      "motif": "An empty blue room with moonlight and an offset chair",
+      "file": "T_RS008_Cover.png",
+      "bytes": 93182,
+      "sha256": "5dc60b6b2411e82362ea05f39e6edc703c089e986c976e01606c5af3049e4d38"
+    },
+    {
+      "record_id": "RS009",
+      "title": "오래된 미래",
+      "genre": "Retro Synth-pop Instrumental",
+      "motif": "A banded sun and a sequencer trace in perspective",
+      "file": "T_RS009_Cover.png",
+      "bytes": 103517,
+      "sha256": "7dbe6afe01c7bd15c968c9b960b6537b7a85b97956468c0c5403c8dcb9b7b583"
+    },
+    {
+      "record_id": "RS010",
+      "title": "바람이 부는 쪽으로",
+      "genre": "Bright Indie Folk",
+      "motif": "A paper kite above sunlit rolling hills",
+      "file": "T_RS010_Cover.png",
+      "bytes": 100034,
+      "sha256": "8cefa7d9d5b57271b23ced3c1d73cda3cd1bb4ed017da55e2b41b22c7c91d689"
+    },
+    {
+      "record_id": "RS011",
+      "title": "보내지 못한 편지",
+      "genre": "Fingerpicked Acoustic Guitar",
+      "motif": "An open envelope and six bent string lines",
+      "file": "T_RS011_Cover.png",
+      "bytes": 112896,
+      "sha256": "66ed819309b98524e5ccb606394e367afa1dfa46fa31d877b9f346a597c2844a"
+    },
+    {
+      "record_id": "RS012",
+      "title": "작은 축제",
+      "genre": "Lively Chamber Classical",
+      "motif": "A dancing pair of bowed string instruments",
+      "file": "T_RS012_Cover.png",
+      "bytes": 135933,
+      "sha256": "1bf7dd30d541bfe21c663d7d09112058eeed91d106bea987a1a55c35ddcfa804"
+    }
+  ]
+}

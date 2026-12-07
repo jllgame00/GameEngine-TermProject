@@ -197,7 +197,7 @@ try:
 
     g = fn(bp, 'AdvancePrologue'); end = g.find_graph_entry_pin()
     for stage, title, body, label in [
-        (0, '첫날', '이곳은 부모님이 운영하시는 작은 레코드숍이다.\n부모님은 일주일 동안 가게를 비우신다.\n그동안 내가 7일간 가게를 맡게 되었다.', '메모 읽기'),
+        (0, '첫날', '이곳은 부모님이 운영하시는 작은 레코드숍이다.\n부모님은 닷새 동안 가게를 비우신다.\n그동안 내가 닷새간 가게를 맡게 되었다.', '메모 읽기'),
         (1, '부모님의 메모', '아직 가게 일이 익숙하지 않겠지만,\n손님의 이야기를 듣고 어울리는 음악을 골라주면 된단다.\n오늘이 첫날이야.', '가게 둘러보기')]:
         yes, end = branch(g, end, math(g, 'EqualEqual_IntInt', A=get(g,'PrologueStage'), B=stage))
         yes = assign(g, yes, 'PrologueStage', stage+1)

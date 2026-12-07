@@ -1,0 +1,419 @@
+{
+  "conditions": "Fresh isolated UE 5.8 D3D12 editor process, offscreen PIE, fixed 1920x1080 camera, Morning. Asset streaming finished before sampling. CSVProfile started after at least four wall seconds and 120 frames. Two leading recorded frames precede the 600-frame observer window. Percentiles use linear interpolation. CPU and GPU timings in milliseconds, RSS and WDDM in MiB. WDDM sums the dedicated/shared per-editor counters across adapters. UE GPUMem fields are separately reported engine counters in engine MB. Each scene was measured once.",
+  "before": {
+    "label": "before-performance-1080",
+    "machine": {
+      "engine": "5.8.2-56702186+++UE5+Release-5.8",
+      "host": "Windows 11 (25H2) [10.0.26200.9974] (), CPU: 12th Gen Intel(R) Core(TM) i7-12700KF, GPU: NVIDIA GeForce RTX 3070",
+      "driver": "610.88 (internal:32.0.16.1088, unified:610.88)",
+      "rhi": "D3D12: SM6"
+    },
+    "camera": {
+      "png": "Morning-center-diagonal.png",
+      "eye": [
+        304.0,
+        -396.0,
+        177.0
+      ],
+      "rotation": [
+        -3.1396477512619736,
+        126.70872850830891,
+        5.375829879898043e-08
+      ],
+      "target": [
+        -121,
+        174,
+        138
+      ],
+      "fov": 78.0,
+      "visible_lighting": [
+        "Morning"
+      ]
+    },
+    "viewport": [
+      1920,
+      1080
+    ],
+    "render_cvars": {
+      "r.VSync": 0,
+      "t.MaxFPS": 0,
+      "r.ScreenPercentage": 0,
+      "r.TextureStreaming": 1,
+      "r.DynamicRes.OperationMode": 0,
+      "r.RayTracing": 0,
+      "r.Lumen.HardwareRayTracing": 1,
+      "sg.ViewDistanceQuality": 3,
+      "sg.ShadowQuality": 3,
+      "sg.GlobalIlluminationQuality": 3,
+      "sg.ReflectionQuality": 3,
+      "sg.TextureQuality": 3,
+      "sg.EffectsQuality": 3,
+      "sg.PostProcessQuality": 3,
+      "sg.AntiAliasingQuality": 3
+    },
+    "warm_seconds": 4.0,
+    "warm_frames": 156,
+    "measurement_seconds": 14.961685419082642,
+    "engine_csv": {
+      "FrameTime": {
+        "n": 600,
+        "p50": 24.4046,
+        "p95": 30.9022,
+        "p99": 35.8078,
+        "peak": 41.2258
+      },
+      "GPUTime": {
+        "n": 600,
+        "p50": 22.4311,
+        "p95": 26.8047,
+        "p99": 29.1762,
+        "peak": 32.2655
+      },
+      "GameThreadTime": {
+        "n": 600,
+        "p50": 7.6119,
+        "p95": 10.557,
+        "p99": 12.57,
+        "peak": 17.4408
+      },
+      "RenderThreadTime": {
+        "n": 600,
+        "p50": 0.0014,
+        "p95": 0.0028,
+        "p99": 0.0313,
+        "peak": 0.2429
+      },
+      "RHI/DrawCalls": {
+        "n": 600,
+        "p50": 629.0,
+        "p95": 655.0,
+        "p99": 660.0,
+        "peak": 664.0
+      },
+      "GPUMem/LocalBudgetMB": {
+        "n": 600,
+        "p50": 4936.6094,
+        "p95": 4942.0625,
+        "p99": 4942.0742,
+        "peak": 4942.0742
+      },
+      "GPUMem/LocalUsedMB": {
+        "n": 600,
+        "p50": 4086.4023,
+        "p95": 4086.8398,
+        "p99": 4086.9648,
+        "peak": 4086.9648
+      }
+    },
+    "os_process_mib": {
+      "rss": {
+        "n": 59,
+        "p50": 4569.0234,
+        "p95": 4572.1965,
+        "p99": 4572.6334,
+        "peak": 4572.8555
+      },
+      "private": {
+        "n": 59,
+        "p50": 8699.2539,
+        "p95": 8703.0359,
+        "p99": 8704.4438,
+        "peak": 8704.582
+      }
+    },
+    "os_process_gpu_mib": {
+      "dedicated": {
+        "n": 8,
+        "p50": 4092.957,
+        "p95": 4093.2096,
+        "p99": 4093.2107,
+        "peak": 4093.2109
+      },
+      "shared": {
+        "n": 8,
+        "p50": 364.9492,
+        "p95": 366.2492,
+        "p99": 366.4592,
+        "peak": 366.5117
+      }
+    },
+    "observer_slate_intervals_ms": {
+      "n": 600,
+      "p50": 24.5338,
+      "p95": 30.8288,
+      "p99": 35.1934,
+      "peak": 41.6466
+    },
+    "sources": {
+      "csv": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-performance-1080/User/Saved/Profiling/CSV/Profile(20261203_230512).csv",
+        "sha256": "a296e668d36ace9ab04f546439f55de98d84252b067f78b17c2e6b05e54e0600"
+      },
+      "rss": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-performance-1080/resident.json",
+        "sha256": "24a403d22d64922ae89fc7bbba43a979161f4e40630094c7c9e8dadd6cb89298"
+      },
+      "wddm": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-performance-1080/wddm.log",
+        "sha256": "e68a67f87eeb7a6b233c19fff506d55852a4bfb8d72031c4318c68d351e2d7fe"
+      },
+      "observer": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-performance-1080/result.json",
+        "sha256": "b26747a8cc6fd85bbdffe94f78e24483d18daf42452e08058edac583b15d3c52"
+      },
+      "process": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-performance-1080/process.json",
+        "sha256": "a7df40d2b62297d40c9b9efc9d62229dc9d7f95bf573d2b0539f39ec5eb0e577"
+      },
+      "command": {
+        "path": "Saved/Phase8C/VisualWork/Runs/before-performance-1080/command.json",
+        "sha256": "ce4fd4b44509c0ce766de404166c5b97d7c53bdcd5fe09bd6f7ebb45a08b1aca"
+      }
+    }
+  },
+  "after": {
+    "label": "final-performance-1080",
+    "machine": {
+      "engine": "5.8.2-56702186+++UE5+Release-5.8",
+      "host": "Windows 11 (25H2) [10.0.26200.9974] (), CPU: 12th Gen Intel(R) Core(TM) i7-12700KF, GPU: NVIDIA GeForce RTX 3070",
+      "driver": "610.88 (internal:32.0.16.1088, unified:610.88)",
+      "rhi": "D3D12: SM6"
+    },
+    "camera": {
+      "png": "Morning-center-diagonal.png",
+      "eye": [
+        304.0,
+        -396.0,
+        177.0
+      ],
+      "rotation": [
+        -3.1396477512619736,
+        126.70872850830891,
+        5.375829879898043e-08
+      ],
+      "target": [
+        -121,
+        174,
+        138
+      ],
+      "fov": 78.0,
+      "visible_lighting": [
+        "Morning"
+      ]
+    },
+    "viewport": [
+      1920,
+      1080
+    ],
+    "render_cvars": {
+      "r.VSync": 0,
+      "t.MaxFPS": 0,
+      "r.ScreenPercentage": 0,
+      "r.TextureStreaming": 1,
+      "r.DynamicRes.OperationMode": 0,
+      "r.RayTracing": 0,
+      "r.Lumen.HardwareRayTracing": 1,
+      "sg.ViewDistanceQuality": 3,
+      "sg.ShadowQuality": 3,
+      "sg.GlobalIlluminationQuality": 3,
+      "sg.ReflectionQuality": 3,
+      "sg.TextureQuality": 3,
+      "sg.EffectsQuality": 3,
+      "sg.PostProcessQuality": 3,
+      "sg.AntiAliasingQuality": 3
+    },
+    "warm_seconds": 4.0,
+    "warm_frames": 180,
+    "measurement_seconds": 13.333842992782593,
+    "engine_csv": {
+      "FrameTime": {
+        "n": 600,
+        "p50": 21.7124,
+        "p95": 25.9283,
+        "p99": 29.6574,
+        "peak": 46.27
+      },
+      "GPUTime": {
+        "n": 600,
+        "p50": 20.6812,
+        "p95": 23.4842,
+        "p99": 27.2703,
+        "peak": 30.4268
+      },
+      "GameThreadTime": {
+        "n": 600,
+        "p50": 6.1006,
+        "p95": 7.2118,
+        "p99": 8.204,
+        "peak": 10.2568
+      },
+      "RenderThreadTime": {
+        "n": 600,
+        "p50": 0.0011,
+        "p95": 0.0024,
+        "p99": 0.0074,
+        "peak": 0.1714
+      },
+      "RHI/DrawCalls": {
+        "n": 600,
+        "p50": 720.0,
+        "p95": 756.0,
+        "p99": 819.02,
+        "peak": 841.0
+      },
+      "GPUMem/LocalBudgetMB": {
+        "n": 600,
+        "p50": 5097.3828,
+        "p95": 5097.6406,
+        "p99": 5097.6406,
+        "peak": 5097.6406
+      },
+      "GPUMem/LocalUsedMB": {
+        "n": 600,
+        "p50": 4129.5391,
+        "p95": 4130.5391,
+        "p99": 4130.5391,
+        "peak": 4130.5391
+      }
+    },
+    "os_process_mib": {
+      "rss": {
+        "n": 54,
+        "p50": 4661.4492,
+        "p95": 4673.9029,
+        "p99": 4675.9074,
+        "peak": 4676.1289
+      },
+      "private": {
+        "n": 54,
+        "p50": 8833.9785,
+        "p95": 8847.7139,
+        "p99": 8848.8575,
+        "peak": 8849.0625
+      }
+    },
+    "os_process_gpu_mib": {
+      "dedicated": {
+        "n": 7,
+        "p50": 4136.3242,
+        "p95": 4136.3242,
+        "p99": 4136.3242,
+        "peak": 4136.3242
+      },
+      "shared": {
+        "n": 7,
+        "p50": 369.9023,
+        "p95": 369.9023,
+        "p99": 369.9023,
+        "peak": 369.9023
+      }
+    },
+    "observer_slate_intervals_ms": {
+      "n": 600,
+      "p50": 21.9438,
+      "p95": 26.8137,
+      "p99": 29.9581,
+      "peak": 45.2082
+    },
+    "sources": {
+      "csv": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-performance-1080/User/Saved/Profiling/CSV/Profile(20261203_233714).csv",
+        "sha256": "c54255e400185705654ab744321f19c90a18634841745d4bf315c94eee1893d9"
+      },
+      "rss": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-performance-1080/resident.json",
+        "sha256": "fc533ee3933f50bab9785a8ed2d69ebd0e5b080a4c0b522942abf2c5ee51d9a9"
+      },
+      "wddm": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-performance-1080/wddm.log",
+        "sha256": "886afc94f887a01a5c4ac2b3eed10e83bca85fcad94e5e97103533378570f87d"
+      },
+      "observer": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-performance-1080/result.json",
+        "sha256": "8a764e4da7c5cfb9cb2bc3503691340e167276881d74f8280006d94f581ed37f"
+      },
+      "process": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-performance-1080/process.json",
+        "sha256": "a7df40d2b62297d40c9b9efc9d62229dc9d7f95bf573d2b0539f39ec5eb0e577"
+      },
+      "command": {
+        "path": "Saved/Phase8C/VisualWork/Runs/final-performance-1080/command.json",
+        "sha256": "057450486ae95057ccb4db633648edd673a8d6ad3bc413cbb135955796b82e3f"
+      }
+    }
+  },
+  "after_minus_before": {
+    "engine_csv": {
+      "FrameTime": {
+        "p50": -2.6922,
+        "p95": -4.9739,
+        "p99": -6.1504,
+        "peak": 5.0442
+      },
+      "GPUTime": {
+        "p50": -1.7499,
+        "p95": -3.3205,
+        "p99": -1.9059,
+        "peak": -1.8387
+      },
+      "GameThreadTime": {
+        "p50": -1.5113,
+        "p95": -3.3452,
+        "p99": -4.366,
+        "peak": -7.184
+      },
+      "RenderThreadTime": {
+        "p50": -0.0003,
+        "p95": -0.0004,
+        "p99": -0.0239,
+        "peak": -0.0715
+      },
+      "RHI/DrawCalls": {
+        "p50": 91.0,
+        "p95": 101.0,
+        "p99": 159.02,
+        "peak": 177.0
+      },
+      "GPUMem/LocalBudgetMB": {
+        "p50": 160.7734,
+        "p95": 155.5781,
+        "p99": 155.5664,
+        "peak": 155.5664
+      },
+      "GPUMem/LocalUsedMB": {
+        "p50": 43.1368,
+        "p95": 43.6993,
+        "p99": 43.5743,
+        "peak": 43.5743
+      }
+    },
+    "os_process_mib": {
+      "rss": {
+        "p50": 92.4258,
+        "p95": 101.7064,
+        "p99": 103.274,
+        "peak": 103.2734
+      },
+      "private": {
+        "p50": 134.7246,
+        "p95": 144.678,
+        "p99": 144.4137,
+        "peak": 144.4805
+      }
+    },
+    "os_process_gpu_mib": {
+      "dedicated": {
+        "p50": 43.3672,
+        "p95": 43.1146,
+        "p99": 43.1135,
+        "peak": 43.1133
+      },
+      "shared": {
+        "p50": 4.9531,
+        "p95": 3.6531,
+        "p99": 3.4431,
+        "peak": 3.3906
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "Nanum Gothic Regular": {
+    "sha256": "31cf6994c8c022a086d8ac6f5662b5729d1cdbe26e6886eeeb43e59e89de05dd",
+    "missing": []
+  },
+  "Pretendard Regular": {
+    "sha256": "3ffbacde6ab8411f1d2db54bb9b1f0b3ee2a738932033722cf0388c06aed1c93",
+    "missing": []
+  },
+  "Noto Serif KR Regular": {
+    "sha256": "11f8d5de6f1b79195efba3828aaa2ec95c1178f5ae976fb23c8d53250a9938f3",
+    "missing": [
+      "⅓"
+    ]
+  }
+}

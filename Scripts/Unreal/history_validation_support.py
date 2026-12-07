@@ -1,6 +1,8 @@
 """Assertions for live history production tests; never writes history/day authority."""
 import unreal
 from customer_b_validation_support import expected_score,expected_result
+from phase3_recommendation import expected_visit_score
+from phase10_validation_support import CUSTOMERS, final_score
 FIELDS=('CustomerID','VisitNumber','Day','RecordID','RecommendationScore','RecommendationResult','Sequence')
 def payload(entry):
  if entry is None:return None
@@ -35,7 +37,9 @@ class MemoryChecks:
  def result(self,flow,expected,index,choice):
   identity,number,day,_=expected
   if index:
-   self.entries.append(dict(CustomerID=identity,VisitNumber=number,Day=day,RecordID='RS00'+str(choice),RecommendationScore=expected_score(identity,number,choice),RecommendationResult=expected_result(expected_score(identity,number,choice)),Sequence=len(self.entries)+1))
+   record_id=f'RS{choice:03}'
+   score=final_score(identity,record_id) if identity in CUSTOMERS else expected_visit_score(expected_score(identity,number,choice),identity,number,record_id)
+   self.entries.append(dict(CustomerID=identity,VisitNumber=number,Day=day,RecordID=record_id,RecommendationScore=score,RecommendationResult=expected_result(score),Sequence=len(self.entries)+1))
   assert len(flow.get_editor_property('RecommendationHistory'))==len(self.entries)
   expected_entries=[x for x in self.entries if x['CustomerID']==identity]
   for entry in expected_entries:
@@ -49,8 +53,8 @@ class MemoryChecks:
    context=flow.call_method('GetActiveVisitMemory');prior=[x for x in expected_entries if x['VisitNumber']<number]
    assert bool(context[3])==bool(prior) and payload(context[4])==(prior[-1] if prior else None),'Context included current result'
  def finish(self,flow):
-  assert len(self.entries)==16
-  for identity in ['A','B','C','D','E','F','G','H','I','J']:
+  assert len(self.entries)==11
+  assert sum(bool(x["previous"]) for x in self.observed)==5
+  for identity in sorted({x["CustomerID"] for x in self.entries}):
    assert self.query(flow,identity)==[x for x in self.entries if x['CustomerID']==identity]
-  assert self.entries[0]['RecordID']=='RS002' and self.entries[0]['RecommendationResult']=='GOOD'
   return {'entries':self.entries,'revisit_observations':self.observed,'duplicate_and_copy_isolation':True,'selection_not_recorded':True,'active_reset_rejected':True}

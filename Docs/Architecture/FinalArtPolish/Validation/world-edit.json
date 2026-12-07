@@ -1,0 +1,1194 @@
+{
+  "complete": true,
+  "pass": true,
+  "assets": {
+    "WovenRug": {
+      "min": [
+        -64.0,
+        -116.99999237060547,
+        0.29998093843460083
+      ],
+      "max": [
+        64.0,
+        116.99999237060547,
+        1.8000190258026123
+      ],
+      "slots": [
+        "Rug"
+      ]
+    },
+    "DoorMat": {
+      "min": [
+        -66.5,
+        -28.5,
+        0.2999953627586365
+      ],
+      "max": [
+        66.5,
+        28.5,
+        1.8000046014785767
+      ],
+      "slots": [
+        "Mat"
+      ]
+    },
+    "ReadingLamp": {
+      "min": [
+        -22.231000900268555,
+        -22.231021881103516,
+        0.5999974608421326
+      ],
+      "max": [
+        22.231000900268555,
+        22.230979919433594,
+        155.0
+      ],
+      "slots": [
+        "Iron",
+        "Brass",
+        "Shade"
+      ]
+    },
+    "EntryBell": {
+      "min": [
+        -7.000000953674316,
+        -6.999999523162842,
+        -3.8000004291534424
+      ],
+      "max": [
+        9.25,
+        7.000000476837158,
+        10.40000057220459
+      ],
+      "slots": [
+        "Iron",
+        "Brass"
+      ]
+    },
+    "UpperSash": {
+      "min": [
+        -81.5,
+        -22.399982452392578,
+        -113.95000457763672
+      ],
+      "max": [
+        81.50000762939453,
+        2.6000185012817383,
+        118.5999984741211
+      ],
+      "slots": [
+        "Trim",
+        "Stone"
+      ]
+    },
+    "CanvasAwning": {
+      "min": [
+        -150.0,
+        -83.00001525878906,
+        50.59998321533203
+      ],
+      "max": [
+        150.0,
+        0.29996493458747864,
+        100.0
+      ],
+      "slots": [
+        "Canvas",
+        "Iron",
+        "Brass"
+      ]
+    },
+    "EntryPlanter": {
+      "min": [
+        -34.56697082519531,
+        -29.225265502929688,
+        1.1999967098236084
+      ],
+      "max": [
+        36.41783142089844,
+        38.903194427490234,
+        113.97522735595703
+      ],
+      "slots": [
+        "Pot",
+        "Soil",
+        "Leaf",
+        "LeafDark"
+      ]
+    },
+    "ListeningPress": {
+      "min": [
+        -13.328235626220703,
+        -16.595609664916992,
+        -0.10000243782997131
+      ],
+      "max": [
+        13.328235626220703,
+        16.59560775756836,
+        4.084999084472656
+      ],
+      "slots": [
+        "Paper",
+        "RedPress",
+        "GreenPress"
+      ]
+    }
+  },
+  "layouts": {
+    "Phase8D_ReadingRug": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_WovenRug.SM_8D_WovenRug",
+      "loc": [
+        360,
+        -308,
+        1.1
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "collision": false
+    },
+    "Phase8D_ReadingLamp": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_ReadingLamp.SM_8D_ReadingLamp",
+      "loc": [
+        419,
+        -187,
+        0
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "collision": false
+    },
+    "Phase8D_ReadingPress": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_ListeningPress.SM_8D_ListeningPress",
+      "loc": [
+        365,
+        -391,
+        44.8
+      ],
+      "yaw": 14,
+      "scale": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "collision": false
+    },
+    "Phase8D_ThresholdMat": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_DoorMat.SM_8D_DoorMat",
+      "loc": [
+        0,
+        -566,
+        1.1
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "collision": false
+    },
+    "Phase8D_EntryBell": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_EntryBell.SM_8D_EntryBell",
+      "loc": [
+        67,
+        -598,
+        250
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "collision": false
+    },
+    "Phase8D_IslandEndplate": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        -175,
+        -191.25,
+        68
+      ],
+      "yaw": 0,
+      "scale": [
+        0.47,
+        0.014,
+        0.09
+      ],
+      "collision": false
+    },
+    "Phase8D_StockOnBackLedge": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_RecordStockCrate.SM_RecordStockCrate",
+      "loc": [
+        -203,
+        584,
+        141.55
+      ],
+      "yaw": 180,
+      "scale": [
+        0.53,
+        0.53,
+        0.53
+      ],
+      "collision": false
+    },
+    "Phase8D_LedgeAlbum1": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame.SM_JacketFrame",
+      "loc": [
+        -111,
+        588,
+        157.93200000000002
+      ],
+      "yaw": 180,
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ],
+      "collision": false
+    },
+    "Phase8D_LedgeAlbum2": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame.SM_JacketFrame",
+      "loc": [
+        115,
+        588,
+        158.764
+      ],
+      "yaw": 180,
+      "scale": [
+        0.83,
+        0.83,
+        0.83
+      ],
+      "collision": false
+    },
+    "Phase8D_LedgeAlbum3": {
+      "asset": "/Game/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame.SM_JacketFrame",
+      "loc": [
+        157,
+        588,
+        157.1
+      ],
+      "yaw": 180,
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "collision": false
+    },
+    "Phase8D_UpperWindow0": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_UpperSash.SM_8D_UpperSash",
+      "loc": [
+        -300,
+        -634,
+        575
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "collision": false
+    },
+    "Phase8D_UpperWindow1": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_UpperSash.SM_8D_UpperSash",
+      "loc": [
+        0,
+        -634,
+        575
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "collision": false
+    },
+    "Phase8D_UpperWindow2": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_UpperSash.SM_8D_UpperSash",
+      "loc": [
+        300,
+        -634,
+        575
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "collision": false
+    },
+    "Phase8D_Awning0": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_CanvasAwning.SM_8D_CanvasAwning",
+      "loc": [
+        -265,
+        -620,
+        194
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "collision": false
+    },
+    "Phase8D_Awning1": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_CanvasAwning.SM_8D_CanvasAwning",
+      "loc": [
+        265,
+        -620,
+        194
+      ],
+      "yaw": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "collision": false
+    },
+    "Phase8D_Planter0": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_EntryPlanter.SM_8D_EntryPlanter",
+      "loc": [
+        -430,
+        -665,
+        0
+      ],
+      "yaw": 20,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision": false
+    },
+    "Phase8D_Planter1": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_EntryPlanter.SM_8D_EntryPlanter",
+      "loc": [
+        -110,
+        -665,
+        0
+      ],
+      "yaw": 160,
+      "scale": [
+        0.91,
+        0.91,
+        0.91
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetSash_Bldg4_W_-880_340": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_UpperSash.SM_8D_UpperSash",
+      "loc": [
+        -835.0,
+        -1997,
+        415.0
+      ],
+      "yaw": 180,
+      "scale": [
+        0.67,
+        0.65,
+        0.72
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetSash_Bldg4_W_-710_340": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_UpperSash.SM_8D_UpperSash",
+      "loc": [
+        -665.0,
+        -1997,
+        415.0
+      ],
+      "yaw": 180,
+      "scale": [
+        0.67,
+        0.65,
+        0.72
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetSash_Bldg4_W_-540_340": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_UpperSash.SM_8D_UpperSash",
+      "loc": [
+        -495.0,
+        -1997,
+        415.0
+      ],
+      "yaw": 180,
+      "scale": [
+        0.67,
+        0.65,
+        0.72
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetSash_Bldg4_W_-370_340": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_UpperSash.SM_8D_UpperSash",
+      "loc": [
+        -325.0,
+        -1997,
+        415.0
+      ],
+      "yaw": 180,
+      "scale": [
+        0.67,
+        0.65,
+        0.72
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetSash_Bldg4_W_-200_340": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_UpperSash.SM_8D_UpperSash",
+      "loc": [
+        -155.0,
+        -1997,
+        415.0
+      ],
+      "yaw": 180,
+      "scale": [
+        0.67,
+        0.65,
+        0.72
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetSash_Bldg5_W_20_340": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_UpperSash.SM_8D_UpperSash",
+      "loc": [
+        65.0,
+        -1997,
+        415.0
+      ],
+      "yaw": 180,
+      "scale": [
+        0.67,
+        0.65,
+        0.72
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetSash_Bldg5_W_190_340": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_UpperSash.SM_8D_UpperSash",
+      "loc": [
+        235.0,
+        -1997,
+        415.0
+      ],
+      "yaw": 180,
+      "scale": [
+        0.67,
+        0.65,
+        0.72
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetSash_Bldg5_W_360_340": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_UpperSash.SM_8D_UpperSash",
+      "loc": [
+        405.0,
+        -1997,
+        415.0
+      ],
+      "yaw": 180,
+      "scale": [
+        0.67,
+        0.65,
+        0.72
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetSash_Bldg5_W_530_340": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_UpperSash.SM_8D_UpperSash",
+      "loc": [
+        575.0,
+        -1997,
+        415.0
+      ],
+      "yaw": 180,
+      "scale": [
+        0.67,
+        0.65,
+        0.72
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetSash_Bldg5_W_700_340": {
+      "asset": "/Game/RecordShop/Art/Environment/Phase8D/Meshes/SM_8D_UpperSash.SM_8D_UpperSash",
+      "loc": [
+        745.0,
+        -1997,
+        415.0
+      ],
+      "yaw": 180,
+      "scale": [
+        0.67,
+        0.65,
+        0.72
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetMeridian4_0": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        -882,
+        -1997,
+        140
+      ],
+      "yaw": 0,
+      "scale": [
+        0.1,
+        0.055,
+        2.24
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetMeridian4_1": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        -753,
+        -1997,
+        140
+      ],
+      "yaw": 0,
+      "scale": [
+        0.1,
+        0.055,
+        2.24
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetMeridian4_2": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        -629,
+        -1997,
+        140
+      ],
+      "yaw": 0,
+      "scale": [
+        0.1,
+        0.055,
+        2.24
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetMeridian4_3": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        -505,
+        -1997,
+        140
+      ],
+      "yaw": 0,
+      "scale": [
+        0.1,
+        0.055,
+        2.24
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetMeridian4_4": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        -381,
+        -1997,
+        140
+      ],
+      "yaw": 0,
+      "scale": [
+        0.1,
+        0.055,
+        2.24
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetMeridian4_5": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        -257,
+        -1997,
+        140
+      ],
+      "yaw": 0,
+      "scale": [
+        0.1,
+        0.055,
+        2.24
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetMeridian4_6": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        -128,
+        -1997,
+        140
+      ],
+      "yaw": 0,
+      "scale": [
+        0.1,
+        0.055,
+        2.24
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetRail4_0": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        -505,
+        -1995,
+        40
+      ],
+      "yaw": 0,
+      "scale": [
+        7.68,
+        0.069,
+        0.09
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetRail4_1": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        -505,
+        -1995,
+        201
+      ],
+      "yaw": 0,
+      "scale": [
+        7.68,
+        0.069,
+        0.09
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetRail4_2": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        -505,
+        -1995,
+        251
+      ],
+      "yaw": 0,
+      "scale": [
+        7.68,
+        0.069,
+        0.09
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetMeridian5_0": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        18,
+        -1997,
+        140
+      ],
+      "yaw": 0,
+      "scale": [
+        0.1,
+        0.055,
+        2.24
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetMeridian5_1": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        147,
+        -1997,
+        140
+      ],
+      "yaw": 0,
+      "scale": [
+        0.1,
+        0.055,
+        2.24
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetMeridian5_2": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        271,
+        -1997,
+        140
+      ],
+      "yaw": 0,
+      "scale": [
+        0.1,
+        0.055,
+        2.24
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetMeridian5_3": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        395,
+        -1997,
+        140
+      ],
+      "yaw": 0,
+      "scale": [
+        0.1,
+        0.055,
+        2.24
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetMeridian5_4": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        519,
+        -1997,
+        140
+      ],
+      "yaw": 0,
+      "scale": [
+        0.1,
+        0.055,
+        2.24
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetMeridian5_5": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        643,
+        -1997,
+        140
+      ],
+      "yaw": 0,
+      "scale": [
+        0.1,
+        0.055,
+        2.24
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetMeridian5_6": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        772,
+        -1997,
+        140
+      ],
+      "yaw": 0,
+      "scale": [
+        0.1,
+        0.055,
+        2.24
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetRail5_0": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        395,
+        -1995,
+        40
+      ],
+      "yaw": 0,
+      "scale": [
+        7.68,
+        0.069,
+        0.09
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetRail5_1": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        395,
+        -1995,
+        201
+      ],
+      "yaw": 0,
+      "scale": [
+        7.68,
+        0.069,
+        0.09
+      ],
+      "collision": false
+    },
+    "Phase8D_StreetRail5_2": {
+      "asset": "/Engine/BasicShapes/Cube.Cube",
+      "loc": [
+        395,
+        -1995,
+        251
+      ],
+      "yaw": 0,
+      "scale": [
+        7.68,
+        0.069,
+        0.09
+      ],
+      "collision": false
+    }
+  },
+  "lighting": {
+    "Shop_AreaLight00": {
+      "intensity": [
+        780.0,
+        950.0
+      ],
+      "source_width": [
+        155.0,
+        155.0
+      ],
+      "source_height": [
+        135.0,
+        135.0
+      ],
+      "specular_scale": [
+        0.6600000262260437,
+        0.6600000262260437
+      ],
+      "indirect_lighting_intensity": [
+        1.1799999475479126,
+        1.1799999475479126
+      ]
+    },
+    "Shop_AreaLight01": {
+      "intensity": [
+        780.0,
+        950.0
+      ],
+      "source_width": [
+        155.0,
+        155.0
+      ],
+      "source_height": [
+        135.0,
+        135.0
+      ],
+      "specular_scale": [
+        0.6600000262260437,
+        0.6600000262260437
+      ],
+      "indirect_lighting_intensity": [
+        1.1799999475479126,
+        1.1799999475479126
+      ]
+    },
+    "Shop_AreaLight10": {
+      "intensity": [
+        780.0,
+        950.0
+      ],
+      "source_width": [
+        155.0,
+        155.0
+      ],
+      "source_height": [
+        135.0,
+        135.0
+      ],
+      "specular_scale": [
+        0.6600000262260437,
+        0.6600000262260437
+      ],
+      "indirect_lighting_intensity": [
+        1.1799999475479126,
+        1.1799999475479126
+      ]
+    },
+    "Shop_AreaLight11": {
+      "intensity": [
+        780.0,
+        950.0
+      ],
+      "source_width": [
+        155.0,
+        155.0
+      ],
+      "source_height": [
+        135.0,
+        135.0
+      ],
+      "specular_scale": [
+        0.6600000262260437,
+        0.6600000262260437
+      ],
+      "indirect_lighting_intensity": [
+        1.1799999475479126,
+        1.1799999475479126
+      ]
+    },
+    "EXT_Sign_Wash": {
+      "intensity": [
+        4.800000190734863,
+        4.800000190734863
+      ],
+      "source_radius": [
+        27.0,
+        27.0
+      ],
+      "soft_source_radius": [
+        12.0,
+        12.0
+      ],
+      "specular_scale": [
+        0.3199999928474426,
+        0.3199999928474426
+      ]
+    },
+    "Morning": {
+      "sun": {
+        "intensity": [
+          12.199999809265137,
+          12.199999809265137
+        ],
+        "specular_scale": [
+          0.6600000262260437,
+          0.6600000262260437
+        ],
+        "light_source_angle": [
+          4.099999904632568,
+          4.1
+        ]
+      },
+      "sky": {
+        "intensity": [
+          2.049999952316284,
+          2.049999952316284
+        ]
+      },
+      "exposure": {
+        "override_auto_exposure_bias": [
+          true,
+          true
+        ],
+        "auto_exposure_bias": [
+          0.550000011920929,
+          -0.15000000596046448
+        ],
+        "override_bloom_intensity": [
+          true,
+          true
+        ],
+        "bloom_intensity": [
+          0.3799999952316284,
+          0.3799999952316284
+        ],
+        "override_color_gamma_shadows": [
+          true,
+          true
+        ],
+        "color_gamma_shadows": [
+          "<Struct 'Vector4' (0x0000017DA10A3DF0) {x: 1.055000, y: 1.055000, z: 1.055000, w: 1.000000}>",
+          "<Struct 'Vector4' (0x0000017DA10A3DF0) {x: 1.055000, y: 1.055000, z: 1.055000, w: 1.000000}>"
+        ],
+        "override_color_gain_highlights": [
+          true,
+          true
+        ],
+        "color_gain_highlights": [
+          "<Struct 'Vector4' (0x0000017DA10A3F50) {x: 0.940000, y: 0.940000, z: 0.940000, w: 1.000000}>",
+          "<Struct 'Vector4' (0x0000017DA10A3F50) {x: 0.940000, y: 0.940000, z: 0.940000, w: 1.000000}>"
+        ]
+      }
+    },
+    "Rain": {
+      "sun": {
+        "intensity": [
+          1.25,
+          1.25
+        ],
+        "specular_scale": [
+          0.6600000262260437,
+          0.6600000262260437
+        ],
+        "light_source_angle": [
+          7.0,
+          7.0
+        ]
+      },
+      "sky": {
+        "intensity": [
+          1.6399999856948853,
+          1.6399999856948853
+        ]
+      },
+      "exposure": {
+        "override_auto_exposure_bias": [
+          true,
+          true
+        ],
+        "auto_exposure_bias": [
+          0.7799999713897705,
+          0.029999999329447746
+        ],
+        "override_bloom_intensity": [
+          true,
+          true
+        ],
+        "bloom_intensity": [
+          0.4000000059604645,
+          0.4000000059604645
+        ],
+        "override_color_gamma_shadows": [
+          true,
+          true
+        ],
+        "color_gamma_shadows": [
+          "<Struct 'Vector4' (0x0000017DA45175F0) {x: 1.045000, y: 1.045000, z: 1.045000, w: 1.000000}>",
+          "<Struct 'Vector4' (0x0000017DA45175F0) {x: 1.045000, y: 1.045000, z: 1.045000, w: 1.000000}>"
+        ],
+        "override_color_gain_highlights": [
+          true,
+          true
+        ],
+        "color_gain_highlights": [
+          "<Struct 'Vector4' (0x0000017DA4517750) {x: 0.940000, y: 0.940000, z: 0.940000, w: 1.000000}>",
+          "<Struct 'Vector4' (0x0000017DA4517750) {x: 0.940000, y: 0.940000, z: 0.940000, w: 1.000000}>"
+        ]
+      }
+    },
+    "Sunset": {
+      "sun": {
+        "intensity": [
+          8.199999809265137,
+          8.199999809265137
+        ],
+        "specular_scale": [
+          0.6600000262260437,
+          0.6600000262260437
+        ],
+        "light_source_angle": [
+          3.299999952316284,
+          3.3
+        ]
+      },
+      "sky": {
+        "intensity": [
+          1.2200000286102295,
+          1.2200000286102295
+        ]
+      },
+      "exposure": {
+        "override_auto_exposure_bias": [
+          true,
+          true
+        ],
+        "auto_exposure_bias": [
+          0.46000000834465027,
+          -0.1899999976158142
+        ],
+        "override_bloom_intensity": [
+          true,
+          true
+        ],
+        "bloom_intensity": [
+          0.38999998569488525,
+          0.38999998569488525
+        ],
+        "override_color_gamma_shadows": [
+          true,
+          true
+        ],
+        "color_gamma_shadows": [
+          "<Struct 'Vector4' (0x0000017DA451BBF0) {x: 1.055000, y: 1.055000, z: 1.055000, w: 1.000000}>",
+          "<Struct 'Vector4' (0x0000017DA451BBF0) {x: 1.055000, y: 1.055000, z: 1.055000, w: 1.000000}>"
+        ],
+        "override_color_gain_highlights": [
+          true,
+          true
+        ],
+        "color_gain_highlights": [
+          "<Struct 'Vector4' (0x0000017DA451BD50) {x: 0.940000, y: 0.940000, z: 0.940000, w: 1.000000}>",
+          "<Struct 'Vector4' (0x0000017DA451BD50) {x: 0.940000, y: 0.940000, z: 0.940000, w: 1.000000}>"
+        ]
+      }
+    },
+    "Closing": {
+      "sun": {
+        "intensity": [
+          0.25,
+          0.25
+        ],
+        "specular_scale": [
+          0.6600000262260437,
+          0.6600000262260437
+        ],
+        "light_source_angle": [
+          5.0,
+          5.0
+        ]
+      },
+      "sky": {
+        "intensity": [
+          0.5799999833106995,
+          0.5799999833106995
+        ]
+      },
+      "exposure": {
+        "override_auto_exposure_bias": [
+          true,
+          true
+        ],
+        "auto_exposure_bias": [
+          -0.5400000214576721,
+          -0.5400000214576721
+        ],
+        "override_bloom_intensity": [
+          true,
+          true
+        ],
+        "bloom_intensity": [
+          0.3400000035762787,
+          0.3400000035762787
+        ],
+        "override_color_gamma_shadows": [
+          true,
+          true
+        ],
+        "color_gamma_shadows": [
+          "<Struct 'Vector4' (0x0000017DA4519FF0) {x: 1.085000, y: 1.085000, z: 1.085000, w: 1.000000}>",
+          "<Struct 'Vector4' (0x0000017DA4519FF0) {x: 1.085000, y: 1.085000, z: 1.085000, w: 1.000000}>"
+        ],
+        "override_color_gain_highlights": [
+          true,
+          true
+        ],
+        "color_gain_highlights": [
+          "<Struct 'Vector4' (0x0000017DA451A150) {x: 0.940000, y: 0.940000, z: 0.940000, w: 1.000000}>",
+          "<Struct 'Vector4' (0x0000017DA451A150) {x: 0.940000, y: 0.940000, z: 0.940000, w: 1.000000}>"
+        ]
+      },
+      "turntable": {
+        "intensity": [
+          750.0,
+          750.0
+        ],
+        "source_radius": [
+          25.0,
+          25.0
+        ],
+        "soft_source_radius": [
+          20.0,
+          20.0
+        ],
+        "specular_scale": [
+          0.44999998807907104,
+          0.44999998807907104
+        ]
+      }
+    }
+  }
+}
