@@ -95,7 +95,7 @@ def build_preset(name, P):
     closed = P.get('closed', False)
     for nm, txt, y, yaw, size in (('SignOut', 'CLOSED' if closed else 'OPEN', -617.2, -90, 14 if closed else 16),
                                   ('SignIn', 'SEE YOU<br>TOMORROW' if closed else 'THANK YOU', -612.8, 90, 7 if closed else 9)):
-        t = ACT.spawn_actor_from_class(unreal.TextRenderActor, unreal.Vector(0, y, 183), unreal.Rotator(0, 0, yaw))
+        t = ACT.spawn_actor_from_class(unreal.TextRenderActor, unreal.Vector(40, y, 183), unreal.Rotator(0, 0, yaw))
         tc = t.text_render
         tc.set_text(txt); tc.set_world_size(size)
         tc.set_horizontal_alignment(unreal.HorizTextAligment.EHTA_CENTER)

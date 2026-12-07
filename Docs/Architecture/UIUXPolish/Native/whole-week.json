@@ -1,0 +1,191 @@
+{
+  "after-1080-mock": {
+    "pass": false,
+    "observed_cycles": 8,
+    "fatal": "Traceback (most recent call last):\n  File \"D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\HistoryCleanup\\week-instrumented.py\", line 871, in tick\n    except StopIteration:level.editor_request_end_play();phase['end']=time.monotonic()\n     ^^^^^^^^^^^^^^^^^^\n  File \"D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\HistoryCleanup\\week-instrumented.py\", line 620, in run\n    R['physical_cycles'][-1]['lp_degrees_per_second']=actual_speed\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (78, 360.8279323331631)\n"
+  },
+  "after-1440": {
+    "pass": false,
+    "observed_cycles": 5,
+    "fatal": "Traceback (most recent call last):\n  File \"D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\HistoryCleanup\\week-instrumented.py\", line 901, in tick\n  File \"D:\\univ\\3-1\\GameEngine\\Termproject\\RecordShop\\Saved\\HistoryCleanup\\week-instrumented.py\", line 641, in run\n    yield from frames(3)\n           ^^^^^^^^^^^^^^\nAssertionError: ('RPM sample starvation', 78, 0.8309921026229858, 3, 2)\n"
+  },
+  "after-720": {
+    "pass": true,
+    "viewport": [
+      1280,
+      720
+    ],
+    "cycles": 17,
+    "regular_history_count": 16,
+    "memory_count": 6,
+    "llm_observations": 16,
+    "llm_source": [
+      "fallback"
+    ],
+    "llm_action_montages_observed": [],
+    "turntable_fov": [
+      60
+    ],
+    "physical_five_phase_cycles": 17,
+    "turntable_part_names": [
+      "Lid",
+      "Base",
+      "RPMKnob",
+      "Tonearm",
+      "PlaySwitch"
+    ],
+    "listening_modes": [
+      "default",
+      "full",
+      "skip"
+    ],
+    "audio_handoff_cycles": 17,
+    "modal_input_cycles": 17,
+    "normal_customer_entrance_and_exit": true,
+    "presets": [
+      "Closing",
+      "Morning",
+      "Rain",
+      "Sunset"
+    ],
+    "ending_pages": 9,
+    "credits_skipped": false,
+    "returned_to_title": true,
+    "new_game_fresh_world": true,
+    "package_hash_manifest": {
+      "Content/RecordShop/UI/Dialogue/WBP_Dialogue.uasset": "adea20618ba5c19e92c0fc6e253e638a03dbbedf509569065953007d51e3574c",
+      "Content/RecordShop/UI/Ending/WBP_Ending.uasset": "c883a118bf898049c6092606e8dd579455e239686e733c3129aec83cf0b64dd6",
+      "Content/RecordShop/UI/HUD/WBP_DayTransition.uasset": "80224029442ab5c631ddae630f7f80276571a461879c674fdf65f0c58bfb303e",
+      "Content/RecordShop/UI/HUD/WBP_ExploreHUD.uasset": "8acf449099e6a0dc5969bf6f270f90eeda2b2081c839c87ceef297e3e9cf93ac",
+      "Content/RecordShop/UI/Listening/WBP_Listening.uasset": "78d08379d2f15a82a7a3694fc06f3bbc7418e68b4fabe4900a7ea57692a44b52",
+      "Content/RecordShop/UI/Prologue/WBP_Prologue.uasset": "404b93da916a1d2d6855754391f33022848dfeffa78d6e3032c055f8ff55ca9b",
+      "Content/RecordShop/UI/RecordSelection/WBP_RecordSelect.uasset": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+      "Content/RecordShop/UI/Result/WBP_Result_IntegrationFallback.uasset": "c8582795a8a5e9e09c39ecc9075c8ac0ae02516b1cb0a12dd99e74e980e35c7b",
+      "Content/RecordShop/UI/Title/WBP_Title.uasset": "a9b4c0d491b748c0f9ce0ba99b9a0958145152a4931d040662453ab49a5f5266",
+      "Content/RecordShop/UI/Turntable/WBP_Turntable.uasset": "4ccd102fffaffdeb9380ed77c301288b14c93c3f8af4c5b8f45089cf2dca51a4"
+    },
+    "unexpected_errors": []
+  },
+  "before-1080-recovered": {
+    "pass": false,
+    "observed_cycles": 11,
+    "fatal": null
+  },
+  "before-1440": {
+    "pass": true,
+    "viewport": [
+      2560,
+      1440
+    ],
+    "cycles": 17,
+    "regular_history_count": 16,
+    "memory_count": 6,
+    "llm_observations": 16,
+    "llm_source": [
+      "fallback"
+    ],
+    "llm_action_montages_observed": [],
+    "turntable_fov": [
+      60
+    ],
+    "physical_five_phase_cycles": 17,
+    "turntable_part_names": [
+      "Lid",
+      "Base",
+      "RPMKnob",
+      "Tonearm",
+      "PlaySwitch"
+    ],
+    "listening_modes": [
+      "default",
+      "full",
+      "skip"
+    ],
+    "audio_handoff_cycles": 17,
+    "modal_input_cycles": 17,
+    "normal_customer_entrance_and_exit": true,
+    "presets": [
+      "Closing",
+      "Morning",
+      "Rain",
+      "Sunset"
+    ],
+    "ending_pages": 9,
+    "credits_skipped": false,
+    "returned_to_title": true,
+    "new_game_fresh_world": true,
+    "package_hash_manifest": null,
+    "unexpected_errors": []
+  },
+  "final-1080-recovered": {
+    "pass": false,
+    "observed_cycles": 5,
+    "fatal": null
+  },
+  "final-1440-offline": {
+    "pass": false,
+    "observed_cycles": 3,
+    "fatal": null
+  },
+  "final-720-mock": {
+    "pass": true,
+    "viewport": [
+      1280,
+      720
+    ],
+    "cycles": 17,
+    "regular_history_count": 16,
+    "memory_count": 6,
+    "llm_observations": 16,
+    "llm_source": [
+      "mock"
+    ],
+    "llm_action_montages_observed": [
+      "AM_Angry",
+      "AM_HappyHandGesture",
+      "AM_ThoughtfulHeadNod"
+    ],
+    "turntable_fov": [
+      60
+    ],
+    "physical_five_phase_cycles": 17,
+    "turntable_part_names": [
+      "Lid",
+      "Base",
+      "RPMKnob",
+      "Tonearm",
+      "PlaySwitch"
+    ],
+    "listening_modes": [
+      "default",
+      "full",
+      "skip"
+    ],
+    "audio_handoff_cycles": 17,
+    "modal_input_cycles": 17,
+    "normal_customer_entrance_and_exit": true,
+    "presets": [
+      "Closing",
+      "Morning",
+      "Rain",
+      "Sunset"
+    ],
+    "ending_pages": 4,
+    "credits_skipped": true,
+    "returned_to_title": true,
+    "new_game_fresh_world": true,
+    "package_hash_manifest": {
+      "Content/RecordShop/UI/Dialogue/WBP_Dialogue.uasset": "adea20618ba5c19e92c0fc6e253e638a03dbbedf509569065953007d51e3574c",
+      "Content/RecordShop/UI/Ending/WBP_Ending.uasset": "c883a118bf898049c6092606e8dd579455e239686e733c3129aec83cf0b64dd6",
+      "Content/RecordShop/UI/HUD/WBP_DayTransition.uasset": "80224029442ab5c631ddae630f7f80276571a461879c674fdf65f0c58bfb303e",
+      "Content/RecordShop/UI/HUD/WBP_ExploreHUD.uasset": "8acf449099e6a0dc5969bf6f270f90eeda2b2081c839c87ceef297e3e9cf93ac",
+      "Content/RecordShop/UI/Listening/WBP_Listening.uasset": "78d08379d2f15a82a7a3694fc06f3bbc7418e68b4fabe4900a7ea57692a44b52",
+      "Content/RecordShop/UI/Prologue/WBP_Prologue.uasset": "404b93da916a1d2d6855754391f33022848dfeffa78d6e3032c055f8ff55ca9b",
+      "Content/RecordShop/UI/RecordSelection/WBP_RecordSelect.uasset": "901f734733a6844037ec81b7381dd91fd45ef0afa85e4e4ab174a7a8d362dceb",
+      "Content/RecordShop/UI/Result/WBP_Result_IntegrationFallback.uasset": "c8582795a8a5e9e09c39ecc9075c8ac0ae02516b1cb0a12dd99e74e980e35c7b",
+      "Content/RecordShop/UI/Title/WBP_Title.uasset": "a9b4c0d491b748c0f9ce0ba99b9a0958145152a4931d040662453ab49a5f5266",
+      "Content/RecordShop/UI/Turntable/WBP_Turntable.uasset": "4ccd102fffaffdeb9380ed77c301288b14c93c3f8af4c5b8f45089cf2dca51a4"
+    },
+    "unexpected_errors": []
+  }
+}

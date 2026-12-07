@@ -1,0 +1,205 @@
+{
+  "engines": {
+    "authoring": "Blender 5.2.1 LTS",
+    "runtime_asset_inspection": "Unreal Engine 5.8 editor, fresh file reload"
+  },
+  "packages": {
+    "Content/RecordShop/Art/Environment/ShopDetails/Materials/M_DetailSurfaces.uasset": {
+      "sha256": "c0e242d7bc66b1e52f4a76c4631046c8375cfffe6bc774a7d36fc4f56499cca6",
+      "bytes": 7271
+    },
+    "Content/RecordShop/Art/Environment/ShopDetails/Materials/M_StockSleeves.uasset": {
+      "sha256": "98139f2409567d395ad135d9a2aadf5709d4ad76c3f3ba73a63baa9d47db31fb",
+      "bytes": 5665
+    },
+    "Content/RecordShop/Art/Environment/ShopDetails/Materials/T_DetailSurfaces_Base.uasset": {
+      "sha256": "7308b42bf14787a3b864110f4527113cebac5db0610786b869c67d748e41e6f9",
+      "bytes": 1097828
+    },
+    "Content/RecordShop/Art/Environment/ShopDetails/Materials/T_DetailSurfaces_Normal.uasset": {
+      "sha256": "2ac8cf864ece32e1e33aa46be110554df953d059863b7feb3b8094700acd375e",
+      "bytes": 657565
+    },
+    "Content/RecordShop/Art/Environment/ShopDetails/Materials/T_DetailSurfaces_ORM.uasset": {
+      "sha256": "2f564c9c5de20e3fc7015abde20109a1ea50804236e54e770a37b8974ed24866",
+      "bytes": 467345
+    },
+    "Content/RecordShop/Art/Environment/ShopDetails/Materials/T_StockSleeves.uasset": {
+      "sha256": "e8ccc22632788fd60c1a8a7edb50412c9a152ae52c7b3072163e1ceca7fc24fa",
+      "bytes": 1124464
+    },
+    "Content/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame.uasset": {
+      "sha256": "6a3b4fd8f667ba7799c00a2bfb8e66f68e9a7115a10887a6bb0dc8f5948d969b",
+      "bytes": 18347
+    },
+    "Content/RecordShop/Art/Environment/ShopDetails/SM_ListeningStool.uasset": {
+      "sha256": "fe93ac0d74ce8b61f0e5346ddcacaf5bbdae6970e4e5a14151501f8688ea24c2",
+      "bytes": 226711
+    },
+    "Content/RecordShop/Art/Environment/ShopDetails/SM_RecordCareTray.uasset": {
+      "sha256": "5f1ee7ba534a57c044d0784839964b4a750f96f5bccda4daf6ffc432101de3a9",
+      "bytes": 168948
+    },
+    "Content/RecordShop/Art/Environment/ShopDetails/SM_RecordStockCrate.uasset": {
+      "sha256": "c3035d399c8144949e834217b438ba60203df90ae11461defe9d88c419737d25",
+      "bytes": 119441
+    }
+  },
+  "package_bytes": 3893585,
+  "packages_map_sha256": "c6f2a5b7b2706af4446950a1278d240595b36102e998d34e2552adc524919842",
+  "native_checks": {
+    "build5": {
+      "exit": 0,
+      "report_sha256": "3462c7cf316748857de9ae72906fe6e40984fa2f3e2c92298bdaa90bc92fcff8",
+      "source": "Saved/Phase8C/DetailWork/Native/build5/result.json"
+    },
+    "verify-final": {
+      "exit": 0,
+      "report_sha256": "3462c7cf316748857de9ae72906fe6e40984fa2f3e2c92298bdaa90bc92fcff8",
+      "source": "Saved/Phase8C/DetailWork/Native/verify-final/result.json"
+    }
+  },
+  "source_checks": {
+    "SM_JacketFrame": {
+      "triangles": 230,
+      "zero_area_geometry": 0,
+      "degenerate_uv0": 0
+    },
+    "SM_RecordStockCrate": {
+      "triangles": 4218,
+      "zero_area_geometry": 0,
+      "degenerate_uv0": 0
+    },
+    "SM_RecordCareTray": {
+      "triangles": 5784,
+      "zero_area_geometry": 0,
+      "degenerate_uv0": 0
+    },
+    "SM_ListeningStool": {
+      "triangles": 7632,
+      "zero_area_geometry": 0,
+      "degenerate_uv0": 0
+    }
+  },
+  "protected_original_content": {
+    "original_content_packages": 766,
+    "changed_original_content": {},
+    "missing_original_content": [],
+    "new_files_root": "Content/RecordShop/Art/Environment/ShopDetails",
+    "source": "Saved/Phase8C/baseline-hashes.json"
+  },
+  "source_files": {
+    "Saved/Phase8C/DetailWork/Source/RecordShopDetails.blend": {
+      "sha256": "9deb54935f60c937d86cf93385951e66bf78de0e4309d81dbbf6ac1e0bdf5e88",
+      "bytes": 2916092
+    },
+    "Saved/Phase8C/DetailWork/Source/build_details.py": {
+      "sha256": "54ca7f20284dee8298070854aa62c271851b80c0cbd9a0603fa5e674d3fac064",
+      "bytes": 16712
+    },
+    "Saved/Phase8C/DetailWork/Source/texture_sources.py": {
+      "sha256": "6782533df648bb9c761716f2700252e08d2b06df2315c57f4cd702ed70b4d099",
+      "bytes": 6005
+    },
+    "Saved/Phase8C/DetailWork/Source/product_views.py": {
+      "sha256": "36074f6d47b20e9bd97fb0df11787608181954c761489331c607aa8167191032",
+      "bytes": 2216
+    },
+    "Saved/Phase8C/DetailWork/Source/check_source_uv.py": {
+      "sha256": "52026a82df2d7ac5e8d33cd7c9c0388372d1ce66803f32eaadc9d4b5177d7f84",
+      "bytes": 622
+    },
+    "Saved/Phase8C/DetailWork/Source/import_details.py": {
+      "sha256": "9a1bdac1abee5cc2bf893e17f2cc6576b0ee0557c787176cc531e26ba57f0194",
+      "bytes": 9384
+    },
+    "Saved/Phase8C/DetailWork/Textures/T_DetailSurfaces_Base.png": {
+      "sha256": "8e193062cad7d671bf5632bf42242426f63f9ae6e23535d6a52d3605406c74e6",
+      "bytes": 956185
+    },
+    "Saved/Phase8C/DetailWork/Textures/T_DetailSurfaces_Normal.png": {
+      "sha256": "a73e0549758eecb9cebfc9a398c8c9c02b93ee8c908b409a8ccfe423b7768bae",
+      "bytes": 521907
+    },
+    "Saved/Phase8C/DetailWork/Textures/T_DetailSurfaces_ORM.png": {
+      "sha256": "5b4456c7e141bf73949413b64e03be1d35f9b914fbdc79891f866af667e5a232",
+      "bytes": 401779
+    },
+    "Saved/Phase8C/DetailWork/Textures/T_StockSleeves.png": {
+      "sha256": "3b4c3f59608796ee1ebe274549799fb3a6abb20f3ff18409b17d2f470cd91fc3",
+      "bytes": 1026669
+    },
+    "Saved/Phase8C/DetailWork/FBX/SM_JacketFrame.fbx": {
+      "sha256": "e9739365aa04d3c7af9a59c335c6ea68e83269512fef69c003d009fca2fb141d",
+      "bytes": 24956
+    },
+    "Saved/Phase8C/DetailWork/FBX/SM_ListeningStool.fbx": {
+      "sha256": "9349d9630775d785bb6d96a83016cb2110c3b000e5cd1caad0b3d3ec5e7e6bde",
+      "bytes": 178348
+    },
+    "Saved/Phase8C/DetailWork/FBX/SM_RecordCareTray.fbx": {
+      "sha256": "0820044c4263ac50b14b5711bdbaa4462741c036a821c80e44f7d0eaef185fd6",
+      "bytes": 165052
+    },
+    "Saved/Phase8C/DetailWork/FBX/SM_RecordStockCrate.fbx": {
+      "sha256": "366924ecbe176ac89aabe03a732385f14d6f95d1619852f9d24eb65d61da73f2",
+      "bytes": 93436
+    }
+  },
+  "small_prop_label_font": {
+    "asset": "Content/RecordShop/UI/Fonts/NanumGothic.uasset",
+    "sha256": "de1b60e8bc181a17eaa48bc6eb796518807787956cc49011168dc00ba8220c1a",
+    "license": "Content/RecordShop/Licenses/NanumGothic_OFL_Full.txt"
+  },
+  "evidence": {
+    "Views/SM_JacketFrame.png": {
+      "source": "Saved/Phase8C/DetailWork/Renders/SM_JacketFrame.png",
+      "sha256": "68134ec251d77347f7a86076e47e06a987e53fe0db459f88406558f7030ae728",
+      "bytes": 455917
+    },
+    "Views/SM_RecordStockCrate.png": {
+      "source": "Saved/Phase8C/DetailWork/Renders/SM_RecordStockCrate.png",
+      "sha256": "c00065172b33f2fbdf711f04d31fa06455ed98adc972758bdd04d4b4a758c2af",
+      "bytes": 542169
+    },
+    "Views/SM_RecordCareTray.png": {
+      "source": "Saved/Phase8C/DetailWork/Renders/SM_RecordCareTray.png",
+      "sha256": "281b365e2f283c28598a13cb21235713f2e1013621ed683fe371f6c23fad4245",
+      "bytes": 404727
+    },
+    "Views/SM_ListeningStool.png": {
+      "source": "Saved/Phase8C/DetailWork/Renders/SM_ListeningStool.png",
+      "sha256": "2246d905d4a82e9e0a66e84d84d0cb902c5c70044934d3ce8fc03f88b2ea0b10",
+      "bytes": 433428
+    },
+    "gallery.jpg": {
+      "source": "Saved/Phase8C/DetailWork/Renders/four-details-final.jpg",
+      "sha256": "d920b8f230e2f38deb160fb99c963fa553c8757e0cc0e52bd9597db9f0809036",
+      "bytes": 111400
+    },
+    "unreal-assets.json": {
+      "source": "Saved/Phase8C/DetailWork/Native/build5/result.json",
+      "sha256": "3462c7cf316748857de9ae72906fe6e40984fa2f3e2c92298bdaa90bc92fcff8",
+      "bytes": 7839
+    },
+    "blender-geometry.json": {
+      "source": "Saved/Phase8C/DetailWork/source-uv.json",
+      "sha256": "ef90422069e17f1788e087f4b6fed834890c16e5bbf844a57b43f88dbd07fc2b",
+      "bytes": 445
+    },
+    "baseline-inventory.json": {
+      "source": "Saved/Phase8C/DetailWork/baseline-detail-inventory.json",
+      "sha256": "4a58a113ccfb5452a2bf58fb833131f7bc9dd221b97a46f6792ee11d4c9b0c9e",
+      "bytes": 12289
+    },
+    "sleeve-provenance.json": {
+      "source": "Saved/Phase8C/DetailWork/cover-provenance.json",
+      "sha256": "38c1923946021ee49c2bf40d0a7f76963f07ebb840a910c90e78718b24495128",
+      "bytes": 2571
+    },
+    "candidate-placements.json": {
+      "sha256": "caee4f6c9ca3e55ddb7902aa49ee98d9426ba0046e9d1db6ed2f38527b2f151c",
+      "bytes": 2659
+    }
+  }
+}

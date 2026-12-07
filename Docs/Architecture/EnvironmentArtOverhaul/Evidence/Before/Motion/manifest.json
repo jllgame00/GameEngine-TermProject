@@ -1,0 +1,78 @@
+{
+  "entrance": {
+    "mp4": "entrance.mp4",
+    "sha256": "98c63a21b459cb8664bbb223757a008350d69a17f9a9880f675b675dee06d9e0",
+    "native_samples": 33,
+    "native_game_seconds": 4.037929195910692,
+    "native_sample_rate_hz": 7.924854163467543,
+    "encoded_stream": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "duration": "4.083333",
+      "nb_frames": "98"
+    },
+    "first_cm": [
+      0.0,
+      -490.0,
+      90.14999866485596
+    ],
+    "last_seen_cm": [
+      70.88880041557508,
+      141.81748828344777,
+      90.14999866485596
+    ],
+    "y_min_cm": -490.0,
+    "y_max_cm": 141.81748828344777,
+    "threshold_crossings": [],
+    "leaf_world_yaw_range": {
+      "EXT_Door_Glass_L": [
+        0.0,
+        0.0
+      ],
+      "EXT_Door_Glass_R": [
+        0.0,
+        0.0
+      ]
+    },
+    "visual_source": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/route-samples.json"
+  },
+  "exit": {
+    "mp4": "exit.mp4",
+    "sha256": "99b7fa81eb37342b968d8a3d85358c4e9add5ef21697f6dba43ae03347d0a342",
+    "native_samples": 34,
+    "native_game_seconds": 3.4858218282461166,
+    "native_sample_rate_hz": 9.466921037844289,
+    "encoded_stream": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "duration": "3.541667",
+      "nb_frames": "85"
+    },
+    "first_cm": [
+      70.88880041557508,
+      141.81748828344777,
+      90.14999866485596
+    ],
+    "last_seen_cm": [
+      11.11599828631146,
+      -348.76581117482306,
+      90.14999866485596
+    ],
+    "y_min_cm": -348.76581117482306,
+    "y_max_cm": 141.81748828344777,
+    "threshold_crossings": [],
+    "leaf_world_yaw_range": {
+      "EXT_Door_Glass_L": [
+        0.0,
+        0.0
+      ],
+      "EXT_Door_Glass_R": [
+        0.0,
+        0.0
+      ]
+    },
+    "visual_source": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/route-samples.json"
+  }
+}

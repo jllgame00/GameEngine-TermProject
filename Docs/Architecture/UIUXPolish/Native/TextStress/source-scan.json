@@ -1,0 +1,148 @@
+{
+  "method": "Native visit SourceTable export and UMG generated-class RecordAwareReactions defaults, plus offline project fallback routes. Length is Unicode code points, including spaces and newlines.",
+  "native_coverage": {
+    "visit_definitions": 17,
+    "dialogue_tables": 12,
+    "unique_routed_rows": 104,
+    "result_candidates": 1464
+  },
+  "dialogue_route_arrays": [
+    "OrderedRows",
+    "BestIntroRows",
+    "GoodIntroRows",
+    "PoorIntroRows",
+    "AllPositiveOutroRows",
+    "OtherMemoryOutroRows"
+  ],
+  "result_scope": "ResultBestText, ResultGoodText, ResultPoorText, base and previous-POOR RecordAwareReactions, and project expected_feedback for the three grades and two history conditions across 12 records and 17 visits. Candidate route keys may resolve to identical text. Dynamically generated statements and runtime history-comparison sentences are separate from this authored-body scan.",
+  "visit_definitions": {
+    "DA_A1_Narrative": {
+      "sha256": "21aa10a737f5f879d15a3c9c57583b38b15a9ad1044499ccbbb558bd2a49007a",
+      "source_table": "/Game/CustomerDialogue"
+    },
+    "DA_A2_Narrative": {
+      "sha256": "48215d9d26c0972eacaad8e5ca21b23ed17e18f0a45d172dda0bd1ff26e71f49",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_A_RevisitDialogue"
+    },
+    "DA_A3_Narrative": {
+      "sha256": "8ef65495ec4403de2260e5ae9d66279cf3df3c73fe4886c0924537919e175baf",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_A_RevisitDialogue"
+    },
+    "DA_B1_Narrative": {
+      "sha256": "151127d68aad56bb14f4cd73726e1a741a19ccb06dd47d586502203ae11af1c4",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_B_Dialogue"
+    },
+    "DA_B2_Narrative": {
+      "sha256": "de5fb6a27f49df487db2444d0617f488ba33a8b0d6630a056242d0e2e842c0f0",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_B_Dialogue"
+    },
+    "DA_B3_Narrative": {
+      "sha256": "b9a16951498e1a7caa3b2acb3d59afd6d424434b6af37ab15451b72cbf8fb9a7",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_B_Dialogue"
+    },
+    "DA_C1_Narrative": {
+      "sha256": "fe669b0174a93fe746db775a08fa63077fb45c6df4af49869a1b8a485d029ba0",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_C_Dialogue"
+    },
+    "DA_C2_Narrative": {
+      "sha256": "4a6f70256bfc2b6caa6f98bf3923e40bfa0204cdaf28cd18ba634e5fed4cb796",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_C_Dialogue"
+    },
+    "DA_D1_Narrative": {
+      "sha256": "11442e3b3ff4667b0f7f6b789a96f168306145f613b43f1e1a04823a3f13e5b3",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_D_Dialogue"
+    },
+    "DA_D2_Narrative": {
+      "sha256": "4ffc777ea29ca8aadc1b8e90b978fa655b08983b92908146d08d0ecaa03aae7b",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_D_Dialogue"
+    },
+    "DA_E1_Narrative": {
+      "sha256": "d0f6d7887aaa3a47bb7194e5074d3964435732196db39e420830a7f1da93700d",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_E_Dialogue"
+    },
+    "DA_F1_Narrative": {
+      "sha256": "8c7afad2f38f372f79efd71ea0b323ff03dcbf496e1a923dd49ddc93a0b7fcc0",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_F_Dialogue"
+    },
+    "DA_G1_Narrative": {
+      "sha256": "7171971490e458ff5ef252ae2379b3f4f9fbd3f14a770c6b955f45b2d6c51887",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_G_Dialogue"
+    },
+    "DA_H1_Narrative": {
+      "sha256": "bd8e5d9d333dadee85ae825cfa80cd5f40e07443b221e5217f52aa857343a951",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_H_Dialogue"
+    },
+    "DA_I1_Narrative": {
+      "sha256": "2004acde536d901e5a551f7f8131efb63b551cb545f4ea649a2dc304001f768f",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_I_Dialogue"
+    },
+    "DA_J1_Narrative": {
+      "sha256": "91fd4d0d214e127ab776c1cb769038dede01ea4729e728d5d2625e64946c829c",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_J_Dialogue"
+    },
+    "DA_TutorialNarrative": {
+      "sha256": "63da4e53ac5c331f6b6b92dbe21027a1d3643ea7f103b21582ad9c05d7322e50",
+      "source_table": "/Game/RecordShop/Data/Narrative/DT_TutorialDialogue"
+    }
+  },
+  "source_tables": {
+    "/Game/CustomerDialogue": "872dbd16f39cbc4b61da81dbd9dfa6bcbc0ad4dd9379136300894d0850f3eed5",
+    "/Game/RecordShop/Data/Narrative/DT_A_RevisitDialogue": "b6f318f69b00dfe25faaf1549be25ec444663fa4ce10908e4514ac69f0c83d13",
+    "/Game/RecordShop/Data/Narrative/DT_B_Dialogue": "10997e8777142c966027605bc2ca7ebd0aa6e994bbe970b02e35a43bc5cacde8",
+    "/Game/RecordShop/Data/Narrative/DT_C_Dialogue": "cf2522cb463283d0a786b798e98af2d0a42d2ccd9ff5fabd0a8838455efae7ae",
+    "/Game/RecordShop/Data/Narrative/DT_D_Dialogue": "3e9b10adf1fcad455a7f1497c52e7b9bcb7c571a93107650e313aa8e40a1995c",
+    "/Game/RecordShop/Data/Narrative/DT_E_Dialogue": "497345ff2c8668f6de988b648000b50b992c998b055747b3015e4969cbe71457",
+    "/Game/RecordShop/Data/Narrative/DT_F_Dialogue": "0eab6e764055446c5b826ad7018b04aae976af1a65672473f0d67d622efb8091",
+    "/Game/RecordShop/Data/Narrative/DT_G_Dialogue": "640a7a23e3f3d293efa445c0288841a0c2c68e104099d273108bc75aac43c217",
+    "/Game/RecordShop/Data/Narrative/DT_H_Dialogue": "e7172979150f73b35d57232231354dac91d0c5f194fdee6e36ce51ad56df9d3f",
+    "/Game/RecordShop/Data/Narrative/DT_I_Dialogue": "ca30b53cf71133bc7a7fb4dbccbdbc38adafc710185100d214fcd51c73e596a3",
+    "/Game/RecordShop/Data/Narrative/DT_J_Dialogue": "4a84b517269e33103f2d1c6269cdc62c9446061b7613221dac941ed5ac45e576",
+    "/Game/RecordShop/Data/Narrative/DT_TutorialDialogue": "c59f5486f89786d2d6f490c6f3e44cdee822ab15d1830512e0d83b5f4031a74d"
+  },
+  "longest_authored": {
+    "dialogue": {
+      "source": "/Game/RecordShop/Data/Narrative/DT_D_Dialogue.DT_D_Dialogue#D2_Memory_BEST",
+      "text": "지난번 들었던 판은 교대 뒤에 앉아서 생각을 멈추기에 좋았습니다. 그 뒤로 집에서도 바로 일어나지 않고 잠깐 앉아 있습니다.",
+      "characters": 69,
+      "candidate_strings": 104,
+      "speaker": "시설관리 기사 손님"
+    },
+    "result": {
+      "source": "RecordAwareReactions#J_V1|RS011|POOR",
+      "text": "혼자 듣기 좋은 핑거피킹 기타도 잘 들었어요. 저는 처음 듣는 곡이어도 진행을 따라갈 만한 재즈가 듣고 싶었어요. 나중에 조용히 앉을 때 익숙한 합주를 다시 찾아볼게요.\n\n음반 골라주셔서 고마워요. 그럼 가볼게요.",
+      "characters": 119,
+      "candidate_strings": 1464,
+      "record_title": "보내지 못한 편지",
+      "grade_heading": "아쉬운 선택  |  취향 0~1 / 3 일치"
+    }
+  },
+  "exported_catalogue_cross_check": {
+    "asset": "Scripts/LLM/catalog.json",
+    "sha256": "cf1006b28355803b96f3206905629a29d1689ce1d197048121fc62e6cb366a80",
+    "visits": 16,
+    "records": 12,
+    "authored_bodies": 387,
+    "included": [
+      "music_first",
+      "action_first",
+      "music_first_after_poor"
+    ],
+    "longest_characters": 119
+  },
+  "contract_stress_fixture": {
+    "fixture_result_key": "J_V1|RS010|POOR|NARRATIVE_TAIL",
+    "fixture_lp_title": "바람이 부는 쪽으로",
+    "longest_catalogue_title_chars": 10,
+    "fixture_speaker": "장을 본 손님",
+    "fixture_grade_heading": "아쉬운 선택  |  취향 0~1 / 3 일치",
+    "generated_text": "오늘 들려주신 ‘바람이 부는 쪽으로’이 오래 기억에 남을 것 같아요. 창가 자리에 앉아 천천히 듣고 싶어요. 친구와 걷던 골목도 떠올랐어요. 그때는 마음이 참 복잡했거든요. 지금도 가끔 생각나요. 이 가게에 들르길 잘했어요. 다음에 들를 때는 음악을 들으며 떠올린 이야기도 들려드릴게요.",
+    "generated_chars": 160,
+    "authored_tail": "나중에 조용히 앉을 때 익숙한 합주를 다시 찾아볼게요.",
+    "authored_tail_chars": 30,
+    "exit_text": "음반 골라주셔서 고마워요. 그럼 가볼게요.",
+    "fixture_result": "오늘 들려주신 ‘바람이 부는 쪽으로’이 오래 기억에 남을 것 같아요. 창가 자리에 앉아 천천히 듣고 싶어요. 친구와 걷던 골목도 떠올랐어요. 그때는 마음이 참 복잡했거든요. 지금도 가끔 생각나요. 이 가게에 들르길 잘했어요. 다음에 들를 때는 음악을 들으며 떠올린 이야기도 들려드릴게요. 나중에 조용히 앉을 때 익숙한 합주를 다시 찾아볼게요.\n\n음반 골라주셔서 고마워요. 그럼 가볼게요.",
+    "message_chars": 216,
+    "generated_utf8_bytes": 390,
+    "exit_characters": 23
+  }
+}

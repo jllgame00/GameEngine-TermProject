@@ -1,0 +1,37 @@
+RecordShop — Third-party asset notices
+
+RecordShop soundtrack RS001–RS012 — RecordShop team, created using Suno
+https://suno.com/terms
+The artist names shown in the game are fictional.
+
+Cigar Room Environment — Hane Studios
+Source: https://www.fab.com/listings/4da78da6-44b3-4adf-8883-219fe17b44d4
+Original project credits: Hane Studios (producer), Kerem Çal (developer), and
+Beren Sarı and Cansu Su (project leads).
+Public listing license: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+RecordShop uses selected shelving, materials, and textures in its own shop layout.
+
+Vintage Stereo Hi-Fi Stack w/ Speakers — Glowbox3D
+Source: https://www.fab.com/listings/1afd7fc3-779b-472c-972e-aee662096a80
+Public listing license: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+RecordShop uses the imported material and textures with separate Unreal meshes for
+the turntable base, record, and moving tonearm.
+
+UE5 Mannequin locomotion animations — Epic Games
+RecordShop uses retargeted mannequin movement animations. Unreal Engine notices
+are shown in the game's Credits.
+Source: https://dev.epicgames.com/documentation/en-us/unreal-engine/third-person-template-in-unreal-engine
+
+Customer listening and reaction animations — Adobe Mixamo
+RecordShop uses embedded shared animations, including retargeted clips and in-place
+variants. The team-created Customer01 model uses Mixamo-based rigging.
+Source: https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html
+Adobe Terms: https://www.adobe.com/legal/terms.html
+
+NanumGothic v3.020 — Sandoll Communications Inc.
+Copyright © 2011 NHN Corporation. All rights reserved. Font designed by Sandoll Communications Inc.
+The bundled font's original metadata contains this notice. The accompanying
+NanumGothic_OFL_Full.txt carries the upstream 2010 notice and full OFL 1.1 text.
+Source: https://help.naver.com/service/30016/contents/18088?osType=PC

@@ -1,0 +1,638 @@
+{
+  "screens": {
+    "/Game/RecordShop/UI/Dialogue/WBP_Dialogue": {
+      "designer_widget_count": 7,
+      "archived_types": {
+        "Border": 1,
+        "Button": 1,
+        "CanvasPanel": 1,
+        "RichTextBlock": 2,
+        "TextBlock": 1,
+        "VerticalBox": 1
+      },
+      "default_fonts": {
+        "NextLabel": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 19.0,
+          "weight": "Default"
+        },
+        "DialogueText": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 22.0,
+          "weight": "Default"
+        },
+        "Speaker": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 22.0,
+          "weight": "Default"
+        }
+      }
+    },
+    "/Game/RecordShop/UI/Ending/WBP_Ending": {
+      "designer_widget_count": 10,
+      "archived_types": {
+        "Border": 1,
+        "Button": 2,
+        "CanvasPanel": 1,
+        "RichTextBlock": 5,
+        "VerticalBox": 1
+      },
+      "default_fonts": {
+        "RecordID": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 19.0,
+          "weight": "Default"
+        },
+        "SkipCreditsLabel": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 18.0,
+          "weight": "Default"
+        },
+        "Heading": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 17.0,
+          "weight": "Default"
+        },
+        "RecordTitle": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 29.0,
+          "weight": "Default"
+        },
+        "ScoreStatus": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        }
+      }
+    },
+    "/Game/RecordShop/UI/HUD/WBP_DayTransition": {
+      "designer_widget_count": 13,
+      "archived_types": {
+        "Border": 2,
+        "Button": 1,
+        "CanvasPanel": 1,
+        "RichTextBlock": 7,
+        "VerticalBox": 2
+      },
+      "default_fonts": {
+        "RecordID": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 19.0,
+          "weight": "Default"
+        },
+        "Heading": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 28.0,
+          "weight": "Default"
+        },
+        "RecordTitle": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 29.0,
+          "weight": "Default"
+        },
+        "ScoreStatus": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        },
+        "TransitionBody": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 17.0,
+          "weight": "Default"
+        },
+        "TransitionDay": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 19.0,
+          "weight": "Default"
+        },
+        "TransitionHeading": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 27.0,
+          "weight": "Default"
+        }
+      }
+    },
+    "/Game/RecordShop/UI/HUD/WBP_ExploreHUD": {
+      "designer_widget_count": 20,
+      "archived_types": {
+        "Border": 4,
+        "Button": 1,
+        "CanvasPanel": 1,
+        "RichTextBlock": 10,
+        "VerticalBox": 4
+      },
+      "default_fonts": {
+        "RecordID": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 19.0,
+          "weight": "Default"
+        },
+        "DayText": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        },
+        "GoalText": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 22.0,
+          "weight": "Default"
+        },
+        "Heading": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 28.0,
+          "weight": "Default"
+        },
+        "InteractionText": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 18.0,
+          "weight": "Default"
+        },
+        "PlaybackStatusText": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 15.0,
+          "weight": "Default"
+        },
+        "ProgressText": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 16.0,
+          "weight": "Default"
+        },
+        "RecordTitle": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 29.0,
+          "weight": "Default"
+        },
+        "ScoreStatus": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        },
+        "TrackText": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        }
+      }
+    },
+    "/Game/RecordShop/UI/Listening/WBP_Listening": {
+      "designer_widget_count": 15,
+      "archived_types": {
+        "Border": 1,
+        "Button": 3,
+        "CanvasPanel": 1,
+        "HorizontalBox": 1,
+        "RichTextBlock": 8,
+        "VerticalBox": 1
+      },
+      "default_fonts": {
+        "RecordID": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        },
+        "FinishListeningLabel": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 18.0,
+          "weight": "Default"
+        },
+        "ListenThroughLabel": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 18.0,
+          "weight": "Default"
+        },
+        "Heading": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 28.0,
+          "weight": "Default"
+        },
+        "ListeningArtist": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 18.0,
+          "weight": "Default"
+        },
+        "ListeningMode": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 16.0,
+          "weight": "Default"
+        },
+        "RecordTitle": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 26.0,
+          "weight": "Default"
+        },
+        "ScoreStatus": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 22.0,
+          "weight": "Default"
+        }
+      }
+    },
+    "/Game/RecordShop/UI/Prologue/WBP_Prologue": {
+      "designer_widget_count": 8,
+      "archived_types": {
+        "Border": 1,
+        "Button": 1,
+        "CanvasPanel": 1,
+        "RichTextBlock": 4,
+        "VerticalBox": 1
+      },
+      "default_fonts": {
+        "RecordID": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 19.0,
+          "weight": "Default"
+        },
+        "Heading": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 28.0,
+          "weight": "Default"
+        },
+        "RecordTitle": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 29.0,
+          "weight": "Default"
+        },
+        "ScoreStatus": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        }
+      }
+    },
+    "/Game/RecordShop/UI/RecordSelection/WBP_RecordSelect": {
+      "designer_widget_count": 124,
+      "archived_types": {
+        "Border": 2,
+        "Button": 20,
+        "CanvasPanel": 1,
+        "HorizontalBox": 11,
+        "Image": 13,
+        "RichTextBlock": 37,
+        "ScaleBox": 13,
+        "ScrollBox": 1,
+        "SizeBox": 4,
+        "TextBlock": 4,
+        "VerticalBox": 18
+      },
+      "default_fonts": {
+        "FilterLabelAll": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 16.0,
+          "weight": "Default"
+        },
+        "FilterLabelClassical": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 16.0,
+          "weight": "Default"
+        },
+        "FilterLabelElectronic": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 16.0,
+          "weight": "Default"
+        },
+        "FilterLabelFolk": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 16.0,
+          "weight": "Default"
+        },
+        "FilterLabelJazz": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 16.0,
+          "weight": "Default"
+        },
+        "PreviewButtonLabel": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 19.0,
+          "weight": "Default"
+        },
+        "RecommendButtonLabel": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 19.0,
+          "weight": "Default"
+        },
+        "ShelfCloseLabel": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 19.0,
+          "weight": "Default"
+        },
+        "TextBlock_1": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 22.0,
+          "weight": "Default"
+        },
+        "TextBlock_2": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 22.0,
+          "weight": "Default"
+        },
+        "TextBlock_3": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 22.0,
+          "weight": "Default"
+        },
+        "TextBlock_0": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 34.0,
+          "weight": "Default"
+        },
+        "DetailArtist": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 18.0,
+          "weight": "Default"
+        },
+        "DetailDescription": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 18.0,
+          "weight": "Default"
+        },
+        "DetailGenre": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 16.0,
+          "weight": "Default"
+        },
+        "DetailTitle": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 29.0,
+          "weight": "Default"
+        },
+        "ShelfQuote": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        },
+        "SleeveSelected1": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 13.0,
+          "weight": "Default"
+        },
+        "SleeveSelected10": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 13.0,
+          "weight": "Default"
+        },
+        "SleeveSelected11": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 13.0,
+          "weight": "Default"
+        },
+        "SleeveSelected12": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 13.0,
+          "weight": "Default"
+        },
+        "SleeveSelected2": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 13.0,
+          "weight": "Default"
+        },
+        "SleeveSelected3": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 13.0,
+          "weight": "Default"
+        },
+        "SleeveSelected4": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 13.0,
+          "weight": "Default"
+        },
+        "SleeveSelected5": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 13.0,
+          "weight": "Default"
+        },
+        "SleeveSelected6": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 13.0,
+          "weight": "Default"
+        },
+        "SleeveSelected7": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 13.0,
+          "weight": "Default"
+        },
+        "SleeveSelected8": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 13.0,
+          "weight": "Default"
+        },
+        "SleeveSelected9": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 13.0,
+          "weight": "Default"
+        },
+        "SleeveTitle1": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 21.0,
+          "weight": "Default"
+        },
+        "SleeveTitle10": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 21.0,
+          "weight": "Default"
+        },
+        "SleeveTitle11": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 21.0,
+          "weight": "Default"
+        },
+        "SleeveTitle12": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 21.0,
+          "weight": "Default"
+        },
+        "SleeveTitle2": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 21.0,
+          "weight": "Default"
+        },
+        "SleeveTitle3": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 21.0,
+          "weight": "Default"
+        },
+        "SleeveTitle4": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 21.0,
+          "weight": "Default"
+        },
+        "SleeveTitle5": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 21.0,
+          "weight": "Default"
+        },
+        "SleeveTitle6": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 21.0,
+          "weight": "Default"
+        },
+        "SleeveTitle7": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 21.0,
+          "weight": "Default"
+        },
+        "SleeveTitle8": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 21.0,
+          "weight": "Default"
+        },
+        "SleeveTitle9": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 21.0,
+          "weight": "Default"
+        }
+      }
+    },
+    "/Game/RecordShop/UI/Result/WBP_Result_IntegrationFallback": {
+      "designer_widget_count": 11,
+      "archived_types": {
+        "Border": 1,
+        "Button": 1,
+        "CanvasPanel": 1,
+        "RichTextBlock": 6,
+        "TextBlock": 1,
+        "VerticalBox": 1
+      },
+      "default_fonts": {
+        "ContinueLabel": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 19.0,
+          "weight": "Default"
+        },
+        "Heading": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 28.0,
+          "weight": "Default"
+        },
+        "RecordID": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 16.0,
+          "weight": "Default"
+        },
+        "RecordTitle": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 24.0,
+          "weight": "Default"
+        },
+        "ResultOutcome": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 16.0,
+          "weight": "Default"
+        },
+        "ResultReaction": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        },
+        "ScoreStatus": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 17.0,
+          "weight": "Default"
+        }
+      }
+    },
+    "/Game/RecordShop/UI/Title/WBP_Title": {
+      "designer_widget_count": 10,
+      "archived_types": {
+        "Border": 1,
+        "Button": 2,
+        "CanvasPanel": 1,
+        "RichTextBlock": 5,
+        "VerticalBox": 1
+      },
+      "default_fonts": {
+        "RecordID": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 21.0,
+          "weight": "Default"
+        },
+        "QuitLabel": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 18.0,
+          "weight": "Default"
+        },
+        "Heading": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 28.0,
+          "weight": "Default"
+        },
+        "RecordTitle": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 49.0,
+          "weight": "Default"
+        },
+        "ScoreStatus": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 15.0,
+          "weight": "Default"
+        }
+      }
+    },
+    "/Game/RecordShop/UI/Turntable/WBP_Turntable": {
+      "designer_widget_count": 24,
+      "archived_types": {
+        "Border": 2,
+        "Button": 8,
+        "CanvasPanel": 1,
+        "RichTextBlock": 1,
+        "TextBlock": 9,
+        "VerticalBox": 3
+      },
+      "default_fonts": {
+        "PhysicalHint": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 19.0,
+          "weight": "Default"
+        },
+        "TextBlock_6": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        },
+        "TextBlock_0": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        },
+        "TextBlock_1": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        },
+        "TextBlock_7": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        },
+        "TextBlock_3": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        },
+        "TextBlock_4": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        },
+        "TextBlock_5": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        },
+        "TextBlock_2": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 20.0,
+          "weight": "Default"
+        },
+        "PreviewNote": {
+          "object": "/Game/RecordShop/UI/Fonts/NanumGothic_Font.NanumGothic_Font",
+          "size": 18.0,
+          "weight": "Default"
+        }
+      }
+    }
+  },
+  "font_objects": [
+    "/Game/RecordShop/UI/Fonts/NanumGothic",
+    "/Game/RecordShop/UI/Fonts/NanumGothic_Font"
+  ]
+}

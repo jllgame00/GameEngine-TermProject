@@ -1,0 +1,56 @@
+{
+  "head": "41be26b",
+  "branch": "feature/customer-ai",
+  "original_assets_modified": [],
+  "source_fbx_unchanged": {
+    "C02": true,
+    "C03": true
+  },
+  "asset_counts": {
+    "C02": {
+      "Blueprint": 1,
+      "Material": 3,
+      "Skeleton": 1,
+      "SkeletalMesh": 1,
+      "Texture2D": 10,
+      "BlendSpace": 1,
+      "AnimBlueprint": 1,
+      "AnimMontage": 5,
+      "IKRigDefinition": 2,
+      "IKRetargeter": 1,
+      "AnimSequence": 25
+    },
+    "C03": {
+      "Blueprint": 1,
+      "Material": 1,
+      "Skeleton": 1,
+      "SkeletalMesh": 1,
+      "Texture2D": 4,
+      "BlendSpace": 1,
+      "AnimBlueprint": 1,
+      "AnimMontage": 5,
+      "IKRigDefinition": 2,
+      "IKRetargeter": 1,
+      "AnimSequence": 25
+    }
+  },
+  "runtime_complete": true,
+  "render_review_complete": true,
+  "walk": {
+    "C02": {
+      "walk_speed_max": 180.0,
+      "walk_ground_speed_max": 180.0,
+      "walk_should_move_observed": true
+    },
+    "C03": {
+      "walk_speed_max": 180.00000000000085,
+      "walk_ground_speed_max": 180.00000000000085,
+      "walk_should_move_observed": true
+    }
+  },
+  "known_limits": [
+    "C02 limited finger chains; POOR hand/sleeve contact clipping",
+    "Existing BP_Customer retains ActiveReactionMontage after natural completion until Stop/Cleanup",
+    "GameFlow C01-specific Talking casts intentionally unchanged; schedule integration deferred"
+  ]
+}

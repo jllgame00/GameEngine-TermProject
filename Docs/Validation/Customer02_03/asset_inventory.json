@@ -1,0 +1,661 @@
+{
+  "C02": {
+    "parent": "<Object '/Game/RecordShop/Characters/Customers/Common/BP_Customer.BP_Customer_C' (0x000001C77DAC8500) Class 'BlueprintGeneratedClass'>",
+    "mesh": "/Game/RecordShop/Characters/Customers/Customer02/Mesh/SKM_C02.SKM_C02",
+    "skeleton": "/Game/RecordShop/Characters/Customers/Customer02/Mesh/SKEL_C02.SKEL_C02",
+    "bones": 34,
+    "animbp": "<Object '/Game/RecordShop/Animation/Customers/Customer02/ABP_C02.ABP_C02_C' (0x000001C77C560E00) Class 'AnimBlueprintGeneratedClass'>",
+    "relative_location": "<Struct 'Vector' (0x000001C7818C7980) {x: 0.000000, y: 0.000000, z: -90.000000}>",
+    "relative_rotation": "<Struct 'Rotator' (0x000001C7818C7998) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "relative_scale": "<Struct 'Vector' (0x000001C7818C79B0) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "capsule_halfheight": 88.0,
+    "capsule_radius": 34.0,
+    "max_walk_speed": 180.0,
+    "montages": {
+      "TalkingMontage": "/Game/RecordShop/Animation/Customers/Customer02/Montages/AM_C02_Talk_01.AM_C02_Talk_01",
+      "ListeningMontage": "/Game/RecordShop/Animation/Customers/Customer02/Montages/AM_ListeningToMusic.AM_ListeningToMusic",
+      "BestReactionMontage": "/Game/RecordShop/Animation/Customers/Customer02/Montages/AM_HappyHandGesture.AM_HappyHandGesture",
+      "GoodReactionMontage": "/Game/RecordShop/Animation/Customers/Customer02/Montages/AM_ThoughtfulHeadNod.AM_ThoughtfulHeadNod",
+      "PoorReactionMontage": "/Game/RecordShop/Animation/Customers/Customer02/Montages/AM_Angry.AM_Angry"
+    },
+    "textures": [
+      {
+        "asset": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_0_BaseColor.T_C02_0_BaseColor",
+        "width": 4096,
+        "height": 4096,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "normal_flip_green": false,
+        "virtual": false,
+        "mipgen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>",
+        "lod_bias": 0,
+        "source": [
+          "C:/Users/user/Desktop/Projects/GameEngine-TermProject/ArtSource/Characters/Customers/Customer02/Textures/T_C02_0_BaseColor.png"
+        ],
+        "source_exists": true
+      },
+      {
+        "asset": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_0_Metallic.T_C02_0_Metallic",
+        "width": 4096,
+        "height": 4096,
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_MASKS: 2>",
+        "normal_flip_green": false,
+        "virtual": false,
+        "mipgen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>",
+        "lod_bias": 0,
+        "source": [
+          "C:/Users/user/Desktop/Projects/GameEngine-TermProject/ArtSource/Characters/Customers/Customer02/Textures/T_C02_0_Metallic.png"
+        ],
+        "source_exists": true
+      },
+      {
+        "asset": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_0_Normal.T_C02_0_Normal",
+        "width": 4096,
+        "height": 4096,
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>",
+        "normal_flip_green": true,
+        "virtual": false,
+        "mipgen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>",
+        "lod_bias": 0,
+        "source": [
+          "C:/Users/user/Desktop/Projects/GameEngine-TermProject/ArtSource/Characters/Customers/Customer02/Textures/T_C02_0_Normal.png"
+        ],
+        "source_exists": true
+      },
+      {
+        "asset": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_0_Roughness.T_C02_0_Roughness",
+        "width": 4096,
+        "height": 4096,
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_MASKS: 2>",
+        "normal_flip_green": false,
+        "virtual": false,
+        "mipgen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>",
+        "lod_bias": 0,
+        "source": [
+          "C:/Users/user/Desktop/Projects/GameEngine-TermProject/ArtSource/Characters/Customers/Customer02/Textures/T_C02_0_Roughness.png"
+        ],
+        "source_exists": true
+      },
+      {
+        "asset": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_1_BaseColor.T_C02_1_BaseColor",
+        "width": 900,
+        "height": 700,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "normal_flip_green": false,
+        "virtual": false,
+        "mipgen": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+        "lod_bias": 0,
+        "source": [
+          "C:/Users/user/Desktop/Projects/GameEngine-TermProject/ArtSource/Characters/Customers/Customer02/Textures/T_C02_1_BaseColor.png"
+        ],
+        "source_exists": true
+      },
+      {
+        "asset": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_1_Metallic.T_C02_1_Metallic",
+        "width": 900,
+        "height": 700,
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_MASKS: 2>",
+        "normal_flip_green": false,
+        "virtual": false,
+        "mipgen": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+        "lod_bias": 0,
+        "source": [
+          "C:/Users/user/Desktop/Projects/GameEngine-TermProject/ArtSource/Characters/Customers/Customer02/Textures/T_C02_1_Metallic.png"
+        ],
+        "source_exists": true
+      },
+      {
+        "asset": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_1_Normal.T_C02_1_Normal",
+        "width": 900,
+        "height": 700,
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>",
+        "normal_flip_green": true,
+        "virtual": false,
+        "mipgen": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+        "lod_bias": 0,
+        "source": [
+          "C:/Users/user/Desktop/Projects/GameEngine-TermProject/ArtSource/Characters/Customers/Customer02/Textures/T_C02_1_Normal.png"
+        ],
+        "source_exists": true
+      },
+      {
+        "asset": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_1_Roughness.T_C02_1_Roughness",
+        "width": 900,
+        "height": 700,
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_MASKS: 2>",
+        "normal_flip_green": false,
+        "virtual": false,
+        "mipgen": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+        "lod_bias": 0,
+        "source": [
+          "C:/Users/user/Desktop/Projects/GameEngine-TermProject/ArtSource/Characters/Customers/Customer02/Textures/T_C02_1_Roughness.png"
+        ],
+        "source_exists": true
+      },
+      {
+        "asset": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_2_BaseColor.T_C02_2_BaseColor",
+        "width": 1024,
+        "height": 1024,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "normal_flip_green": false,
+        "virtual": false,
+        "mipgen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>",
+        "lod_bias": 0,
+        "source": [
+          "C:/Users/user/Desktop/Projects/GameEngine-TermProject/ArtSource/Characters/Customers/Customer02/Textures/T_C02_2_BaseColor.png"
+        ],
+        "source_exists": true
+      },
+      {
+        "asset": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_2_Roughness.T_C02_2_Roughness",
+        "width": 1024,
+        "height": 1024,
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_MASKS: 2>",
+        "normal_flip_green": false,
+        "virtual": false,
+        "mipgen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>",
+        "lod_bias": 0,
+        "source": [
+          "C:/Users/user/Desktop/Projects/GameEngine-TermProject/ArtSource/Characters/Customers/Customer02/Textures/T_C02_2_Roughness.png"
+        ],
+        "source_exists": true
+      }
+    ],
+    "assets": [
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Blueprints/BP_Customer02.BP_Customer02",
+        "class": "Blueprint"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Materials/M_C02_Bangs.M_C02_Bangs",
+        "class": "Material"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Materials/M_C02_Body.M_C02_Body",
+        "class": "Material"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Materials/M_C02_SkinPatch.M_C02_SkinPatch",
+        "class": "Material"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Mesh/SKEL_C02.SKEL_C02",
+        "class": "Skeleton"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Mesh/SKM_C02.SKM_C02",
+        "class": "SkeletalMesh"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_0_BaseColor.T_C02_0_BaseColor",
+        "class": "Texture2D"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_0_Metallic.T_C02_0_Metallic",
+        "class": "Texture2D"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_0_Normal.T_C02_0_Normal",
+        "class": "Texture2D"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_0_Roughness.T_C02_0_Roughness",
+        "class": "Texture2D"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_1_BaseColor.T_C02_1_BaseColor",
+        "class": "Texture2D"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_1_Metallic.T_C02_1_Metallic",
+        "class": "Texture2D"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_1_Normal.T_C02_1_Normal",
+        "class": "Texture2D"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_1_Roughness.T_C02_1_Roughness",
+        "class": "Texture2D"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_2_BaseColor.T_C02_2_BaseColor",
+        "class": "Texture2D"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer02/Textures/T_C02_2_Roughness.T_C02_2_Roughness",
+        "class": "Texture2D"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/A_C02_BS_Idle_Walk_Run.A_C02_BS_Idle_Walk_Run",
+        "class": "BlendSpace"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/ABP_C02.ABP_C02",
+        "class": "AnimBlueprint"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Montages/AM_Angry.AM_Angry",
+        "class": "AnimMontage"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Montages/AM_C02_Talk_01.AM_C02_Talk_01",
+        "class": "AnimMontage"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Montages/AM_HappyHandGesture.AM_HappyHandGesture",
+        "class": "AnimMontage"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Montages/AM_ListeningToMusic.AM_ListeningToMusic",
+        "class": "AnimMontage"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Montages/AM_ThoughtfulHeadNod.AM_ThoughtfulHeadNod",
+        "class": "AnimMontage"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Retarget/IK_C01_Source_C02.IK_C01_Source_C02",
+        "class": "IKRigDefinition"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Retarget/IK_C02.IK_C02",
+        "class": "IKRigDefinition"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Retarget/RTG_C01_C02.RTG_C01_C02",
+        "class": "IKRetargeter"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_Angry.A_Angry",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Jog_Bwd.A_C02_MF_Unarmed_Jog_Bwd",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Jog_Bwd_Left.A_C02_MF_Unarmed_Jog_Bwd_Left",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Jog_Bwd_Right.A_C02_MF_Unarmed_Jog_Bwd_Right",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Jog_Fwd.A_C02_MF_Unarmed_Jog_Fwd",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Jog_Fwd_Left.A_C02_MF_Unarmed_Jog_Fwd_Left",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Jog_Fwd_Right.A_C02_MF_Unarmed_Jog_Fwd_Right",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Jog_Left.A_C02_MF_Unarmed_Jog_Left",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Jog_Right.A_C02_MF_Unarmed_Jog_Right",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Walk_Bwd.A_C02_MF_Unarmed_Walk_Bwd",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Walk_Bwd_Left.A_C02_MF_Unarmed_Walk_Bwd_Left",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Walk_Bwd_Right.A_C02_MF_Unarmed_Walk_Bwd_Right",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Walk_Fwd.A_C02_MF_Unarmed_Walk_Fwd",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Walk_Fwd_Left.A_C02_MF_Unarmed_Walk_Fwd_Left",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Walk_Fwd_Right.A_C02_MF_Unarmed_Walk_Fwd_Right",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Walk_Left.A_C02_MF_Unarmed_Walk_Left",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MF_Unarmed_Walk_Right.A_C02_MF_Unarmed_Walk_Right",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MM_Fall_Loop.A_C02_MM_Fall_Loop",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MM_Idle.A_C02_MM_Idle",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MM_Jump.A_C02_MM_Jump",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_MM_Land.A_C02_MM_Land",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_C02_Talk_01.A_C02_Talk_01",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_HappyHandGesture.A_HappyHandGesture",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_ListeningToMusic.A_ListeningToMusic",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer02/Sequences/A_ThoughtfulHeadNod.A_ThoughtfulHeadNod",
+        "class": "AnimSequence"
+      }
+    ],
+    "materials": [
+      {
+        "slot": "Body",
+        "material": "/Game/RecordShop/Characters/Customers/Customer02/Materials/M_C02_Body.M_C02_Body"
+      },
+      {
+        "slot": "SkinPatch",
+        "material": "/Game/RecordShop/Characters/Customers/Customer02/Materials/M_C02_SkinPatch.M_C02_SkinPatch"
+      },
+      {
+        "slot": "Bangs",
+        "material": "/Game/RecordShop/Characters/Customers/Customer02/Materials/M_C02_Bangs.M_C02_Bangs"
+      }
+    ]
+  },
+  "C03": {
+    "parent": "<Object '/Game/RecordShop/Characters/Customers/Common/BP_Customer.BP_Customer_C' (0x000001C77DAC8500) Class 'BlueprintGeneratedClass'>",
+    "mesh": "/Game/RecordShop/Characters/Customers/Customer03/Mesh/SKM_C03.SKM_C03",
+    "skeleton": "/Game/RecordShop/Characters/Customers/Customer03/Mesh/SKEL_C03.SKEL_C03",
+    "bones": 66,
+    "animbp": "<Object '/Game/RecordShop/Animation/Customers/Customer03/ABP_C03.ABP_C03_C' (0x000001C781B91C00) Class 'AnimBlueprintGeneratedClass'>",
+    "relative_location": "<Struct 'Vector' (0x000001C6FD110180) {x: 0.000000, y: 0.000000, z: -95.000000}>",
+    "relative_rotation": "<Struct 'Rotator' (0x000001C6FD110198) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "relative_scale": "<Struct 'Vector' (0x000001C6FD1101B0) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "capsule_halfheight": 93.0,
+    "capsule_radius": 34.0,
+    "max_walk_speed": 180.0,
+    "montages": {
+      "TalkingMontage": "/Game/RecordShop/Animation/Customers/Customer03/Montages/AM_C03_Talk_01.AM_C03_Talk_01",
+      "ListeningMontage": "/Game/RecordShop/Animation/Customers/Customer03/Montages/AM_ListeningToMusic.AM_ListeningToMusic",
+      "BestReactionMontage": "/Game/RecordShop/Animation/Customers/Customer03/Montages/AM_HappyHandGesture.AM_HappyHandGesture",
+      "GoodReactionMontage": "/Game/RecordShop/Animation/Customers/Customer03/Montages/AM_ThoughtfulHeadNod.AM_ThoughtfulHeadNod",
+      "PoorReactionMontage": "/Game/RecordShop/Animation/Customers/Customer03/Montages/AM_Angry.AM_Angry"
+    },
+    "textures": [
+      {
+        "asset": "/Game/RecordShop/Characters/Customers/Customer03/Textures/T_C03_0_BaseColor.T_C03_0_BaseColor",
+        "width": 4096,
+        "height": 4096,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "normal_flip_green": false,
+        "virtual": false,
+        "mipgen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>",
+        "lod_bias": 0,
+        "source": [
+          "C:/Users/user/Desktop/Projects/GameEngine-TermProject/ArtSource/Characters/Customers/Customer03/Textures/T_C03_0_BaseColor.png"
+        ],
+        "source_exists": true
+      },
+      {
+        "asset": "/Game/RecordShop/Characters/Customers/Customer03/Textures/T_C03_0_Metallic.T_C03_0_Metallic",
+        "width": 4096,
+        "height": 4096,
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_MASKS: 2>",
+        "normal_flip_green": false,
+        "virtual": false,
+        "mipgen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>",
+        "lod_bias": 0,
+        "source": [
+          "C:/Users/user/Desktop/Projects/GameEngine-TermProject/ArtSource/Characters/Customers/Customer03/Textures/T_C03_0_Metallic.png"
+        ],
+        "source_exists": true
+      },
+      {
+        "asset": "/Game/RecordShop/Characters/Customers/Customer03/Textures/T_C03_0_Normal.T_C03_0_Normal",
+        "width": 4096,
+        "height": 4096,
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>",
+        "normal_flip_green": true,
+        "virtual": false,
+        "mipgen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>",
+        "lod_bias": 0,
+        "source": [
+          "C:/Users/user/Desktop/Projects/GameEngine-TermProject/ArtSource/Characters/Customers/Customer03/Textures/T_C03_0_Normal.png"
+        ],
+        "source_exists": true
+      },
+      {
+        "asset": "/Game/RecordShop/Characters/Customers/Customer03/Textures/T_C03_0_Roughness.T_C03_0_Roughness",
+        "width": 4096,
+        "height": 4096,
+        "srgb": false,
+        "compression": "<TextureCompressionSettings.TC_MASKS: 2>",
+        "normal_flip_green": false,
+        "virtual": false,
+        "mipgen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>",
+        "lod_bias": 0,
+        "source": [
+          "C:/Users/user/Desktop/Projects/GameEngine-TermProject/ArtSource/Characters/Customers/Customer03/Textures/T_C03_0_Roughness.png"
+        ],
+        "source_exists": true
+      }
+    ],
+    "assets": [
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer03/Blueprints/BP_Customer03.BP_Customer03",
+        "class": "Blueprint"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer03/Materials/M_C03_Body.M_C03_Body",
+        "class": "Material"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer03/Mesh/SKEL_C03.SKEL_C03",
+        "class": "Skeleton"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer03/Mesh/SKM_C03.SKM_C03",
+        "class": "SkeletalMesh"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer03/Textures/T_C03_0_BaseColor.T_C03_0_BaseColor",
+        "class": "Texture2D"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer03/Textures/T_C03_0_Metallic.T_C03_0_Metallic",
+        "class": "Texture2D"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer03/Textures/T_C03_0_Normal.T_C03_0_Normal",
+        "class": "Texture2D"
+      },
+      {
+        "path": "/Game/RecordShop/Characters/Customers/Customer03/Textures/T_C03_0_Roughness.T_C03_0_Roughness",
+        "class": "Texture2D"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/A_C03_BS_Idle_Walk_Run.A_C03_BS_Idle_Walk_Run",
+        "class": "BlendSpace"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/ABP_C03.ABP_C03",
+        "class": "AnimBlueprint"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Montages/AM_Angry.AM_Angry",
+        "class": "AnimMontage"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Montages/AM_C03_Talk_01.AM_C03_Talk_01",
+        "class": "AnimMontage"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Montages/AM_HappyHandGesture.AM_HappyHandGesture",
+        "class": "AnimMontage"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Montages/AM_ListeningToMusic.AM_ListeningToMusic",
+        "class": "AnimMontage"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Montages/AM_ThoughtfulHeadNod.AM_ThoughtfulHeadNod",
+        "class": "AnimMontage"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Retarget/IK_C01_Source_C03.IK_C01_Source_C03",
+        "class": "IKRigDefinition"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Retarget/IK_C03.IK_C03",
+        "class": "IKRigDefinition"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Retarget/RTG_C01_C03.RTG_C01_C03",
+        "class": "IKRetargeter"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_Angry.A_Angry",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Jog_Bwd.A_C03_MF_Unarmed_Jog_Bwd",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Jog_Bwd_Left.A_C03_MF_Unarmed_Jog_Bwd_Left",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Jog_Bwd_Right.A_C03_MF_Unarmed_Jog_Bwd_Right",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Jog_Fwd.A_C03_MF_Unarmed_Jog_Fwd",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Jog_Fwd_Left.A_C03_MF_Unarmed_Jog_Fwd_Left",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Jog_Fwd_Right.A_C03_MF_Unarmed_Jog_Fwd_Right",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Jog_Left.A_C03_MF_Unarmed_Jog_Left",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Jog_Right.A_C03_MF_Unarmed_Jog_Right",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Walk_Bwd.A_C03_MF_Unarmed_Walk_Bwd",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Walk_Bwd_Left.A_C03_MF_Unarmed_Walk_Bwd_Left",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Walk_Bwd_Right.A_C03_MF_Unarmed_Walk_Bwd_Right",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Walk_Fwd.A_C03_MF_Unarmed_Walk_Fwd",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Walk_Fwd_Left.A_C03_MF_Unarmed_Walk_Fwd_Left",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Walk_Fwd_Right.A_C03_MF_Unarmed_Walk_Fwd_Right",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Walk_Left.A_C03_MF_Unarmed_Walk_Left",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MF_Unarmed_Walk_Right.A_C03_MF_Unarmed_Walk_Right",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MM_Fall_Loop.A_C03_MM_Fall_Loop",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MM_Idle.A_C03_MM_Idle",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MM_Jump.A_C03_MM_Jump",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_MM_Land.A_C03_MM_Land",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_C03_Talk_01.A_C03_Talk_01",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_HappyHandGesture.A_HappyHandGesture",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_ListeningToMusic.A_ListeningToMusic",
+        "class": "AnimSequence"
+      },
+      {
+        "path": "/Game/RecordShop/Animation/Customers/Customer03/Sequences/A_ThoughtfulHeadNod.A_ThoughtfulHeadNod",
+        "class": "AnimSequence"
+      }
+    ],
+    "materials": [
+      {
+        "slot": "Body",
+        "material": "/Game/RecordShop/Characters/Customers/Customer03/Materials/M_C03_Body.M_C03_Body"
+      }
+    ]
+  },
+  "modified_existing_assets": [],
+  "source_fbx_unchanged": {
+    "C02": true,
+    "C03": true
+  }
+}

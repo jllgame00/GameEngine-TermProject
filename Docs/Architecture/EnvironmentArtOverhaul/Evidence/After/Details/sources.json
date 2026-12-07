@@ -1,0 +1,106 @@
+{
+  "Morning-reading-nook": {
+    "png": "Morning-reading-nook.png",
+    "eye": [
+      108.0,
+      -83.0,
+      146.0
+    ],
+    "rotation": [
+      -10.351359101360284,
+      -37.24478289265948,
+      -5.184097067892488e-08
+    ],
+    "target": [
+      400,
+      -305,
+      79
+    ],
+    "fov": 60.0,
+    "visible_lighting": [
+      "Morning"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-reading-nook-1080/Morning-reading-nook.png",
+    "sha256": "f4cd9043ddf992adf963e3c75778153d7c38e572886d24f049b23a4009a74cad",
+    "review_jpg": "Morning-reading-nook.jpg",
+    "review_sha256": "2c141850ad31caf2e0ddf3fed1e11357af92627be9e5b07780223c992a534a20"
+  },
+  "Rain-reading-nook": {
+    "png": "Rain-reading-nook.png",
+    "eye": [
+      108.0,
+      -83.0,
+      146.0
+    ],
+    "rotation": [
+      -10.351359101360284,
+      -37.24478289265948,
+      -5.184097067892488e-08
+    ],
+    "target": [
+      400,
+      -305,
+      79
+    ],
+    "fov": 60.0,
+    "visible_lighting": [
+      "Rain"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-reading-nook-1080/Rain-reading-nook.png",
+    "sha256": "e3a80b5e048b45992f7cecffc8d5d0b19101ee068cfe6590fbf1cfbb807a2bb0",
+    "review_jpg": "Rain-reading-nook.jpg",
+    "review_sha256": "a8ad10934c87f8238b2afd00403dfc836182af49c2784109ad1b6cab5ca6d301"
+  },
+  "Sunset-reading-nook": {
+    "png": "Sunset-reading-nook.png",
+    "eye": [
+      108.0,
+      -83.0,
+      146.0
+    ],
+    "rotation": [
+      -10.351359101360284,
+      -37.24478289265948,
+      -5.184097067892488e-08
+    ],
+    "target": [
+      400,
+      -305,
+      79
+    ],
+    "fov": 60.0,
+    "visible_lighting": [
+      "Sunset"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-reading-nook-1080/Sunset-reading-nook.png",
+    "sha256": "14ea69ebf1536fd0fa43a5680fc8bdc955947e6bd6ce30e1fc46679b09903610",
+    "review_jpg": "Sunset-reading-nook.jpg",
+    "review_sha256": "ff601355b528f69862762018bb135792c720dfcb337174ceeedbe0176fd7e684"
+  },
+  "Closing-reading-nook": {
+    "png": "Closing-reading-nook.png",
+    "eye": [
+      108.0,
+      -83.0,
+      146.0
+    ],
+    "rotation": [
+      -10.351359101360284,
+      -37.24478289265948,
+      -5.184097067892488e-08
+    ],
+    "target": [
+      400,
+      -305,
+      79
+    ],
+    "fov": 60.0,
+    "visible_lighting": [
+      "Closing"
+    ],
+    "native_png": "Saved/Phase8C/VisualWork/Runs/final-reading-nook-1080/Closing-reading-nook.png",
+    "sha256": "9efedf9710a3020c005883720c311b284e0726480dc9ba7ca2b76b3991bf5d0e",
+    "review_jpg": "Closing-reading-nook.jpg",
+    "review_sha256": "d4df1e0803af5695b144f030fd0cac22074277aa68345c77c5722866436cccf4"
+  }
+}

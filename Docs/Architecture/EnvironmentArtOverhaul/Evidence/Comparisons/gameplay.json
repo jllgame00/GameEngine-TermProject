@@ -1,0 +1,282 @@
+{
+  "explore-A1": {
+    "Before": {
+      "native_png": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/result-explore-A1.png",
+      "sha256": "c6283c6c6aee8c54e133c5be30a7eaac81221f4cda7b3b6fe2779dc1310968b3",
+      "review_jpg": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Motion/explore-A1.jpg",
+      "review_sha256": "6e8fc6f51adc98cde7de91948637c6eacc2442a101a74640fdd0b6523e8ec95a",
+      "camera": "BP_ThirdPersonCharacter0",
+      "camera_cm": [
+        -140.0000000000001,
+        558.0000202315441,
+        139.16681533315693
+      ],
+      "camera_rotation": [
+        -8.000000000000009,
+        -90.00000000000006,
+        -0.0
+      ],
+      "fov_deg": 90.0,
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      },
+      "widgets": [
+        "WBP_ExploreHUD_C"
+      ]
+    },
+    "After": {
+      "native_png": "Saved/Phase8C/VisualWork/Runs/final-route-1080/result-explore-A1.png",
+      "sha256": "4432b576a0a46b01ebd2a5b002fd83a89e3d714f472a7d47fe199332fb5ac619",
+      "review_jpg": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Motion/explore-A1.jpg",
+      "review_sha256": "9a878adb515ee5d0973df3fa84d93dbccf45cdb6464a0349b7dc827f14a59996",
+      "camera": "BP_ThirdPersonCharacter0",
+      "camera_cm": [
+        -140.0000000000001,
+        557.9999994692043,
+        139.2835675936126
+      ],
+      "camera_rotation": [
+        -8.000000000000009,
+        -90.00000000000006,
+        -0.0
+      ],
+      "fov_deg": 90.0,
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      },
+      "widgets": [
+        "WBP_ExploreHUD_C"
+      ]
+    }
+  },
+  "A-first-dialogue": {
+    "Before": {
+      "native_png": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/result-A-first-dialogue.png",
+      "sha256": "c523baad29fd2a56c14728d308833dbe7f63904be6e0d4c2179721714dd75527",
+      "review_jpg": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Motion/A-first-dialogue.jpg",
+      "review_sha256": "58c30257b0f955a8936abf89d9bdc8cb5ecbd1b7af7424f780612c728dd415b4",
+      "camera": "Camera_CustomerConversation",
+      "camera_cm": [
+        176.0,
+        365.0,
+        158.0
+      ],
+      "camera_rotation": [
+        -6.188774186121121,
+        -123.94854297333453,
+        -1.0350868303089254e-07
+      ],
+      "fov_deg": 63.0,
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      },
+      "widgets": [
+        "WBP_Dialogue_C"
+      ]
+    },
+    "After": {
+      "native_png": "Saved/Phase8C/VisualWork/Runs/final-route-1080/result-A-first-dialogue.png",
+      "sha256": "0cd12efe15a37d0f8bb8dde0e00fdb161072ae4755def7dfd4ec87434e8b2ddf",
+      "review_jpg": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Motion/A-first-dialogue.jpg",
+      "review_sha256": "092f42643b798a2801a7c597ac98691992ae4f6cfb033b7969e9a67a9893f951",
+      "camera": "Camera_CustomerConversation",
+      "camera_cm": [
+        176.0,
+        365.0,
+        158.0
+      ],
+      "camera_rotation": [
+        -6.188774186121121,
+        -123.94854297333453,
+        -1.0350868303089254e-07
+      ],
+      "fov_deg": 63.0,
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      },
+      "widgets": [
+        "WBP_Dialogue_C"
+      ]
+    }
+  },
+  "TUTORIAL0-physical-0-Lid": {
+    "Before": {
+      "native_png": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/result-TUTORIAL0-physical-0-Lid.png",
+      "sha256": "1ff2dcfd7eeb819723bc4205eec19bde52a271ec89a5dab52f982d3cbe37c286",
+      "review_jpg": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Motion/TUTORIAL0-physical-0-Lid.jpg",
+      "review_sha256": "77141d66fc8a5355b70da4186f092e2db4a625579d31472f6544b2136f155261",
+      "camera": "BP_Turntable",
+      "camera_cm": [
+        230.0,
+        297.0,
+        192.0
+      ],
+      "camera_rotation": [
+        -26.46844278449277,
+        155.6136288981986,
+        5.372705482860646e-07
+      ],
+      "fov_deg": 60.0,
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      },
+      "widgets": [
+        "WBP_Turntable_C"
+      ]
+    },
+    "After": {
+      "native_png": "Saved/Phase8C/VisualWork/Runs/final-route-1080/result-TUTORIAL0-physical-0-Lid.png",
+      "sha256": "125634a5cd70acf3a519c50cd57583e46d0985841bea8387c29d6be06629f21c",
+      "review_jpg": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Motion/TUTORIAL0-physical-0-Lid.jpg",
+      "review_sha256": "abc80c73d8a84b94c8d9b744c912a75c43bbecc5dcfc9d0afe9469e3e813703d",
+      "camera": "BP_Turntable",
+      "camera_cm": [
+        230.0,
+        297.0,
+        192.0
+      ],
+      "camera_rotation": [
+        -26.46844278449277,
+        155.6136288981986,
+        5.372705482860646e-07
+      ],
+      "fov_deg": 60.0,
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      },
+      "widgets": [
+        "WBP_Turntable_C"
+      ]
+    }
+  },
+  "A1-customer-listening": {
+    "Before": {
+      "native_png": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/result-A1-customer-listening.png",
+      "sha256": "6726ec1d90f2f7a8ed9c86fea4efd8e904a766490e3f2a15f1e6f0f0607a46dc",
+      "review_jpg": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Motion/A1-customer-listening.jpg",
+      "review_sha256": "30d7df42a99886b5c92889d23d0b854180b5825923db2d817ed720163d5b82e9",
+      "camera": "Camera_CustomerConversation",
+      "camera_cm": [
+        176.0,
+        365.0,
+        158.0
+      ],
+      "camera_rotation": [
+        -6.188774186121121,
+        -123.94854297333453,
+        -1.0350868303089254e-07
+      ],
+      "fov_deg": 63.0,
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      },
+      "widgets": [
+        "WBP_Listening_C"
+      ]
+    },
+    "After": {
+      "native_png": "Saved/Phase8C/VisualWork/Runs/final-route-1080/result-A1-customer-listening.png",
+      "sha256": "2a7e41ae21464d99389ed4ccf7ced449debdaba24360d0dbd9d63b8e2543d984",
+      "review_jpg": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Motion/A1-customer-listening.jpg",
+      "review_sha256": "3bf1c4caa46a4b02b3cc4925d30dbb65533e3123ee8b99eff372b90e32c32730",
+      "camera": "Camera_CustomerConversation",
+      "camera_cm": [
+        176.0,
+        365.0,
+        158.0
+      ],
+      "camera_rotation": [
+        -6.188774186121121,
+        -123.94854297333453,
+        -1.0350868303089254e-07
+      ],
+      "fov_deg": 63.0,
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      },
+      "widgets": [
+        "WBP_Listening_C"
+      ]
+    }
+  },
+  "A1-reaction": {
+    "Before": {
+      "native_png": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/result-A1-reaction.png",
+      "sha256": "ef1cc8c981adf61fc92f6f24c2bf8659a8e88c18f98c51ceaf991f196b88ef8a",
+      "review_jpg": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/Before/Motion/A1-reaction.jpg",
+      "review_sha256": "3f9cb37eaea15a669e1a316bacfb5349409c0339ce4765e1b2909a26d11960bf",
+      "camera": "Camera_CustomerResult",
+      "camera_cm": [
+        200.0,
+        290.0,
+        165.0
+      ],
+      "camera_rotation": [
+        -5.753620978157755,
+        -130.91438322002512,
+        -1.0166559133367038e-07
+      ],
+      "fov_deg": 65.0,
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      },
+      "widgets": [
+        "WBP_Result_IntegrationFallback_C"
+      ]
+    },
+    "After": {
+      "native_png": "Saved/Phase8C/VisualWork/Runs/final-route-1080/result-A1-reaction.png",
+      "sha256": "fffcb662826362dace8fc0e42a2c71d02154e8cd5ee834f19a90f90d26722f9c",
+      "review_jpg": "Docs/Architecture/EnvironmentArtOverhaul/Evidence/After/Motion/A1-reaction.jpg",
+      "review_sha256": "023b7714705636778170cff188250b19bd6774ec122df2a61e42b059255e3806",
+      "camera": "Camera_CustomerResult",
+      "camera_cm": [
+        200.0,
+        290.0,
+        165.0
+      ],
+      "camera_rotation": [
+        -5.753620978157755,
+        -130.91438322002512,
+        -1.0166559133367038e-07
+      ],
+      "fov_deg": 65.0,
+      "lighting": {
+        "Morning": true,
+        "Rain": false,
+        "Sunset": false,
+        "Closing": false
+      },
+      "widgets": [
+        "WBP_Result_IntegrationFallback_C"
+      ]
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "pass": true,
+  "complete": true,
+  "meshes": {
+    "SM_JacketFrame": {
+      "path": "/Game/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame.SM_JacketFrame",
+      "bounds_cm": [
+        [
+          -20.799999237060547,
+          -1.8183936845161952e-06,
+          -20.799999237060547
+        ],
+        [
+          20.799999237060547,
+          2.360001564025879,
+          20.799999237060547
+        ]
+      ],
+      "slots": {
+        "DetailSurfaces": {
+          "index": 0,
+          "default": "/Game/RecordShop/Art/Environment/ShopDetails/Materials/M_DetailSurfaces.M_DetailSurfaces"
+        },
+        "CoverArtwork": {
+          "index": 1,
+          "default": "/Game/RecordShop/Art/Environment/ListeningBar/Materials/M_Shelf_RS005_Cover.M_Shelf_RS005_Cover"
+        }
+      },
+      "sections": [
+        {
+          "slot": "DetailSurfaces",
+          "triangles": 228,
+          "vertices": 456,
+          "zero_tangents": 0
+        },
+        {
+          "slot": "CoverArtwork",
+          "triangles": 2,
+          "vertices": 4,
+          "zero_tangents": 0,
+          "face_positions_cm": [
+            [
+              15.74,
+              1.625,
+              15.74
+            ],
+            [
+              -15.74,
+              1.625,
+              15.74
+            ],
+            [
+              -15.74,
+              1.625,
+              -15.74
+            ],
+            [
+              15.74,
+              1.625,
+              -15.74
+            ]
+          ],
+          "uv0": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ],
+      "lods": 1,
+      "source_uv_channels": 1,
+      "uv_channels": 2,
+      "lightmap_coordinate_index": 1,
+      "simple_collision": 0,
+      "convex_collision": 0,
+      "saved_allow_cpu_access": false,
+      "triangles": 230
+    },
+    "SM_RecordStockCrate": {
+      "path": "/Game/RecordShop/Art/Environment/ShopDetails/SM_RecordStockCrate.SM_RecordStockCrate",
+      "bounds_cm": [
+        [
+          -19.55000114440918,
+          -19.420001983642578,
+          0.0
+        ],
+        [
+          19.55000114440918,
+          19.75,
+          34.70927047729492
+        ]
+      ],
+      "slots": {
+        "DetailSurfaces": {
+          "index": 0,
+          "default": "/Game/RecordShop/Art/Environment/ShopDetails/Materials/M_DetailSurfaces.M_DetailSurfaces"
+        },
+        "StockSleeves": {
+          "index": 1,
+          "default": "/Game/RecordShop/Art/Environment/ShopDetails/Materials/M_StockSleeves.M_StockSleeves"
+        }
+      },
+      "sections": [
+        {
+          "slot": "DetailSurfaces",
+          "triangles": 4194,
+          "vertices": 7595,
+          "zero_tangents": 0
+        },
+        {
+          "slot": "StockSleeves",
+          "triangles": 24,
+          "vertices": 48,
+          "zero_tangents": 0
+        }
+      ],
+      "lods": 1,
+      "source_uv_channels": 1,
+      "uv_channels": 2,
+      "lightmap_coordinate_index": 1,
+      "simple_collision": 1,
+      "convex_collision": 0,
+      "saved_allow_cpu_access": false,
+      "triangles": 4218
+    },
+    "SM_RecordCareTray": {
+      "path": "/Game/RecordShop/Art/Environment/ShopDetails/SM_RecordCareTray.SM_RecordCareTray",
+      "bounds_cm": [
+        [
+          -16.75,
+          -8.35000228881836,
+          0.0
+        ],
+        [
+          16.75,
+          8.35000228881836,
+          10.34000015258789
+        ]
+      ],
+      "slots": {
+        "DetailSurfaces": {
+          "index": 0,
+          "default": "/Game/RecordShop/Art/Environment/ShopDetails/Materials/M_DetailSurfaces.M_DetailSurfaces"
+        }
+      },
+      "sections": [
+        {
+          "slot": "DetailSurfaces",
+          "triangles": 5784,
+          "vertices": 5864,
+          "zero_tangents": 0
+        }
+      ],
+      "lods": 1,
+      "source_uv_channels": 1,
+      "uv_channels": 2,
+      "lightmap_coordinate_index": 1,
+      "simple_collision": 0,
+      "convex_collision": 0,
+      "saved_allow_cpu_access": false,
+      "triangles": 5784
+    },
+    "SM_ListeningStool": {
+      "path": "/Game/RecordShop/Art/Environment/ShopDetails/SM_ListeningStool.SM_ListeningStool",
+      "bounds_cm": [
+        [
+          -20.450000762939453,
+          -20.450000762939453,
+          0.0
+        ],
+        [
+          20.450000762939453,
+          20.450000762939453,
+          64.61490631103516
+        ]
+      ],
+      "slots": {
+        "DetailSurfaces": {
+          "index": 0,
+          "default": "/Game/RecordShop/Art/Environment/ShopDetails/Materials/M_DetailSurfaces.M_DetailSurfaces"
+        }
+      },
+      "sections": [
+        {
+          "slot": "DetailSurfaces",
+          "triangles": 7632,
+          "vertices": 5211,
+          "zero_tangents": 0
+        }
+      ],
+      "lods": 1,
+      "source_uv_channels": 1,
+      "uv_channels": 2,
+      "lightmap_coordinate_index": 1,
+      "simple_collision": 0,
+      "convex_collision": 1,
+      "saved_allow_cpu_access": false,
+      "triangles": 7632
+    }
+  },
+  "textures": {
+    "T_DetailSurfaces_Base": {
+      "size": [
+        1024,
+        1024
+      ],
+      "srgb": true,
+      "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+    },
+    "T_DetailSurfaces_Normal": {
+      "size": [
+        1024,
+        1024
+      ],
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+    },
+    "T_DetailSurfaces_ORM": {
+      "size": [
+        1024,
+        1024
+      ],
+      "srgb": false,
+      "compression": "<TextureCompressionSettings.TC_MASKS: 2>"
+    },
+    "T_StockSleeves": {
+      "size": [
+        2048,
+        2048
+      ],
+      "srgb": true,
+      "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+    }
+  },
+  "files": {
+    "Content/RecordShop/Art/Environment/ShopDetails/Materials/M_DetailSurfaces.uasset": "c0e242d7bc66b1e52f4a76c4631046c8375cfffe6bc774a7d36fc4f56499cca6",
+    "Content/RecordShop/Art/Environment/ShopDetails/Materials/M_StockSleeves.uasset": "98139f2409567d395ad135d9a2aadf5709d4ad76c3f3ba73a63baa9d47db31fb",
+    "Content/RecordShop/Art/Environment/ShopDetails/Materials/T_DetailSurfaces_Base.uasset": "7308b42bf14787a3b864110f4527113cebac5db0610786b869c67d748e41e6f9",
+    "Content/RecordShop/Art/Environment/ShopDetails/Materials/T_DetailSurfaces_Normal.uasset": "2ac8cf864ece32e1e33aa46be110554df953d059863b7feb3b8094700acd375e",
+    "Content/RecordShop/Art/Environment/ShopDetails/Materials/T_DetailSurfaces_ORM.uasset": "2f564c9c5de20e3fc7015abde20109a1ea50804236e54e770a37b8974ed24866",
+    "Content/RecordShop/Art/Environment/ShopDetails/Materials/T_StockSleeves.uasset": "e8ccc22632788fd60c1a8a7edb50412c9a152ae52c7b3072163e1ceca7fc24fa",
+    "Content/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame.uasset": "6a3b4fd8f667ba7799c00a2bfb8e66f68e9a7115a10887a6bb0dc8f5948d969b",
+    "Content/RecordShop/Art/Environment/ShopDetails/SM_ListeningStool.uasset": "fe93ac0d74ce8b61f0e5346ddcacaf5bbdae6970e4e5a14151501f8688ea24c2",
+    "Content/RecordShop/Art/Environment/ShopDetails/SM_RecordCareTray.uasset": "5f1ee7ba534a57c044d0784839964b4a750f96f5bccda4daf6ffc432101de3a9",
+    "Content/RecordShop/Art/Environment/ShopDetails/SM_RecordStockCrate.uasset": "c3035d399c8144949e834217b438ba60203df90ae11461defe9d88c419737d25"
+  }
+}

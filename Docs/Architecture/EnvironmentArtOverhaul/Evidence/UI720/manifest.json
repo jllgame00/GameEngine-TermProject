@@ -1,0 +1,101 @@
+{
+  "title.jpg": {
+    "native_size": [
+      1280,
+      720
+    ],
+    "source": "Saved/Phase8C/Regressions/Runs/offline-final/result-title-cold.png",
+    "source_sha256": "e86e7b81053e2cc0b2fb26789a91ca3214a6055f7e75f170248b33c5c747ac2b",
+    "review_sha256": "ccf5fea816dc8f58268d8e6f2f2221c2c6caf220965db934e7f8c04a7ba51d8b"
+  },
+  "prologue.jpg": {
+    "native_size": [
+      1280,
+      720
+    ],
+    "source": "Saved/Phase8C/Regressions/Runs/offline-final/result-prologue-1.png",
+    "source_sha256": "7eb695429f08bd80c093fa7bdfd488a45b5474029a82f0cf6cd4db76d6c59c8c",
+    "review_sha256": "a4649d1376ec45dc457c1756baead016a84a4fb975266edd62b6225f6304414f"
+  },
+  "exploration.jpg": {
+    "native_size": [
+      1280,
+      720
+    ],
+    "source": "Saved/Phase8C/Regressions/Runs/offline-final/result-explore-A1.png",
+    "source_sha256": "a04768bb3c0cea3d61cf7922d4b6658e0cc8463c881daad1f26c268d89c6f42e",
+    "review_sha256": "0846ed6c61f49e0739682a9837d19bb30f25a33c0435c1033b94e7db24801fbe"
+  },
+  "dialogue.jpg": {
+    "native_size": [
+      1280,
+      720
+    ],
+    "source": "Saved/Phase8C/Regressions/Runs/offline-final/result-A-first-dialogue.png",
+    "source_sha256": "c6618ea661a433a42cd6ed0646471eecf1862718e6f26c71df74590613a5d7e2",
+    "review_sha256": "992b4a4b7a7d735620dd31e7be1cd2466abf147ef2ae72ce85c3aea368f7fe57"
+  },
+  "central-island-selection.jpg": {
+    "native_size": [
+      1280,
+      720
+    ],
+    "source": "Saved/Phase8C/Regressions/Runs/offline-final/result-A1-candidates.png",
+    "source_sha256": "a27d3ab9e7572078a99ff6e8dc633e76264abbf9b0959a37fa4f1982c187e7ab",
+    "review_sha256": "46799757657f5983f0c3cfd7020dc19fd2ea0fa599ccb53b6395e73fdc12e214"
+  },
+  "record-detail.jpg": {
+    "native_size": [
+      1280,
+      720
+    ],
+    "source": "Saved/Phase8C/Regressions/Runs/offline-final/result-A1-detail-RS001.png",
+    "source_sha256": "fb3dddb6a720137418793fcd704c3ef636b444515d08232da13004a99ca16322",
+    "review_sha256": "a788d514ffee45d2a5845d342294367495ca9e142dc0763d31cb2691fadc4e6b"
+  },
+  "turntable.jpg": {
+    "native_size": [
+      1280,
+      720
+    ],
+    "source": "Saved/Phase8C/Regressions/Runs/offline-final/result-B1-physical-3-Tonearm.png",
+    "source_sha256": "d8afbfafbb73e357e6e8bd54f3f0ebdb10bcc207edfdd0a78d6d6c050a158d92",
+    "review_sha256": "cfff609f53cd769b6d0ec955de618d0e6e81656327edb97498febc3fc0f22282"
+  },
+  "listening.jpg": {
+    "native_size": [
+      1280,
+      720
+    ],
+    "source": "Saved/Phase8C/Regressions/Runs/offline-final/result-A1-customer-listening.png",
+    "source_sha256": "901597d5a4951895733bc77e569eeb32d11f933306ca33516e2896ebc7687cbd",
+    "review_sha256": "64dac3921693e9d7777a5b07ad386519caea3ee4602e2b988dbfc1c13bcc6c19"
+  },
+  "reaction.jpg": {
+    "native_size": [
+      1280,
+      720
+    ],
+    "source": "Saved/Phase8C/Regressions/Runs/offline-final/result-A1-reaction.png",
+    "source_sha256": "cc396ea1c2edcd4d082228d0ae0988222b4202010684ec0dd6830633442d45af",
+    "review_sha256": "bafb7e82b10917ad8fe128cc7a3a258ccd30061fd598420c1ac5893aecda282d"
+  },
+  "day-closing.jpg": {
+    "native_size": [
+      1280,
+      720
+    ],
+    "source": "Saved/Phase8C/Regressions/Runs/offline-final/result-day-1-closing.png",
+    "source_sha256": "7c2077e5f0dbbd524309e60e9b82a721d96bec503d454549eafed50fd66ddd3d",
+    "review_sha256": "78df30e09adfa09fe9c4b41d394eb081518b1b2b0b23ea06370f01bbe71058e6"
+  },
+  "ending.jpg": {
+    "native_size": [
+      1280,
+      720
+    ],
+    "source": "Saved/Phase8C/Regressions/Runs/offline-final/result-ending-4.png",
+    "source_sha256": "63e23a322b57596edf88dcf8d8913b7126bcd86e30600104b5cd73d1cac305a9",
+    "review_sha256": "418b3eb03c349e9c186121a94a20dfbca019e92e9dc51e85a5cb88197d878313"
+  }
+}

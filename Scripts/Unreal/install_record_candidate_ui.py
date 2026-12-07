@@ -36,6 +36,7 @@ try:
  for w in unreal.ObjectIterator(unreal.TextBlock):
   if w.get_outer()==tree and w.get_name() in ('TextBlock_0','TextBlock_1','TextBlock_2','TextBlock_3'):
    w.set_text('LP \uc9c4\uc5f4\uc7a5\n\uc190\ub2d8\uc758 \uc774\uc57c\uae30\uc5d0 \uc5b4\uc6b8\ub9ac\ub294 \uc74c\ubc18\uc744 \uace8\ub77c \uc8fc\uc138\uc694.\nEsc \ud0a4: \ub2eb\uae30' if w.get_name()=='TextBlock_0' else '\uc74c\ubc18 \uc815\ubcf4')
+   if w.get_name()!='TextBlock_0':w.set_editor_property('min_desired_width',480.0)
  for w in unreal.ObjectIterator(unreal.Button):
   if w.get_outer()==tree and w.get_name() in ('BTN_LP01','BTN_LP02','BTN_LP03'):assert isinstance(w.get_content(),unreal.TextBlock),w.get_name()
  for key,typ in [('RecordCatalogue',KT),('CandidateSetReady',BT),('CandidateSetInitialized',BT),('ResolvedCandidateIDs',NA),('CardRecord1',RT),('CardRecord2',RT),('CardRecord3',RT)]:assert L.add_member_variable(bp,key,typ)
@@ -52,7 +53,7 @@ try:
  labels=[]
  for key in ('Genre','Mood','Theme'):
   n=call(g,UC+':RecordTagLabel');link(struct_field(split,key),pin(n,'Tag'));labels.append(strtext(g,pin(n,'Label',True)))
- label=concat(g,strtext(g,struct_field(split,'Title')),' / ',strtext(g,struct_field(split,'Artist')),'\n',labels[0],' · ',labels[1],' · ',labels[2],'\n손님의 이야기와 어울리는 음반을 골라 주세요.')
+ label=concat(g,strtext(g,struct_field(split,'Title')),' / ',strtext(g,struct_field(split,'Artist')),'\n',labels[0],' · ',labels[1],' · ',labels[2])
  ret(g,g.find_graph_entry_pin(),Label=astext(g,label))
  g=G.get_graph_editor_by_name(bp,'ConfigureRecordCandidates');a=inputs(g,specs['ConfigureRecordCandidates'][0]);end=g.find_graph_entry_pin()
  end=assign(g,end,'CandidateSetReady','false');end=assign(g,end,'CandidateSetInitialized','true');end=clear(g,end,get(g,'ResolvedCandidateIDs'))

@@ -13,10 +13,35 @@ def run():
  world=editor.get_game_world();flow=unreal.GameplayStatics.get_all_actors_of_class(world,cls('/Game/RecordShop/Core/Flow/BP_GameFlowManager'))[0]
  pawn=unreal.GameplayStatics.get_player_pawn(world,0)
  original=flow.get_editor_property('PrologueWidgetRef');flow.call_method('BeginPrologue');assert flow.get_editor_property('PrologueWidgetRef')==original
+ pc=unreal.GameplayStatics.get_player_controller(world,0)
+ lib=unreal.get_default_object(unreal.load_class(None,'/Script/Engine.SubsystemBlueprintLibrary'))
+ sub=lib.call_method('GetLocalPlayerSubSystemFromPlayerController',args=(pc,unreal.EnhancedInputLocalPlayerSubsystem.static_class()))
+ move=unreal.load_asset('/Game/Input/Actions/IA_Move')
+ look=unreal.load_asset('/Game/Input/Actions/IA_MouseLook')
+ origin=pawn.get_actor_location();yaw=pc.get_control_rotation().yaw
+ deadline=time.monotonic()+.30
+ while time.monotonic()<deadline:
+  sub.inject_input_vector_for_action(move,unreal.Vector(0,-1,0),[],[])
+  sub.inject_input_vector_for_action(look,unreal.Vector(1,0,0),[],[])
+  yield
+ delta=pawn.get_actor_location()-origin
+ R['prologue_move_cm']=(delta.x**2+delta.y**2)**.5
+ R['prologue_yaw_delta']=abs((pc.get_control_rotation().yaw-yaw+180)%360-180)
+ assert R['prologue_move_cm']<1 and R['prologue_yaw_delta']<1,'Prologue routed gameplay input while modal'
  flow.call_method('CompleteTutorial');flow.call_method('FinishResult');assert not flow.get_editor_property('TutorialComplete') and not flow.get_editor_property('ActiveCustomer')
- for _ in range(3):
-  flow.get_editor_property('PrologueWidgetRef').get_editor_property('Continue').get_editor_property('on_clicked').broadcast()
+ assert flow.get_editor_property('PrologueStage')==1,'New Game exposed the redundant start page'
+ for stage in (1,2):
+  deadline=time.monotonic()+3
+  while unreal.SystemLibrary.is_timer_active(flow,'FocusPrologue'):
+   assert time.monotonic()<deadline
+   yield
+  button=flow.get_editor_property('PrologueWidgetRef').get_editor_property('Continue')
+  clicked=button.get_editor_property('on_clicked')
+  clicked.broadcast()
+  for _ in range(3):clicked.broadcast()
+  assert flow.get_editor_property('PrologueStage')==stage+1,'Repeated click skipped a page'
   for _ in range(4):yield
+ R['repeated_clicks_blocked']=True
  assert flow.get_editor_property('PrologueStage')==3
  for _ in range(4):flow.call_method('AdvancePrologue');flow.call_method('BeginPrologue');flow.call_method('CompleteTutorial');flow.call_method('FocusPrologue')
  assert flow.get_editor_property('PrologueWidgetRef') is None and not flow.get_editor_property('TutorialComplete')

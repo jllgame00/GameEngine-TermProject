@@ -1,0 +1,134 @@
+{
+  "entrance": {
+    "Before": {
+      "시작": {
+        "frame": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/entrance/entrance-0000.bmp",
+        "game_seconds": 48.224576745182276,
+        "camera": "BP_ThirdPersonCharacter0",
+        "customer_cm": [
+          0.0,
+          -490.0,
+          90.14999866485596
+        ]
+      },
+      "출입문 근처": {
+        "frame": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/entrance/entrance-0000.bmp",
+        "game_seconds": 48.224576745182276,
+        "camera": "BP_ThirdPersonCharacter0",
+        "customer_cm": [
+          0.0,
+          -490.0,
+          90.14999866485596
+        ]
+      },
+      "도착": {
+        "frame": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/entrance/entrance-0032.bmp",
+        "game_seconds": 52.26250594109297,
+        "camera": "Camera_CustomerConversation",
+        "customer_cm": [
+          70.88880041557508,
+          141.81748828344777,
+          90.14999866485596
+        ]
+      }
+    },
+    "After": {
+      "시작": {
+        "frame": "Saved/Phase8C/VisualWork/Runs/final-route-1080/entrance/entrance-0000.bmp",
+        "game_seconds": 67.72147261723876,
+        "camera": "BP_ThirdPersonCharacter0",
+        "customer_cm": [
+          -625.0,
+          -742.0,
+          90.14999866485596
+        ]
+      },
+      "출입문 근처": {
+        "frame": "Saved/Phase8C/VisualWork/Runs/final-route-1080/entrance/entrance-0021.bmp",
+        "game_seconds": 71.95897303149104,
+        "camera": "BP_ThirdPersonCharacter0",
+        "customer_cm": [
+          10.732451844783576,
+          -618.8091071154524,
+          90.14999866485596
+        ]
+      },
+      "도착": {
+        "frame": "Saved/Phase8C/VisualWork/Runs/final-route-1080/entrance/entrance-0041.bmp",
+        "game_seconds": 76.55539547279477,
+        "camera": "Camera_CustomerConversation",
+        "customer_cm": [
+          72.71442059672239,
+          159.0757466935889,
+          90.14999866485596
+        ]
+      }
+    }
+  },
+  "exit": {
+    "Before": {
+      "시작": {
+        "frame": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/exit/exit-0000.bmp",
+        "game_seconds": 81.27408814430237,
+        "camera": "Camera_CustomerResult",
+        "customer_cm": [
+          70.88880041557508,
+          141.81748828344777,
+          90.14999866485596
+        ]
+      },
+      "출입문 근처": {
+        "frame": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/exit/exit-0029.bmp",
+        "game_seconds": 84.34494706243277,
+        "camera": "BP_ThirdPersonCharacter0",
+        "customer_cm": [
+          11.11599828631146,
+          -348.76581117482306,
+          90.14999866485596
+        ]
+      },
+      "퇴장 직전": {
+        "frame": "Saved/Phase8C/VisualWork/Runs/before-route-film-1080/exit/exit-0029.bmp",
+        "game_seconds": 84.34494706243277,
+        "camera": "BP_ThirdPersonCharacter0",
+        "customer_cm": [
+          11.11599828631146,
+          -348.76581117482306,
+          90.14999866485596
+        ]
+      }
+    },
+    "After": {
+      "시작": {
+        "frame": "Saved/Phase8C/VisualWork/Runs/final-route-1080/exit/exit-0000.bmp",
+        "game_seconds": 117.95492543652654,
+        "camera": "Camera_CustomerResult",
+        "customer_cm": [
+          72.71442059672239,
+          159.0757466935889,
+          90.14999866485596
+        ]
+      },
+      "출입문 근처": {
+        "frame": "Saved/Phase8C/VisualWork/Runs/final-route-1080/exit/exit-0033.bmp",
+        "game_seconds": 122.88255168870091,
+        "camera": "BP_ThirdPersonCharacter0",
+        "customer_cm": [
+          20.989611028745777,
+          -616.1795613393425,
+          90.14999866485596
+        ]
+      },
+      "퇴장 직전": {
+        "frame": "Saved/Phase8C/VisualWork/Runs/final-route-1080/exit/exit-0058.bmp",
+        "game_seconds": 126.36022109910846,
+        "camera": "BP_ThirdPersonCharacter0",
+        "customer_cm": [
+          534.5008543668873,
+          -748.4168158964216,
+          90.14999878321578
+        ]
+      }
+    }
+  }
+}

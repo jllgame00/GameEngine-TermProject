@@ -1,0 +1,1034 @@
+{
+  "viewport": [
+    1280,
+    720
+  ],
+  "mode": "offline",
+  "before": "Saved/HistoryCleanup/Run-offline-1796298054",
+  "after": "Saved/Phase8B/VisualWork/Runs/after-720",
+  "views": [
+    {
+      "state": "타이틀",
+      "key": "title-cold",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-title-cold.png",
+          "sha256": "3503e5e891dab9ea6f8378e82047fc789f478465b26cb71e9d78dfd79712f776",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-title-cold.png",
+          "sha256": "75cf86a145f5bdc20aeff3188bf7ab7fcba097a15804ed8054f15e9277d4278e",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "Camera_PresentationShop",
+          "fov_deg": 77.0,
+          "camera_cm": [
+            205.0,
+            245.0,
+            179.0
+          ],
+          "camera_rotation": [
+            -3.4480263669458964,
+            -101.2312079020813,
+            -4.716264399670192e-08
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_Title_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "프롤로그",
+      "key": "prologue-1",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-prologue-1.png",
+          "sha256": "8318d01e333b268a56dac7f45fab8e553f8ee4b7af2df8b20f71f930060ad65d",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-prologue-1.png",
+          "sha256": "a941e9b05868d3d26debad6ed7f3ae05ab34203581f8251419002a8194325046",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "Camera_PresentationShelf",
+          "fov_deg": 63.0,
+          "camera_cm": [
+            -53.0,
+            -232.0,
+            185.0
+          ],
+          "camera_rotation": [
+            -4.46416618266386,
+            166.63141201514048,
+            1.004692480010857e-07
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_Prologue_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "탐색 HUD",
+      "key": "explore-A1",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-explore-A1.png",
+          "sha256": "d52896416d09f85edb1963f38486afe56dede718c8df8e114b73d9bcd169db78",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-explore-A1.png",
+          "sha256": "efa2c539cf913449c745876ea9cabe416382502600c62e41b9f4284e8dfcfcc8",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "BP_ThirdPersonCharacter0",
+          "fov_deg": 90.0,
+          "camera_cm": [
+            -140.00000000000006,
+            558.000007712495,
+            139.16431676974756
+          ],
+          "camera_rotation": [
+            -8.000000000000009,
+            -90.00000000000006,
+            -0.0
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_ExploreHUD_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "첫 대화",
+      "key": "A-first-dialogue",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-A-first-dialogue.png",
+          "sha256": "ed692d550c975e1c2fe6307ad22b3817a5716dc78fe6fe33bd2d26fe0649e64b",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-A-first-dialogue.png",
+          "sha256": "467df892ee6961adca72bd82f6a243c11600f346bc0f54e1b3f3b994a10e09e6",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "Camera_CustomerConversation",
+          "fov_deg": 63.0,
+          "camera_cm": [
+            176.0,
+            365.0,
+            158.0
+          ],
+          "camera_rotation": [
+            -6.188774186121121,
+            -123.94854297333453,
+            -1.0350868303089254e-07
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_Dialogue_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "주문 메모  ·  A1 진열장 상단 확대",
+      "key": "A1-candidates",
+      "view": "upper shelf crop",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-A1-candidates.png",
+          "sha256": "5c939d5baac639f28eb324878febf95845689685c25cc2e4fc519fd93a7fd3fe",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/settled-shelf-720/result-A1-candidates.png",
+          "sha256": "82b09a9ffb654ed3bbf9a3905130d6a46f99331d00701688b52ac7ff398182c5",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "901f734733a6844037ec81b7381dd91fd45ef0afa85e4e4ab174a7a8d362dceb",
+          "camera": "Camera_PresentationShelf",
+          "fov_deg": 63.0,
+          "camera_cm": [
+            -53.0,
+            -232.0,
+            185.0
+          ],
+          "camera_rotation": [
+            -4.46416618266386,
+            166.63141201514048,
+            1.004692480010857e-07
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_RecordSelect_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "LP 진열장  ·  전체",
+      "key": "A1-candidates",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-A1-candidates.png",
+          "sha256": "5c939d5baac639f28eb324878febf95845689685c25cc2e4fc519fd93a7fd3fe",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/settled-shelf-720/result-A1-candidates.png",
+          "sha256": "82b09a9ffb654ed3bbf9a3905130d6a46f99331d00701688b52ac7ff398182c5",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "901f734733a6844037ec81b7381dd91fd45ef0afa85e4e4ab174a7a8d362dceb",
+          "camera": "Camera_PresentationShelf",
+          "fov_deg": 63.0,
+          "camera_cm": [
+            -53.0,
+            -232.0,
+            185.0
+          ],
+          "camera_rotation": [
+            -4.46416618266386,
+            166.63141201514048,
+            1.004692480010857e-07
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_RecordSelect_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "음반 상세  ·  열어 본 RS002",
+      "key": "A1-detail-RS002",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-A1-detail-RS002.png",
+          "sha256": "d8cb47a436b953fd6d77698b6dcd54fc9cacaedd054576b38d442e326067b4f3",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/settled-shelf-720/result-A1-detail-RS002.png",
+          "sha256": "33475658c42a9b9ebe80eaaeb0cfeb64ff0ff8e48c14ac29448173d373301e87",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "901f734733a6844037ec81b7381dd91fd45ef0afa85e4e4ab174a7a8d362dceb",
+          "camera": "Camera_PresentationShelf",
+          "fov_deg": 63.0,
+          "camera_cm": [
+            -53.0,
+            -232.0,
+            185.0
+          ],
+          "camera_rotation": [
+            -4.46416618266386,
+            166.63141201514048,
+            1.004692480010857e-07
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_RecordSelect_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "미리 듣기  ·  튜토리얼",
+      "key": "TUTORIAL0-shelf-preview",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-TUTORIAL0-shelf-preview.png",
+          "sha256": "82e8b2dbf68b908da2ecb8b696b6095bad6e998dd05da5507c4b57a6ab0cd33a",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/settled-shelf-720/result-TUTORIAL0-shelf-preview.png",
+          "sha256": "98cf061706ded60d42b6ab2122e4b7cf16c86ab0dfde990b55b0e0ccbd092c99",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "901f734733a6844037ec81b7381dd91fd45ef0afa85e4e4ab174a7a8d362dceb",
+          "camera": "Camera_PresentationShelf",
+          "fov_deg": 63.0,
+          "camera_cm": [
+            -53.0,
+            -232.0,
+            185.0
+          ],
+          "camera_rotation": [
+            -4.46416618266386,
+            166.63141201514048,
+            1.004692480010857e-07
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_RecordSelect_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "전자음악 필터  ·  두 번째 음반",
+      "key": "A1-genre-electronic",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/Phase8B/VisualWork/Runs/original-shelf-720/result-A1-genre-electronic.png",
+          "sha256": "9d8a59d8cc497ee6986145aa3aaec377d248a2066396d051ea7970160b081d47",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "48342ef9229b754a2d7a424e51bde444e466a3779819ba8c38fbed2a431757ab",
+          "camera": "Camera_PresentationShelf",
+          "fov_deg": 63.0,
+          "camera_cm": [
+            -53.0,
+            -232.0,
+            185.0
+          ],
+          "camera_rotation": [
+            -4.46416618266386,
+            166.63141201514048,
+            1.004692480010857e-07
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_RecordSelect_C"
+          ]
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/settled-shelf-720/result-A1-genre-electronic.png",
+          "sha256": "ff0c04138b06a2ba2fbd0b7076324a05905a77088a02b305d057017049c72d66",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "901f734733a6844037ec81b7381dd91fd45ef0afa85e4e4ab174a7a8d362dceb",
+          "camera": "Camera_PresentationShelf",
+          "fov_deg": 63.0,
+          "camera_cm": [
+            -53.0,
+            -232.0,
+            185.0
+          ],
+          "camera_rotation": [
+            -4.46416618266386,
+            166.63141201514048,
+            1.004692480010857e-07
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_RecordSelect_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "턴테이블  ·  뚜껑",
+      "key": "B1-physical-0-Lid",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-B1-physical-0-Lid.png",
+          "sha256": "d24e81bafe446ed36dac2c6920fa5c5338493050bd3b6885cff5b2c1c53d79ba",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-B1-physical-0-Lid.png",
+          "sha256": "d52fc1e7f023b186e2e17114186cb441dcbe5a46d1f18ff9d8800776c2a13ef3",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "BP_Turntable",
+          "fov_deg": 60.0,
+          "camera_cm": [
+            230.0,
+            297.0,
+            192.0
+          ],
+          "camera_rotation": [
+            -26.46844278449277,
+            155.6136288981986,
+            5.372705482860646e-07
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_Turntable_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "턴테이블  ·  톤암",
+      "key": "B1-physical-3-Tonearm",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-B1-physical-3-Tonearm.png",
+          "sha256": "66c6d34f888f3ae85ffc380342fa4d7b04a476ea96672c0c1da2c0942d9ac845",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-B1-physical-3-Tonearm.png",
+          "sha256": "52a9dcc2e5d910c7c235a8c362281bf0636a4d0667d9d06cce117a8e07afda66",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "BP_Turntable",
+          "fov_deg": 60.0,
+          "camera_cm": [
+            230.0,
+            297.0,
+            192.0
+          ],
+          "camera_rotation": [
+            -26.46844278449277,
+            155.6136288981986,
+            5.372705482860646e-07
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_Turntable_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "재생 시작",
+      "key": "A1-platter-intro",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-A1-platter-intro.png",
+          "sha256": "b95cb9a4cb44fc439759668080cd98e155a4151a322e64f97903c1e554de9997",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-A1-platter-intro.png",
+          "sha256": "06541907b69a3f128006cbba8ef8c1947d71e463e13dc82c796512417affa648",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "BP_Turntable",
+          "fov_deg": 60.0,
+          "camera_cm": [
+            230.0,
+            297.0,
+            192.0
+          ],
+          "camera_rotation": [
+            -26.46844278449277,
+            155.6136288981986,
+            5.372705482860646e-07
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_Listening_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "음악을 듣는 손님",
+      "key": "A1-customer-listening",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-A1-customer-listening.png",
+          "sha256": "6772f2323ff5fd1c8fc3b0ea7172ed2e5abaab9a70e9188f557525c014ae1cca",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-A1-customer-listening.png",
+          "sha256": "5dad23ed1a0844b3519388a30d5271420508a3f2171b7c62aab7859e45aabae8",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "Camera_CustomerConversation",
+          "fov_deg": 63.0,
+          "camera_cm": [
+            176.0,
+            365.0,
+            158.0
+          ],
+          "camera_rotation": [
+            -6.188774186121121,
+            -123.94854297333453,
+            -1.0350868303089254e-07
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_Listening_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "추천 결과  ·  A1",
+      "key": "A1-reaction",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-A1-reaction.png",
+          "sha256": "fa42c937f1451ac584c198f19c8fd59d9576c092a0b375495d64c6da1844dd03",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-A1-reaction.png",
+          "sha256": "b1339ff8f974536e9ec361ad5145d69799e995c547861f266c8518369cc87624",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "Camera_CustomerResult",
+          "fov_deg": 65.0,
+          "camera_cm": [
+            200.0,
+            290.0,
+            165.0
+          ],
+          "camera_rotation": [
+            -5.753620978157755,
+            -130.91438322002512,
+            -1.0166559133367038e-07
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_Result_IntegrationFallback_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "재방문 결과  ·  B2",
+      "key": "B2-reaction",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-B2-reaction.png",
+          "sha256": "a9796a662bd49e8ee218fe9ed65b7d6379a385d0e3d7ed0d222ed236d349f152",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-B2-reaction.png",
+          "sha256": "9b849ac541b6a51ac59441099479e8b46999e60d729ac5cdbfb48c031753a8a8",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "Camera_CustomerResult",
+          "fov_deg": 65.0,
+          "camera_cm": [
+            200.0,
+            290.0,
+            165.0
+          ],
+          "camera_rotation": [
+            -5.753620978157755,
+            -130.91438322002512,
+            -1.0166559133367038e-07
+          ],
+          "lighting": [
+            "Sunset"
+          ],
+          "widget_classes": [
+            "WBP_Result_IntegrationFallback_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "하루 결산  ·  첫날",
+      "key": "day-1-closing",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-day-1-closing.png",
+          "sha256": "ccb7d81689946aa9dbaedd26a179a0762a0d8d8c1c9eaafe231555f7b0a93d98",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-day-1-closing.png",
+          "sha256": "7e34c8cf9bc2db3b551b2370bfa3053a55f4437f49cf8d8b0fc35efcd1073249",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "BP_ThirdPersonCharacter0",
+          "fov_deg": 90.0,
+          "camera_cm": [
+            -140.00000000000006,
+            558.000007712495,
+            139.16431676974756
+          ],
+          "camera_rotation": [
+            -8.000000000000009,
+            -90.00000000000006,
+            -0.0
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_DayTransition_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "다음 영업 준비",
+      "key": "day-2-opening",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-day-2-opening.png",
+          "sha256": "9b3beddce72449845d9aa5b7023db4c36988c193c8a94d07ae36d29dc6394ee1",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-day-2-opening.png",
+          "sha256": "ebcb7769d561eb3b7428cae2031a827f95035e6a5c076ae84ef211b757930e0d",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "BP_ThirdPersonCharacter0",
+          "fov_deg": 90.0,
+          "camera_cm": [
+            -140.00000000000006,
+            558.000007712495,
+            139.16431676974756
+          ],
+          "camera_rotation": [
+            -8.000000000000009,
+            -90.00000000000006,
+            -0.0
+          ],
+          "lighting": [
+            "Morning"
+          ],
+          "widget_classes": [
+            "WBP_DayTransition_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "비 오는 날  ·  A2 대화",
+      "key": "A2-line1",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-A2-line1.png",
+          "sha256": "a1adef822c73c3ffa26d388606acf326352ba31410000cdacfccd76c86d6a43d",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-A2-line1.png",
+          "sha256": "78c34b5b722e0d4b0c268038e51a56ef03b5a186082caff633bb8e759938349f",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "Camera_CustomerConversation",
+          "fov_deg": 63.0,
+          "camera_cm": [
+            176.0,
+            365.0,
+            158.0
+          ],
+          "camera_rotation": [
+            -6.188774186121121,
+            -123.94854297333453,
+            -1.0350868303089254e-07
+          ],
+          "lighting": [
+            "Rain"
+          ],
+          "widget_classes": [
+            "WBP_Dialogue_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "해질녘  ·  B2 대화",
+      "key": "B2-line1",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-B2-line1.png",
+          "sha256": "33fecab6a6c2cede82a94f7e27736f6f8be19c514d20aca10d426caf7c5f7fc3",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-B2-line1.png",
+          "sha256": "255a191f06a132b70de72f7f7b0730a1bbe9d846a508c795cf049dc759fc865f",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "Camera_CustomerConversation",
+          "fov_deg": 63.0,
+          "camera_cm": [
+            176.0,
+            365.0,
+            158.0
+          ],
+          "camera_rotation": [
+            -6.188774186121121,
+            -123.94854297333453,
+            -1.0350868303089254e-07
+          ],
+          "lighting": [
+            "Sunset"
+          ],
+          "widget_classes": [
+            "WBP_Dialogue_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "영업 종료  ·  엔딩",
+      "key": "ending-0",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-ending-0.png",
+          "sha256": "f49afaecc2efa970728bdb74f3e218a3b2b1460f10e2a75458bb007fbb1cb53b",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-ending-0.png",
+          "sha256": "e63a55f3dc9c496d33a17482bf6cfb99f2df8ef2b780d094e2f60db1a4dcf826",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "Camera_PresentationRecord",
+          "fov_deg": 60.0,
+          "camera_cm": [
+            165.0,
+            299.0,
+            177.0
+          ],
+          "camera_rotation": [
+            -24.03695207675862,
+            153.1260796881701,
+            4.831578892627059e-07
+          ],
+          "lighting": [
+            "Closing"
+          ],
+          "widget_classes": [
+            "WBP_Ending_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "크레디트 선택",
+      "key": "ending-3",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/HistoryCleanup/Run-offline-1796298054/result-ending-3.png",
+          "sha256": "40c3a9a323773d985121ec6bed5349d9b7219e34f6e470d3385dde46df3798ac",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": null,
+          "camera": null,
+          "fov_deg": null,
+          "camera_cm": null,
+          "camera_rotation": null,
+          "lighting": [],
+          "widget_classes": []
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-ending-3.png",
+          "sha256": "8421963439908c6940defad7b035130f7073bfb32da2ce1a850cfd8dc14436d9",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "Camera_PresentationShop",
+          "fov_deg": 77.0,
+          "camera_cm": [
+            205.0,
+            245.0,
+            179.0
+          ],
+          "camera_rotation": [
+            -3.4480263669458964,
+            -101.2312079020813,
+            -4.716264399670192e-08
+          ],
+          "lighting": [
+            "Closing"
+          ],
+          "widget_classes": [
+            "WBP_Ending_C"
+          ]
+        }
+      }
+    },
+    {
+      "state": "크레디트 본문  ·  제작",
+      "key": "ending-4",
+      "view": "whole frame",
+      "sources": {
+        "before": {
+          "png": "Saved/Phase8B/VisualWork/Runs/original-credits-720/result-ending-4.png",
+          "sha256": "6615fd6cae9fbdbc60df0c27eb49a6a9277e9dc4efab2d456f72ac805c6023c9",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "48342ef9229b754a2d7a424e51bde444e466a3779819ba8c38fbed2a431757ab",
+          "camera": "Camera_PresentationShop",
+          "fov_deg": 77.0,
+          "camera_cm": [
+            205.0,
+            245.0,
+            179.0
+          ],
+          "camera_rotation": [
+            -3.4480263669458964,
+            -101.2312079020813,
+            -4.716264399670192e-08
+          ],
+          "lighting": [
+            "Closing"
+          ],
+          "widget_classes": [
+            "WBP_Ending_C"
+          ]
+        },
+        "after": {
+          "png": "Saved/Phase8B/VisualWork/Runs/after-720/result-ending-4.png",
+          "sha256": "e35aad57f2cb5ebb5743ae476c2d7f0c89df4e3db175ad6b0e76b6e049f858b6",
+          "llm_mode": "offline",
+          "native_process_pass": true,
+          "shelf_sha256": "4bb13bb81b15a532cb4bf91af55a51a54ba84cdf729bf05777e4f43661d989a5",
+          "camera": "Camera_PresentationShop",
+          "fov_deg": 77.0,
+          "camera_cm": [
+            205.0,
+            245.0,
+            179.0
+          ],
+          "camera_rotation": [
+            -3.4480263669458964,
+            -101.2312079020813,
+            -4.716264399670192e-08
+          ],
+          "lighting": [
+            "Closing"
+          ],
+          "widget_classes": [
+            "WBP_Ending_C"
+          ]
+        }
+      }
+    }
+  ],
+  "sheets": [
+    "Docs/Architecture/UIUXPolish/Runtime/720/01-opening.jpg",
+    "Docs/Architecture/UIUXPolish/Runtime/720/02-records.jpg",
+    "Docs/Architecture/UIUXPolish/Runtime/720/03-playback.jpg",
+    "Docs/Architecture/UIUXPolish/Runtime/720/04-result.jpg",
+    "Docs/Architecture/UIUXPolish/Runtime/720/05-story.jpg"
+  ],
+  "missing": [],
+  "rejected_wrong_resolution": []
+}

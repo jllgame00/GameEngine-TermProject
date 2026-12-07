@@ -1,0 +1,81 @@
+[
+  {
+    "asset": "SM_8C_LPFlipIsland",
+    "triangles_evaluated": 30020,
+    "reprojected_bevel_faces": 28,
+    "groups": [
+      "01  Recessed plinth and floor shoes",
+      "02  Open lower record cubbies",
+      "03  Floating end panels and rail shoulders",
+      "04  Raked bins and rounded browsing rails",
+      "05  Physical catalogue jackets in eight flip bins",
+      "06  Printed category dividers and brass index frames",
+      "07  Stocked lower shelves, jackets with individual spines"
+    ],
+    "collision_boxes_center_size_cm": [
+      [
+        [
+          0,
+          0,
+          38
+        ],
+        [
+          82,
+          158,
+          76
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          83.5
+        ],
+        [
+          60,
+          155,
+          15
+        ]
+      ]
+    ]
+  },
+  {
+    "asset": "SM_8C_ListeningCounter",
+    "triangles_evaluated": 36972,
+    "reprojected_bevel_faces": 28,
+    "groups": [
+      "01  Recessed base and continuous structural carcass",
+      "02  Solid lipped walnut working top",
+      "03  Public-side fitted door, shallow drawers and cable recess",
+      "04  Tambour and fielded door with individual staves",
+      "05  Open rack, sleeved records and connector panel",
+      "06  Side frames and rear staff cupboards"
+    ],
+    "collision_boxes_center_size_cm": [
+      [
+        [
+          0,
+          0,
+          42.3
+        ],
+        [
+          454.4,
+          77,
+          84.6
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          87.3
+        ],
+        [
+          465,
+          86,
+          5.4
+        ]
+      ]
+    ]
+  }
+]

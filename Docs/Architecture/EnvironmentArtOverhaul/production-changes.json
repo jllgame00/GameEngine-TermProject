@@ -1,0 +1,282 @@
+{
+  "Content/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Bronze.uasset": {
+    "before_sha256": null,
+    "after_sha256": "c3221b34f20e69985854d826ac75e24509376a1b5c5128b8f057cce1a9d1399a",
+    "bytes": 6092
+  },
+  "Content/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Catalogue.uasset": {
+    "before_sha256": null,
+    "after_sha256": "240199b5de9847d53c1b4afdafc03b9097a2777fc01360c3229555a901afd9e7",
+    "bytes": 5611
+  },
+  "Content/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Graphite.uasset": {
+    "before_sha256": null,
+    "after_sha256": "1373b1e034d30f27e72ff89228e7cd3d1fbb064be513537e3218b674e1f26001",
+    "bytes": 6102
+  },
+  "Content/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_SmokedWalnut.uasset": {
+    "before_sha256": null,
+    "after_sha256": "f17ca467a78dcec4f35d514c3ae95fd8e383e3aa6e0973ca25c24662caa9de0f",
+    "bytes": 8429
+  },
+  "Content/RecordShop/Art/Environment/Furniture/Phase8C/Materials/M_8C_Walnut.uasset": {
+    "before_sha256": null,
+    "after_sha256": "5d19e34429b45953f81ee2d61a7d88f2426830e410b93f7a28060194d1206b9c",
+    "bytes": 6994
+  },
+  "Content/RecordShop/Art/Environment/Furniture/Phase8C/Meshes/SM_8C_LPFlipIsland.uasset": {
+    "before_sha256": null,
+    "after_sha256": "57448878a5f7f520b91d203e764fda2924197e5ce7212061cd9875daa692ba79",
+    "bytes": 786482
+  },
+  "Content/RecordShop/Art/Environment/Furniture/Phase8C/Meshes/SM_8C_ListeningCounter.uasset": {
+    "before_sha256": null,
+    "after_sha256": "d8ee2fddaf5c1a39d0029cc9ff9b976cb864b3da32a0a80f687d3bde30f273f0",
+    "bytes": 1121968
+  },
+  "Content/RecordShop/Art/Environment/Furniture/Phase8C/Textures/T_8C_CataloguePrint.uasset": {
+    "before_sha256": null,
+    "after_sha256": "a52d7fe8af35167dfcb910258d3cc760c134b2745c600af8a40fc2a32b017ce3",
+    "bytes": 1164373
+  },
+  "Content/RecordShop/Art/Environment/Furniture/Phase8C/Textures/T_8C_Walnut.uasset": {
+    "before_sha256": null,
+    "after_sha256": "0eb56ce24fad3da152ed8a0143984d9717a3f2a739dab0d3bf4884444d528087",
+    "bytes": 3763160
+  },
+  "Content/RecordShop/Art/Environment/Furniture/Phase8C/Textures/T_8C_Walnut_N.uasset": {
+    "before_sha256": null,
+    "after_sha256": "5b155fc19503dc622d1a75e079e82b20d6b2e2236558cddcd6f1ac610fd157dd",
+    "bytes": 4854246
+  },
+  "Content/RecordShop/Art/Environment/Furniture/Phase8C/Textures/T_8C_Walnut_R.uasset": {
+    "before_sha256": null,
+    "after_sha256": "92b30d71678e0215b9a681dc522c3b2954b50b1d06193cf2d66c8f6c4ab06748",
+    "bytes": 1151538
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/BP_Phase8C_ShopDoor.uasset": {
+    "before_sha256": null,
+    "after_sha256": "775fc0cb5b44f97081261f1e255a00ea2e3cec42a6f2b3620d6bd88660250a58",
+    "bytes": 146800
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_0.uasset": {
+    "before_sha256": null,
+    "after_sha256": "c2329d8895c1db2133caf980ae1c66fec322ab244741d1a6d220eb621a8e3213",
+    "bytes": 3458
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_1.uasset": {
+    "before_sha256": null,
+    "after_sha256": "5b9d42b33477069b7d62cea32e61865371bdf9476c99cc92a86787b5c43bc66f",
+    "bytes": 3458
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_2.uasset": {
+    "before_sha256": null,
+    "after_sha256": "60849db9f562467cc3c485ddb3a1876d5a34e2f72b54a5cbae97a9f9caafdee4",
+    "bytes": 3458
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_3.uasset": {
+    "before_sha256": null,
+    "after_sha256": "e53a4d718ac0b360ddeb252541bcc34084ca9f4e9a025d5a2a272e344fcd62e4",
+    "bytes": 3458
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/MI_Phase8C_WalnutFloor_4.uasset": {
+    "before_sha256": null,
+    "after_sha256": "34130a55b54a2b2226b3297bfaaed4827cbfc9082d7f57b079f7a91e4e3c65ec",
+    "bytes": 3458
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_AmpAluminum.uasset": {
+    "before_sha256": null,
+    "after_sha256": "d597faf97816ea80abe99800298540ee9744c8001646fc044c8a6bb476738ce0",
+    "bytes": 6113
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_AmpDial.uasset": {
+    "before_sha256": null,
+    "after_sha256": "030e6591764b4757223319fa60208f83711469deea99edfa401d3bfd45e03d91",
+    "bytes": 6093
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_FoliageLight.uasset": {
+    "before_sha256": null,
+    "after_sha256": "b6420f6a7ddad41ce15442c56f8273fef0165431648cd2b82867b350eab92305",
+    "bytes": 5728
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_FoliageShade.uasset": {
+    "before_sha256": null,
+    "after_sha256": "7e81f91ead27ba942be002967992c11523bd959a5c10a93ed06f9f964353ca22",
+    "bytes": 5728
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_NookFabric.uasset": {
+    "before_sha256": null,
+    "after_sha256": "84962e08d0cffc78dda4412edfbd11b98d74bcfa74df8c1782b710b691fa54fd",
+    "bytes": 5676
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_NookPiping.uasset": {
+    "before_sha256": null,
+    "after_sha256": "fb939b675152b37c0218889bc3eb6d38f992862f5bd9fe3a04d09b4cd7a3dbbc",
+    "bytes": 5676
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_OpalDiffuser.uasset": {
+    "before_sha256": null,
+    "after_sha256": "0e0d430e03aa814f0884b77407ec5480cb8e5778edb972db6edd30f0843322f6",
+    "bytes": 5745
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_PotSoil.uasset": {
+    "before_sha256": null,
+    "after_sha256": "c1804e3ed2c96ba4cbd1ac751cf8673e6ed98af4cfb26bc96c02a18b7bd81ba3",
+    "bytes": 5661
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_SpeakerCone.uasset": {
+    "before_sha256": null,
+    "after_sha256": "8350988c4590b41aae77dcb00b22ba5398f974bc886db36bda4d69c9199f9f8d",
+    "bytes": 5681
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_SpeakerGrille.uasset": {
+    "before_sha256": null,
+    "after_sha256": "745998ae4ecf7c1e7253f4b23989d83de59aac7036ea5fd0c4cac5901547d883",
+    "bytes": 5691
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_Terracotta.uasset": {
+    "before_sha256": null,
+    "after_sha256": "2dabf67a85aedc288490edea9fe6633b2a8d6e74a360e5c76d9043daf5a9946b",
+    "bytes": 5676
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Materials/M_Phase8C_WalnutFloor.uasset": {
+    "before_sha256": null,
+    "after_sha256": "2f03581a2ea544a5e59e19f21e3bca118269c705b27db0524755862790372c14",
+    "bytes": 7990
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_AnalogAmplifier.uasset": {
+    "before_sha256": null,
+    "after_sha256": "e454e7cb000e1ae6f243832744a43359cec16babd846e3082e838b0f18ab7745",
+    "bytes": 77014
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_BroadleafPot.uasset": {
+    "before_sha256": null,
+    "after_sha256": "ffd50033792e2621c3130199352bf63c3b3ad63e41b9377633c00d3fd52cc717",
+    "bytes": 380824
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_CeilingJoinery.uasset": {
+    "before_sha256": null,
+    "after_sha256": "761640680364bdfc9d1972e7e474c06f12d6e81c8ecb9c2fed8e1597761f1060",
+    "bytes": 50725
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_MonitorSpeaker.uasset": {
+    "before_sha256": null,
+    "after_sha256": "6b2516c048634848ce3c253dfb922273ef7adc2dfcb0a507104bfa0e1704829a",
+    "bytes": 102402
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_ReadingBench.uasset": {
+    "before_sha256": null,
+    "after_sha256": "d75c7267c970b30ac1e7968a8886529a88c7dc780f30eca00fe4ec710e005721",
+    "bytes": 183731
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_SideTable.uasset": {
+    "before_sha256": null,
+    "after_sha256": "b18716ca8a55f96938d37a734deaf8fcc73e6e791dcf3d0d5e966a57524ae5e5",
+    "bytes": 35318
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_SpunEnamelPendant.uasset": {
+    "before_sha256": null,
+    "after_sha256": "d2b628ed3db55be38c0d0674e0de38cdae2be9e9cafa3b5d364347fb1ed32dc7",
+    "bytes": 109209
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Meshes/SM_Phase8C_StaggeredWalnutFloor.uasset": {
+    "before_sha256": null,
+    "after_sha256": "db32e1c8bad1e9e257fd29d9353726831297e6f8fc9fb4168faafcb32690288e",
+    "bytes": 801102
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Textures/T_8C_FloorWood_Base.uasset": {
+    "before_sha256": null,
+    "after_sha256": "0298e59b9d6decf76d1f08bb8b5a1d65715c42a4291bf8f1e3045f087f0f1257",
+    "bytes": 1232862
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Textures/T_8C_FloorWood_Normal.uasset": {
+    "before_sha256": null,
+    "after_sha256": "25e6c9a0006956c6704285ed54f550ad0583ceb3509babb6537f10c52cf0a0ca",
+    "bytes": 336239
+  },
+  "Content/RecordShop/Art/Environment/Phase8CArchitecture/Textures/T_8C_FloorWood_Rough.uasset": {
+    "before_sha256": null,
+    "after_sha256": "59f8d250557b073de5c5db6215c1d811bd071ab63cea2edbabd6297fcec31491",
+    "bytes": 508682
+  },
+  "Content/RecordShop/Art/Environment/ShopDetails/Materials/M_DetailSurfaces.uasset": {
+    "before_sha256": null,
+    "after_sha256": "c0e242d7bc66b1e52f4a76c4631046c8375cfffe6bc774a7d36fc4f56499cca6",
+    "bytes": 7271
+  },
+  "Content/RecordShop/Art/Environment/ShopDetails/Materials/M_StockSleeves.uasset": {
+    "before_sha256": null,
+    "after_sha256": "98139f2409567d395ad135d9a2aadf5709d4ad76c3f3ba73a63baa9d47db31fb",
+    "bytes": 5665
+  },
+  "Content/RecordShop/Art/Environment/ShopDetails/Materials/T_DetailSurfaces_Base.uasset": {
+    "before_sha256": null,
+    "after_sha256": "7308b42bf14787a3b864110f4527113cebac5db0610786b869c67d748e41e6f9",
+    "bytes": 1097828
+  },
+  "Content/RecordShop/Art/Environment/ShopDetails/Materials/T_DetailSurfaces_Normal.uasset": {
+    "before_sha256": null,
+    "after_sha256": "2ac8cf864ece32e1e33aa46be110554df953d059863b7feb3b8094700acd375e",
+    "bytes": 657565
+  },
+  "Content/RecordShop/Art/Environment/ShopDetails/Materials/T_DetailSurfaces_ORM.uasset": {
+    "before_sha256": null,
+    "after_sha256": "2f564c9c5de20e3fc7015abde20109a1ea50804236e54e770a37b8974ed24866",
+    "bytes": 467345
+  },
+  "Content/RecordShop/Art/Environment/ShopDetails/Materials/T_StockSleeves.uasset": {
+    "before_sha256": null,
+    "after_sha256": "e8ccc22632788fd60c1a8a7edb50412c9a152ae52c7b3072163e1ceca7fc24fa",
+    "bytes": 1124464
+  },
+  "Content/RecordShop/Art/Environment/ShopDetails/SM_JacketFrame.uasset": {
+    "before_sha256": null,
+    "after_sha256": "6a3b4fd8f667ba7799c00a2bfb8e66f68e9a7115a10887a6bb0dc8f5948d969b",
+    "bytes": 18347
+  },
+  "Content/RecordShop/Art/Environment/ShopDetails/SM_ListeningStool.uasset": {
+    "before_sha256": null,
+    "after_sha256": "fe93ac0d74ce8b61f0e5346ddcacaf5bbdae6970e4e5a14151501f8688ea24c2",
+    "bytes": 226711
+  },
+  "Content/RecordShop/Art/Environment/ShopDetails/SM_RecordCareTray.uasset": {
+    "before_sha256": null,
+    "after_sha256": "5f1ee7ba534a57c044d0784839964b4a750f96f5bccda4daf6ffc432101de3a9",
+    "bytes": 168948
+  },
+  "Content/RecordShop/Art/Environment/ShopDetails/SM_RecordStockCrate.uasset": {
+    "before_sha256": null,
+    "after_sha256": "c3035d399c8144949e834217b438ba60203df90ae11461defe9d88c419737d25",
+    "bytes": 119441
+  },
+  "Content/RecordShop/Maps/Greybox/L_RecordShop_Greybox.umap": {
+    "before_sha256": "25f98e5c49970e65fc52be0b1c51ce0bde44fe52c711b1c0615e81fbf85de024",
+    "after_sha256": "ba30e967a016d5dc03b7530103bbb814ef93a66bcdd3947393bd97546cf4f2d0",
+    "bytes": 482476
+  },
+  "Content/RecordShop/Maps/Greybox/L_RecordShop_Greybox_Exterior.umap": {
+    "before_sha256": "607ac330be4b236b22309a7c780e9696e05219020094625dd111e77c8ee68144",
+    "after_sha256": "6e459f7df3b4ef9cc6f6c8d202a557ad01a902d25c2e36724c0dc3a9cab90834",
+    "bytes": 347536
+  },
+  "Content/RecordShop/Maps/Greybox/L_RecordShop_Light_Closing.umap": {
+    "before_sha256": "2beee0f0a9224d5351fcc2346b72bef0e8d28a69c466658b699697f29b02a885",
+    "after_sha256": "7e2a98fc94a370c516e045ff27d29dbdaec31e8e5c0462e98ad436b7306f4af3",
+    "bytes": 35949
+  },
+  "Content/RecordShop/Maps/Greybox/L_RecordShop_Light_Morning.umap": {
+    "before_sha256": "f7e185a3f348a04663d6086453ab239b7292d4c5f335ae329fea301e5654bdda",
+    "after_sha256": "7e188cb0fd7e9d0dfb97f8bf6d5b56b0a7e514e0cf08b0bf0c4e2d637c792dee",
+    "bytes": 27881
+  },
+  "Content/RecordShop/Maps/Greybox/L_RecordShop_Light_Rain.umap": {
+    "before_sha256": "35e1096eeaf535f2baf7c69382fad2a2ee7d480a99c1dbff7a16673b25f9158e",
+    "after_sha256": "d59dd7ecdbe9959adb02e41c093c0c01ce19c9fa8c6c893b830bf34181e37664",
+    "bytes": 31516
+  },
+  "Content/RecordShop/Maps/Greybox/L_RecordShop_Light_Sunset.umap": {
+    "before_sha256": "a224a576077cea63e63c521f7a58701250ed26185913731fd433640b46989a6e",
+    "after_sha256": "132d9aeb78316fe00e9d4f07695613b8bc0615382d5e834939ee439189d28485",
+    "bytes": 31591
+  }
+}
