@@ -642,7 +642,7 @@ def verify_catalog(catalog):
     if (set(catalog['generative_situations']) != set(visits)
             or set(catalog['generative_actions']) != {visit['customer_id'] for visit in visits.values()}
             or any(set(slots) != set(GRADES)
-                   or not set(slots.values()) <= {'Happy', 'Nod', 'Dissatisfied', 'FistPump', 'HeadShake', 'Thankful'}
+                   or not set(slots.values()) <= {'Happy', 'Nod', 'Dissatisfied', 'FistPump', 'HeadShake', 'Thankful', 'Clapping'}
                    for slots in catalog['generative_actions'].values())):
         raise ValueError('generative catalog does not cover the production schedule')
     for visit_id, visit in visits.items():
@@ -716,9 +716,9 @@ def sample_generative(catalog, database, invites, key, rate_limits, suite):
                               generative_provider=provider, **rate_limits)
     identity = service.authenticate('Bearer ' + invites[0])
     # First visits across the three grades, then two verified transitions and the final customer.
-    samples = (('H_V1', 'RS006', ()), ('A_Visit1', 'RS002', ()), ('E_V1', 'RS003', ()))
+    samples = (('E_Final_V1', 'RS006', ()), ('A_Visit1', 'RS002', ()), ('D_Final_V1', 'RS003', ()))
     if suite == 'revisits':
-        samples = (('A_Visit2', 'RS001', ('RS003',)), ('A_Visit2', 'RS003', ('RS001',)), ('J_V1', 'RS001', ()))
+        samples = (('A_Visit2', 'RS001', ('RS003',)), ('A_Visit2', 'RS003', ('RS001',)), ('F_Final_V1', 'RS010', ()))
     success = 0
     try:
         for index, (visit_id, record_id, previous) in enumerate(samples):

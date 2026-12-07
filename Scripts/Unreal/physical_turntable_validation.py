@@ -50,6 +50,7 @@ def owner_frame(pc):
 
 def component_hit(pc, component, local):
     transform = component.get_world_transform()
+    result = None
     for dx, dy in [(0, 0), (2, 0), (-2, 0), (0, 2), (0, -2), (5, 0), (-5, 0),
                    (0, 5), (0, -5), (0, 16), (-8, -8), (-8, 5)]:
         point = unreal.MathLibrary.transform_location(transform, unreal.Vector(local[0] + dx, local[1] + dy, local[2]))
@@ -71,7 +72,8 @@ def component_hit(pc, component, local):
             if component.get_path_name() in hit_path:
                 return pixel
     raise AssertionError(('Cursor trace missed live collision', component.get_name(),
-                          str(pc.get_view_target()), result.export_text() if result else None))
+                          str(pc.get_view_target()), pc.get_viewport_size(),
+                          result.export_text() if result else None))
 
 
 def use_physical_part(world, pc, table, index, rpm=33, capture=None):

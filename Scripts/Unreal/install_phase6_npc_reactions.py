@@ -14,6 +14,7 @@ from narrative_graph_helpers import G, L, action, branch, byname, calc, call, fi
 from narrative_graph_helpers import pin, selfref, splice, struct_field, val, valid
 from narrative_validation_support import text_literal
 from phase5a_reaction_content import CATALOGUE, VISITS
+from phase10_validation_support import CUSTOMERS as FINAL_CUSTOMERS
 
 
 SHOP = "/Game/RecordShop/"
@@ -29,7 +30,7 @@ GRADES = ("BEST", "GOOD", "POOR")
 MONTAGE_ACTIONS = {
     "AM_HappyHandGesture": "Happy", "AM_ThoughtfulHeadNod": "Nod",
     "AM_ThoughtfulHeadShake": "HeadShake", "AM_Thankful": "Thankful",
-    "AM_FistPump": "FistPump", "AM_Angry": "Dissatisfied",
+    "AM_FistPump": "FistPump", "AM_Clapping": "Clapping", "AM_Angry": "Dissatisfied",
 }
 NOTICE = "AI 고객 반응에 선곡과 게임 속 방문 기록이 쓰이며, 이 정보는 외부 서비스로 전송될 수 있습니다."
 VOICE = {
@@ -87,10 +88,14 @@ def export_catalog(flow, result_ui):
                                                      "PoorReactionMontage"), strict=True)}
             assert actions.setdefault(customer, slots) == slots, customer
             number = visit.get_editor_property("VisitNumber")
-            request, *next_actions = VISITS[customer + str(number)]
             narrative = visit.get_editor_property("Narrative")
             visit_id = str(narrative.get_editor_property("SequenceID"))
             assert visit_id not in visits
+            final = FINAL_CUSTOMERS.get(customer) if visit_id == f"{customer}_Final_V1" else None
+            if final:
+                request = final["request"]
+            else:
+                request, *next_actions = VISITS[customer + str(number)]
             dialogue = {row["Name"]: text_literal(row["Text"]) for row in rows(narrative.get_editor_property("SourceTable"))}
             story = [dialogue[str(key)] for key in narrative.get_editor_property("OrderedRows")]
             # The selected records and completed history are the only sources of LP titles.
@@ -104,7 +109,7 @@ def export_catalog(flow, result_ui):
                 key, = [key for key in keys if key in approved]
                 grade = key.rsplit("|", 1)[1]
                 original = approved[key]
-                tail = next_actions[GRADES.index(grade)]
+                tail = final["reactions"][record_id][1] if final else next_actions[GRADES.index(grade)]
                 alternate = authored_alternate(original, tail)
                 tails[key + "|NARRATIVE_TAIL"] = tail
                 assert original != alternate
@@ -114,7 +119,7 @@ def export_catalog(flow, result_ui):
                 if number == 1:
                     alternates[key] = alternate
             visits[visit_id] = dict(customer_id=customer, visit_number=number, day=visit.get_editor_property("Day"),
-                                   voice=VOICE[customer], story=story, request=request,
+                                   voice=final["voice"] if final else VOICE[customer], story=story, request=request,
                                    prior_visit_ids=prior.copy(), results=results)
             prior.append(visit_id)
     assert len(visits) == 11 and sum(len(visit["results"]) for visit in visits.values()) == 132

@@ -57,6 +57,7 @@ namespace
         if (Name == TEXT("AM_HappyHandGesture")) return TEXT("Happy");
         if (Name == TEXT("AM_Thankful")) return TEXT("Thankful");
         if (Name == TEXT("AM_FistPump")) return TEXT("FistPump");
+        if (Name == TEXT("AM_Clapping")) return TEXT("Clapping");
         if (Name == TEXT("AM_Angry")) return TEXT("Dissatisfied");
         return {};
     }

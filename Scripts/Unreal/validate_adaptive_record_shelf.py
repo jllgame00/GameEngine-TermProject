@@ -30,6 +30,7 @@ layout_handle=unreal.register_slate_post_tick_callback(start_after_layout)''')
 
 
 from record_expansion_support import PROFILES
+from phase10_validation_support import CUSTOMERS as FINAL_CUSTOMERS
 
 
 def configure(panel, cat, ids):
@@ -177,7 +178,7 @@ def adaptive_shelf(world, pc, flow, dm, profile, state, cat):
         for visit in day.get_editor_property('Visits'):
             person = str(visit.get_editor_property('CustomerID'))
             number = visit.get_editor_property('VisitNumber')
-            requested = PROFILES[profile_key(person, number)]
+            requested = FINAL_CUSTOMERS[person]['tags'] if person in FINAL_CUSTOMERS else PROFILES[profile_key(person, number)]
             dm.call_method('CancelDialogueSequence')
             observer.call_method('SetFixture', args=(flow, visit, [], profile))
             flow.call_method('ApplyVisitContext')

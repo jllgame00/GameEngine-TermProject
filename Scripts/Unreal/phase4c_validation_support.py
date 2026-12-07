@@ -6,8 +6,8 @@ from record_expansion_support import PROFILES, RECORD_IDS
 
 UNREAL = Path(__file__).resolve().parent
 MUSIC = json.loads((UNREAL / 'phase4c_music_content.json').read_text(encoding='utf-8'))
-CHOICES = {'A1': 1, 'B1': 3, 'C1': 9, 'E1': 7, 'A2': 8, 'B2': 10,
-           'C2': 5, 'H1': 12, 'A3': 6, 'B3': 4, 'J1': 11}
+CHOICES = {'A1': 1, 'B1': 3, 'C1': 9, 'D1': 7, 'A2': 8, 'B2': 10,
+           'C2': 5, 'E1': 12, 'A3': 6, 'B3': 4, 'F1': 11}
 # RS002 is exercised by the tutorial before the eleven regular visits.
 assert len(CHOICES) == 11 and set(CHOICES.values()) | {2} == set(range(1, len(MUSIC) + 1))
 assert list(MUSIC)[:6] == RECORD_IDS

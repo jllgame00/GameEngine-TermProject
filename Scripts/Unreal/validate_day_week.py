@@ -9,9 +9,9 @@ ROOT=Path(unreal.Paths.project_dir());sys.path.insert(0,str(ROOT/'Scripts/Unreal
 from day_graph_helpers import *
 from narrative_validation_support import canonical_record,digest,struct_value
 from record_expansion_support import RECORD_IDS,DATA
-from customer_ij_validation_support import DATA as IJ_DATA,PROFILES as IJ_PROFILES,expected_rows as expected_ij_rows,expected_feedback as ij_feedback
+from phase10_validation_support import CUSTOMERS as FINAL_CUSTOMERS, CLASSES as FINAL_CLASSES, final_score
 from phase3_narrative_support import expected_feedback as phase3_feedback, expected_lines
-from phase3_day_validation_support import check_customer_attire, check_day_card
+from phase3_day_validation_support import check_day_card
 from customer_identity_support import BY_CLASS,TUTORIAL,integrated_lines,integrated_rows,memory_line,score_for_tags
 from physical_turntable_validation import play_physical
 from phase2_shelf_validation import browse_shelf,preview_state,snapshot,stopped
@@ -31,9 +31,9 @@ CUSTOMER='/Game/RecordShop/Characters/Customers/Common/BP_Customer'
 TT='/Game/RecordShop/Interaction/Actors/BP_Turntable';SHELF='/Game/RecordShop/Interaction/Actors/BP_RecordShelf'
 DU='/Game/RecordShop/UI/Dialogue/WBP_Dialogue';SU='/Game/RecordShop/UI/RecordSelection/WBP_RecordSelect';TU='/Game/RecordShop/UI/Turntable/WBP_Turntable';RU='/Game/RecordShop/UI/Result/WBP_Result_IntegrationFallback'
 VC='/Game/RecordShop/Data/Schedule/BP_CustomerVisitDefinition.BP_CustomerVisitDefinition_C'
-EXPECTED=[('A',1,1,1),('B',1,1,2),('C',1,2,1),('E',1,2,2),
-          ('A',2,3,1),('B',2,3,2),('C',2,4,1),('H',1,4,2),
-          ('A',3,5,1),('B',3,5,2),('J',1,5,3)]
+EXPECTED=[('A',1,1,1),('B',1,1,2),('C',1,2,1),('D',1,2,2),
+          ('A',2,3,1),('B',2,3,2),('C',2,4,1),('E',1,4,2),
+          ('A',3,5,1),('B',3,5,2),('F',1,5,3)]
 FINAL_DAY=EXPECTED[-1][2]
 FINAL_INDEX=len(EXPECTED)
 def save():OUT.write_text(json.dumps(R,indent=2,ensure_ascii=False),encoding='utf8')
@@ -146,7 +146,15 @@ def observed():
  return {key:[str(x) if key in ('FinishedIDs','FinalEvents','MemoryIDs') else int(x) for x in observer.get_editor_property(key)] for key in (['StartedDays','EndedDays','FinishedIDs','FinishedVisits','FinalEvents']+(['MemoryIDs','MemoryVisits','MemoryPrevious'] if HISTORY_TEST else []))}
 level=unreal.get_editor_subsystem(unreal.LevelEditorSubsystem);editor=unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
 assert level.load_level('/Game/RecordShop/Maps/Greybox/L_RecordShop_Greybox')
-unreal.EditorPythonScripting.set_keep_python_script_alive(True);level.editor_request_begin_play();started=time.monotonic();phase={'gen':None,'end':None,'busy':False}
+unreal.EditorPythonScripting.set_keep_python_script_alive(True)
+unreal.SystemLibrary.execute_console_command(editor.get_editor_world(), 'LevelEditor.ToggleImmersive')
+ready=time.monotonic()+.7
+def start_after_layout(_):
+ if time.monotonic()>=ready:
+  unreal.unregister_slate_post_tick_callback(layout_handle)
+  level.editor_request_begin_play()
+layout_handle=unreal.register_slate_post_tick_callback(start_after_layout)
+started=time.monotonic();phase={'gen':None,'end':None,'busy':False}
 def run():
  global world,flow,pc,pawn,interaction,sub
  while not editor.get_game_world():yield
@@ -208,10 +216,18 @@ def run():
    assert str(profile.get_editor_property(field_name))==expected[0],profile.export_text()
   if HISTORY_TEST:memory.before(flow,expected,index)
   customer_class=customer.get_class().get_name()
-  assert customer_class==BY_CLASS.get(expected[0],'BP_Customer01')+'_C',(expected,customer_class)
+  assert customer_class=={**BY_CLASS, **FINAL_CLASSES}.get(expected[0],'BP_Customer01')+'_C',(expected,customer_class)
   if visit:assert customer.get_class()==visit.get_editor_property('CustomerClass')
-  attire=check_customer_attire(customer,expected[0])
-  if attire:R.setdefault('phase3_attire',[]).append({'visit':expected[:2],**attire})
+  person=expected[0]
+  final=FINAL_CUSTOMERS.get(person)
+  if final:
+   number=4+'DEF'.index(person)
+   mesh=customer.get_component_by_class(unreal.SkeletalMeshComponent)
+   assert mesh.get_editor_property('skeletal_mesh_asset').get_name()==f'SKM_C{number:02d}'
+   assert mesh.get_anim_instance().get_class().get_name()==f'ABP_C{number:02d}_C'
+   assert f'M_C{number:02d}_Body' in {m.get_name() for m in mesh.get_materials() if m}
+   assert customer.get_editor_property('ActiveTalkingMontage')==customer.get_editor_property('TalkingMontage')
+   R.setdefault('final_models',[]).append({'customer':person,'mesh':f'SKM_C{number:02d}','animation':f'ABP_C{number:02d}'})
   actor_path=customer.get_path_name();assert actor_path not in [x['actor'] for x in R['spawns']]
   R['spawns'].append({'actor':actor_path,'class':customer_class,'id':expected[0],'visit':expected[1],'day':expected[2],'order':expected[3]});R['events']=observed();save();unreal.log('DAY_VALIDATION_VISIT '+str(expected))
   # Direct negative probes must not advance or produce another pawn.
@@ -230,8 +246,8 @@ def run():
   if index in (0,1):
    first_frame=OUT.with_name(OUT.stem+'-'+expected[0]+'-first-dialogue.png')
    unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(first_frame)+'" -nosuffix')
-  elif expected[0]=='J':
-   first_frame=OUT.with_name(OUT.stem+'-J1-line1.png')
+  elif final:
+   first_frame=OUT.with_name(OUT.stem+'-'+person+'1-line1.png')
   R.setdefault('first_dialogue_frames',[]).append({'customer':expected[0],'visit':expected[1],
    'camera_error_cm':distance,'pawn_hidden':True,'capture':str(first_frame) if first_frame else None})
   if index==0:assert str(struct_value(customer.get_editor_property('CustomerProfile'),'CustomerID'))=='TUTORIAL' and str(manager.get_editor_property('ActiveSequenceID'))=='TUTORIAL_Training'
@@ -250,27 +266,21 @@ def run():
     e=flow.call_method('GetRecommendationForVisit',args=('B',num));return str(e.get_editor_property('RecommendationResult'))if e else None
    assert str(manager.get_editor_property('ActiveSequenceID'))=='B_V'+str(expected[1])
    assert sequence_rows==integrated_rows(expected_b_rows(expected[1],previous_b_result(1)if expected[1]>1 else None,previous_b_result(2)if expected[1]==3 else None),*expected[:2])
-  elif expected[0]in ('C','D'):
+  elif person=='C':
    from customer_cd_validation_support import expected_cd_rows
    prior=flow.call_method('GetRecommendationForVisit',args=(expected[0],1))if expected[1]==2 else None
    assert str(manager.get_editor_property('ActiveSequenceID'))==expected[0]+'_V'+str(expected[1])
    assert sequence_rows==integrated_rows(expected_cd_rows(expected[0],expected[1],str(prior.get_editor_property('RecommendationResult'))if prior else None),*expected[:2])
-  elif expected[0]in ('I','J'):
-   assert str(manager.get_editor_property('ActiveSequenceID'))==expected[0]+'_V1'
-   assert sequence_rows==expected_ij_rows(expected[0])
-   assert not flow.call_method('GetActiveVisitMemory')[3]and not flow.get_editor_property('NarrativeMemoryVisits')
-  elif expected[0]in ('E','F','G','H'):
-   from customer_efgh_validation_support import expected_efgh_rows
-   assert str(manager.get_editor_property('ActiveSequenceID'))==expected[0]+'_V1'
-   assert sequence_rows==expected_efgh_rows(expected[0])
-   assert not flow.call_method('GetActiveVisitMemory')[3]and not flow.get_editor_property('NarrativeMemoryVisits')
+  elif final:
+   sequence=person+'_Final_V1'
+   assert str(manager.get_editor_property('ActiveSequenceID'))==sequence
+   assert sequence_rows==[f'{sequence}_{i:02d}' for i in range(1,len(final['story'])+1)]
+   assert not flow.call_method('GetActiveVisitMemory')[3] and not flow.get_editor_property('NarrativeMemoryVisits')
   else:assert len(sequence_rows)==5
   active_profile=customer.get_editor_property('CustomerProfile')
   profile_tags=[str(struct_value(active_profile,k))for k in ('Mood','MusicPreference','Personality')]
   from customer_cd_validation_support import PROFILES
-  from customer_efgh_validation_support import PROFILES as SINGLE_PROFILES
-  PROFILES={**PROFILES,**SINGLE_PROFILES,**IJ_PROFILES}
-  expected_tags=list(PROFILES[expected[0]])if expected[0]in PROFILES else ['Restless'if expected[1]==1 else 'Quiet','Electronic','Adventurous']if expected[0]=='B'else ['Quiet','Jazz','Traditional']
+  expected_tags=final['tags'] if final else list(PROFILES[person]) if person in PROFILES else ['Restless'if expected[1]==1 else 'Quiet','Electronic','Adventurous']if expected[0]=='B'else ['Quiet','Jazz','Traditional']
   if index==0:expected_tags=TUTORIAL['profile']
   assert profile_tags==expected_tags
   R.setdefault('runtime_profiles',[]).append({'customer':expected[0],'visit':expected[1],'tags':profile_tags})
@@ -286,14 +296,14 @@ def run():
     capture=OUT.with_name(OUT.stem+'-B'+str(expected[1])+'-line'+str(lines)+'.png')
     unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(capture)+'" -nosuffix')
     R.setdefault('b_ui_captures',[]).append(str(capture));yield from frames(4)
-   if expected[0]in ('C','D'):
+   if person=='C':
     capture=OUT.with_name(OUT.stem+'-'+expected[0]+str(expected[1])+'-line'+str(lines)+'.png')
     unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(capture)+'" -nosuffix')
     R.setdefault('cd_ui_captures',[]).append(str(capture));yield from frames(4)
-   if expected[0]in SINGLE_PROFILES or expected[0]in IJ_PROFILES:
+   if final:
     capture=OUT.with_name(OUT.stem+'-'+expected[0]+'1-line'+str(lines)+'.png')
     unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(capture)+'" -nosuffix')
-    R.setdefault('efgh_ui_captures',[]).append(str(capture));yield from frames(4)
+    R.setdefault('final_dialogue_captures',[]).append(str(capture));yield from frames(4)
    yield from click(widgets(DU)[0],'Next')
   assert lines==len(sequence_rows)
   history_context=flow.call_method('GetActiveVisitMemory')
@@ -317,13 +327,10 @@ def run():
   if expected[0]=='B':
    authored=json.loads((Path(unreal.Paths.project_dir())/'Scripts/Unreal/customer_b_dialogue.json').read_text(encoding='utf-8-sig'))['rows']
    assert seen==[expected_lines(*expected[:2],authored)[row]for row in sequence_rows]
-  if expected[0]in ('C','D'):
+  if person=='C':
    authored=json.loads((ROOT/'Scripts/Unreal/customer_cd_dialogue.json').read_text(encoding='utf-8-sig'))[expected[0]]['rows']
    assert seen==[expected_lines(*expected[:2],authored)[row]for row in sequence_rows]
-  if expected[0]in SINGLE_PROFILES:
-   authored=json.loads((ROOT/'Scripts/Unreal/customer_efgh_dialogue.json').read_text(encoding='utf8'))[expected[0]]['rows']
-   assert seen==[expected_lines(*expected[:2],authored)[row]for row in sequence_rows]
-  if expected[0]in IJ_PROFILES:assert seen==list(IJ_DATA[expected[0]]['rows'].values())
+  if final:assert seen==final['story']
   if index==1:assert digest(seen)==REFERENCE['a1_display_lines_sha256']
   if index==0:assert all(seen[sequence_rows.index(key)]==value for key,value in expected_lines('TUTORIAL',0,TUTORIAL['rows']).items())
   assert not manager.get_editor_property('DialogueList') and manager.get_editor_property('ActiveDialogueSource') is None and manager.get_editor_property('PendingDialogueSource') is None
@@ -363,16 +370,13 @@ def run():
   yield from interact(shelf,SU)
   choice=(2 if index==1 else index%3+1)if HISTORY_TEST else index%3+1
   if expected[0]=='B':choice=3 if expected[1]==1 else 4
-  elif expected[0]in ('C','G'):choice=5
-  elif expected[0]in ('D','H'):choice=6
-  elif expected[0]in SINGLE_PROFILES:choice={'E':2,'F':3}[expected[0]]
-  elif expected[0]in IJ_PROFILES:choice={'BEST':{'I':4,'J':1},'GOOD':{'I':3,'J':2},'POOR':{'I':1,'J':3}}[os.environ.get('MVP_DAY7_GRADE','BEST')][expected[0]]
+  elif person=='C':choice=5
   if expected[0] in BY_CLASS:
    probe_choices=json.loads(os.environ.get('MVP_CUSTOMER_MODEL_CHOICES','{}'))
    choice=probe_choices.get(expected[0]+str(expected[1]),choice)
   phase3_choices=json.loads(os.environ.get('MVP_PHASE3_CHOICES','{}'))
-  choice=phase3_choices.get(expected[0]+str(expected[1]),choice)
-  if SOUNDTRACK_TEST:choice=CHOICES.get(expected[0]+str(expected[1]),choice)
+  if SOUNDTRACK_TEST:choice=CHOICES.get(person+str(expected[1]),choice)
+  choice=phase3_choices.get(person+str(expected[1]),choice)
   ids=RECORD_IDS;selection=widgets(SU)[0]
   if index==0:
    choice=int(TUTORIAL['training_record'][-1])
@@ -399,13 +403,13 @@ def run():
   R.setdefault('candidate_ui',[]).append({'customer':expected[0],'visit':expected[1],'cards':card_evidence,'capture':str(capture)})
   yield from wait(lambda:selection.get_editor_property('BTN_LP01').has_keyboard_focus(),1.5)
   from phase3_recommendation import A1_SHELF_NOTE, expected_visit_score
-  assert str(selection.get_editor_property('ShelfQuote').get_text())==(A1_SHELF_NOTE if index==1 else seen[-1])
+  assert str(selection.get_editor_property('ShelfQuote').get_text())==(A1_SHELF_NOTE if index==1 else '점주 메모 · '+final['request'] if final else seen[-1])
   from customer_b_validation_support import expected_result,expected_score
   matrix=[]
   for rid in RECORD_IDS:
    valid_record,canonical=flow.call_method('ResolveRecommendationRecord',args=(rid,));assert valid_record and str(struct_value(canonical,'RecordID'))==rid
    base=manager.call_method('CalculateLPScore',args=tuple(str(struct_value(canonical,key)) for key in ('Mood','Genre','Theme')))
-   target=(expected_score(expected[0],expected[1],int(rid[2:])) if index else score_for_tags(TUTORIAL['profile'],canonical_record(canonical)))
+   target=(final_score(person,rid) if final else expected_score(person,expected[1],int(rid[2:])) if index else score_for_tags(TUTORIAL['profile'],canonical_record(canonical)))
    assert base==target,(expected,rid,base,target)
    actual=flow.call_method('ResolveVisitRecommendationScore',args=(base,visit,rid))
    target=expected_visit_score(target,*expected[:2],rid)
@@ -461,7 +465,7 @@ def run():
   assert snapshot(flow,tt)==after
   verify_modal_input(None)
   assert not flow.get_editor_property('StoreBGMRequested')
-  score=expected_score(expected[0],expected[1],choice)
+  score=final_score(person,selected_id) if final else expected_score(person,expected[1],choice)
   if index==0:score=score_for_tags(TUTORIAL['profile'],canonical_record(selected_record))
   score=expected_visit_score(score,*expected[:2],selected_id)
   assert flow.get_editor_property('RawRecommendationScore')==score
@@ -506,9 +510,12 @@ def run():
     camera_elapsed=unreal.GameplayStatics.get_time_seconds(world)-playback_observed
     assert .7<=camera_elapsed<2.5,camera_elapsed
     R['physical_cycles'][-1]['platter_intro_seconds']=camera_elapsed
-    if index in (0,1,8,FINAL_INDEX):
+    if final or index in (0,1,8):
      camera=flow.get_editor_property('DialogueCamera')
      yield from wait(lambda:(camera_manager.get_camera_location()-camera.get_actor_location()).length()<.6,3)
+     if final:
+      assert customer.get_editor_property('IsCustomerListening')
+      assert customer.get_editor_property('ActiveListeningMontage')==customer.get_editor_property('ListeningMontage')
      yield from capture_view(world,f'{expected[0]}{expected[1]}-customer-listening')
   if SOUNDTRACK_TEST and listening_mode=='full':
    yield from click(listening_panel,'ListenThrough')
@@ -553,11 +560,23 @@ def run():
   verify_modal_input(result)
   if index==0:yield from observe_result_input()
   feedback=str(result.get_editor_property('ScoreStatus').get_text())
-  expected_feedback=phase3_feedback(*expected[:2],score,selected_id,previous_grade)
+  if final:
+   from phase3_narrative_support import NEUTRAL
+   expected_feedback=NEUTRAL[expected_result(score)].split('\n',1)[0]+'\n'+' '.join(final['reactions'][selected_id])+'\n\n'+final['exit']
+   montage=customer.get_editor_property('ActiveReactionMontage')
+   assert montage, (person, score)
+   if os.environ.get('PHASE9A_MOCK')!='1':
+    assert montage==customer.get_editor_property(expected_result(score).title()+'ReactionMontage')
+   R.setdefault('final_reaction_montages',[]).append({'customer':person,'grade':expected_result(score),'montage':montage.get_name()})
+  else:
+   expected_feedback=phase3_feedback(*expected[:2],score,selected_id,previous_grade)
   mock=os.environ.get('PHASE9A_MOCK')=='1' and index
   if mock:
    from phase9a_mock_validation import verify_reply
-   R.setdefault('mock_results',[]).append(verify_reply(flow, expected, selected_id, score, feedback, expected_feedback))
+   reply=verify_reply(flow, expected, selected_id, score, feedback, expected_feedback)
+   if final:
+    assert feedback.partition('\n\n')[0].endswith(' '+final['reactions'][selected_id][1])
+   R.setdefault('mock_results',[]).append(reply)
   else:
    assert feedback==expected_feedback,(expected,feedback,expected_feedback)
   reaction_copy=feedback.split('\n',1)[1]
@@ -566,15 +585,13 @@ def run():
   assert grade_label==feedback.split('\n',1)[0].replace('취향 ','추천 ').replace(' 일치','점')
   R.setdefault('phase3_reactions',[]).append({'visit':expected[:2],'record':selected_id,
     'grade':expected_result(score),'text':reaction_copy})
-  if expected[0]in IJ_PROFILES:
-   feedback=str(result.get_editor_property('ScoreStatus').get_text());assert feedback.endswith(ij_feedback(expected[0],score).split('\n\n',1)[1])
-   capture=OUT.with_name(OUT.stem+'-'+expected[0]+'1-result.png')
-   unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(capture)+'" -nosuffix');yield from frames(4)
-   R.setdefault('ij_result_feedback',[]).append({'customer':expected[0],'score':score,'text':feedback,'capture':str(capture)})
-  if expected[0]in ('A','B','C','D','E','F','G','H'):
-   R.setdefault('b_result_feedback'if expected[0]=='B'else 'efgh_result_feedback'if expected[0]in SINGLE_PROFILES else 'cd_result_feedback',[]).append({'customer':expected[0],'visit':expected[1],'score':score,'text':feedback})
-   capture=OUT.with_name(OUT.stem+'-'+expected[0]+str(expected[1])+'-result.png')
-   unreal.SystemLibrary.execute_console_command(world,'Shot showui filename="'+str(capture)+'" -nosuffix');R.setdefault('b_ui_captures'if expected[0]=='B'else 'efgh_ui_captures'if expected[0]in SINGLE_PROFILES else 'cd_ui_captures',[]).append(str(capture));yield from frames(4)
+  if final or person in ('A','B','C'):
+   yield from capture_view(world,f'{person}{expected[1]}-result')
+  if final and '-nullrhi' not in unreal.SystemLibrary.get_command_line().lower():
+   reading=result.get_editor_property('ResultReaction').get_parent()
+   reading.scroll_to_end()
+   yield from frames(10)
+   yield from capture_view(world,f'{person}{expected[1]}-farewell')
   # Virtual Slate user activation; production owning-user focus is asserted above.
   yield from click(result,'Continue')
   verify_modal_input(None)

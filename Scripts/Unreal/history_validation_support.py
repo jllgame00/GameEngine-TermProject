@@ -2,6 +2,7 @@
 import unreal
 from customer_b_validation_support import expected_score,expected_result
 from phase3_recommendation import expected_visit_score
+from phase10_validation_support import CUSTOMERS, final_score
 FIELDS=('CustomerID','VisitNumber','Day','RecordID','RecommendationScore','RecommendationResult','Sequence')
 def payload(entry):
  if entry is None:return None
@@ -37,7 +38,7 @@ class MemoryChecks:
   identity,number,day,_=expected
   if index:
    record_id=f'RS{choice:03}'
-   score=expected_visit_score(expected_score(identity,number,choice),identity,number,record_id)
+   score=final_score(identity,record_id) if identity in CUSTOMERS else expected_visit_score(expected_score(identity,number,choice),identity,number,record_id)
    self.entries.append(dict(CustomerID=identity,VisitNumber=number,Day=day,RecordID=record_id,RecommendationScore=score,RecommendationResult=expected_result(score),Sequence=len(self.entries)+1))
   assert len(flow.get_editor_property('RecommendationHistory'))==len(self.entries)
   expected_entries=[x for x in self.entries if x['CustomerID']==identity]
